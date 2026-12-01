@@ -12,18 +12,20 @@ namespace c975L\CardBundle\Tests\Mcp;
 
 use c975L\CardBundle\Entity\CardBack;
 use c975L\CardBundle\Entity\CardBackPicture;
+use c975L\CardBundle\Mcp\CardAdminTools;
 use c975L\CardBundle\Mcp\CardMcpProvider;
+use c975L\CardBundle\Mcp\CardRows;
 use c975L\CardBundle\Repository\CardBackRepository;
 use c975L\CardBundle\Repository\CardSkinRepository;
 use c975L\CardBundle\Service\BackStyles;
-use c975L\ConfigBundle\Service\ConfigServiceInterface;
 use Doctrine\ORM\EntityManagerInterface;
 use Mcp\Server\Exception\ToolCallException;
 use PHPUnit\Framework\TestCase;
-use Symfony\Bundle\SecurityBundle\Security;
 
 class CardMcpProviderTest extends TestCase
 {
+    use CardGuardTrait;
+
     // The tools named under the "card" key, the writing ones flagged
     public function testTools(): void
     {
@@ -31,8 +33,9 @@ class CardMcpProviderTest extends TestCase
 
         $this->assertSame('card', $this->provider()->getMcpKey());
         $this->assertStringContainsString('at once', $this->provider()->getMcpInstructions());
-        $this->assertSame(['card_back_list', 'card_back_get', 'card_back_create', 'card_back_edit', 'card_skin_list'], array_map(static fn ($tool): string => $tool->name, $tools));
-        $this->assertSame([false, false, true, true, false], array_map(static fn ($tool): bool => $tool->writes, $tools));
+        $this->assertSame(['card_back_list', 'card_back_get', 'card_back_create', 'card_back_edit', 'card_skin_list', 'card_skin_get', 'card_skin_create', 'card_skin_edit', 'card_sale', 'card_delete'], array_map(static fn ($tool): string => $tool->name, $tools));
+        $this->assertSame([false, false, true, true, false, false, true, true, true, true], array_map(static fn ($tool): bool => $tool->writes, $tools));
+        $this->assertSame(['card_delete'], array_values(array_map(static fn ($tool): string => $tool->name, array_filter($tools, static fn ($tool): bool => $tool->destroys))));
         $this->assertStringContainsString('at once', $tools[3]->description);
     }
 
@@ -129,11 +132,10 @@ class CardMcpProviderTest extends TestCase
     // The provider for an account editing the backs and skins or not
     private function provider(?CardBackRepository $repository = null, ?EntityManagerInterface $entityManager = null, bool $granted = true): CardMcpProvider
     {
-        $config = $this->createStub(ConfigServiceInterface::class);
-        $config->method('get')->willReturn('ROLE_EDITOR');
-        $security = $this->createStub(Security::class);
-        $security->method('isGranted')->willReturn($granted);
+        $guard = $this->guard($granted ? ['site-role-editor'] : []);
+        $rows = new CardRows($guard);
+        $adminTools = new CardAdminTools($guard, $rows, $this->createStub(CardBackRepository::class), $this->createStub(CardSkinRepository::class), $this->createStub(EntityManagerInterface::class));
 
-        return new CardMcpProvider($repository ?? $this->createStub(CardBackRepository::class), $this->createStub(CardSkinRepository::class), new BackStyles([]), $entityManager ?? $this->createStub(EntityManagerInterface::class), $config, $security);
+        return new CardMcpProvider($repository ?? $this->createStub(CardBackRepository::class), $this->createStub(CardSkinRepository::class), new BackStyles([]), $entityManager ?? $this->createStub(EntityManagerInterface::class), $rows, $adminTools);
     }
 }

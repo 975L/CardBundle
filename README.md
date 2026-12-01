@@ -297,7 +297,7 @@ ConfigBundle and UiBundle expose a long list of contribution points, and not bra
 
 ## MCP tools
 
-The card backs and skins bring their tools to the site's MCP endpoint, `/api/mcp`, which c975l/core-bundle serves and opens (see its README, "Opening the site to AI agents"): `Mcp\CardMcpProvider`, under the `card` key of the agent tokens, for an account holding `site-role-editor` as on the back office. An agent's edit of a card back already visible shows on the site at once, as an editor's would; what it adds stays hidden until a human publishes it.
+The card backs and skins bring their tools to the site's MCP endpoint, `/api/mcp`, which c975l/core-bundle serves and opens (see its README, "Opening the site to AI agents"): `Mcp\CardMcpProvider`, under the `card` key of the agent tokens, for an account holding `site-role-editor` as on the back office. An agent's edit of a card back already visible shows on the site at once, as an editor's would; what it adds stays unpublished until an administrator prices and publishes it (`Mcp\CardAdminTools`, checked with `McpGuard`).
 
 | Tool | Does |
 | --- | --- |
@@ -306,6 +306,11 @@ The card backs and skins bring their tools to the site's MCP endpoint, `/api/mcp
 | `card_back_create` | An unpublished back added, neither standard nor priced, with its `name` and an optional `tone` and `effect`, its slug made unique; pictures, price and publishing stay a human's |
 | `card_back_edit` | Only the `name`, `tone` or `effect` given of a `back` changed, its slug locked as on the back office |
 | `card_skin_list` | The skins whose name holds the `search` words, every skin without them, unpublished ones included, with the packs each dresses |
+| `card_skin_get` | A `skin`: name, slug, price in cents, tax, rank, published and the packs it has a picture for |
+| `card_skin_create` | A skin added unpublished, its slug kept unique; its pictures are uploaded pack by pack on the back office |
+| `card_skin_edit` | A `skin` renamed, its slug kept |
+| `card_sale` | Admin: only the `price` in cents, `vat`, `position` or `published` given of a `back` or a `skin` changed, and a back made the `standard` one, the others unmarked as its screen does |
+| `card_delete` | Admin: a back or a skin deleted when nobody holds it, unpublished otherwise, which keeps the purchases |
 
 ---
 

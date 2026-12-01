@@ -1,5 +1,13 @@
 # Changelog
 
+## v1.9.0
+
+MCP tools for skins, prices, publication and deletion of backs and skins
+
+- Added `card_skin_get`, `card_skin_create`, `card_skin_edit`, and for administrators `card_sale` and `card_delete` (`Mcp\CardAdminTools`) (30/11/2026)
+- Added `Mcp\CardRows`, the roles, name and unique slug the card tools share (01/12/2026)
+- Requires `c975l/core-bundle` ^1.107 for `McpGuard` (30/11/2026)
+
 ## v1.8.1
 
 Ghostscript given time by the page on a long series
