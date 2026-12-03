@@ -1,5 +1,12 @@
 # Changelog
 
+## v1.9.1
+
+Security policy, CI actions pinned by SHA
+
+- Added `SECURITY.md`, vulnerabilities reported privately through GitHub (03/12/2026)
+- CI actions pinned by SHA, kept up to date by Dependabot (03/12/2026)
+
 ## v1.9.0
 
 MCP tools for skins, prices, publication and deletion of backs and skins
