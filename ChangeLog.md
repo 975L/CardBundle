@@ -1,5 +1,11 @@
 # Changelog
 
+## v1.9.4
+
+Rector and PHPStan pinned
+
+- Rector and PHPStan pinned in require-dev to the versions checked on every c975L bundle, Rector no longer installed by the CI (04/12/2026)
+
 ## v1.9.3
 
 OpenSSF Scorecard
