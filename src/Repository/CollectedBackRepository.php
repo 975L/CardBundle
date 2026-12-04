@@ -33,8 +33,8 @@ class CollectedBackRepository extends ServiceEntityRepository implements HolderS
             ->join('cb.back', 'b')
             ->andWhere('cb.holder = :holder')
             ->setParameter('holder', $holder)
-            ->orderBy('cb.createdAt', 'ASC')
-            ->addOrderBy('cb.id', 'ASC')
+            ->orderBy('cb.createdAt', \SortDirection::Ascending)
+            ->addOrderBy('cb.id', \SortDirection::Ascending)
             ->getQuery()
             ->getResult();
     }

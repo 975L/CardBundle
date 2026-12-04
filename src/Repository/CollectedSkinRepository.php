@@ -34,8 +34,8 @@ class CollectedSkinRepository extends ServiceEntityRepository implements HolderS
             ->join('cs.skin', 's')
             ->andWhere('cs.holder = :holder')
             ->setParameter('holder', $holder)
-            ->orderBy('cs.createdAt', 'ASC')
-            ->addOrderBy('cs.id', 'ASC')
+            ->orderBy('cs.createdAt', \SortDirection::Ascending)
+            ->addOrderBy('cs.id', \SortDirection::Ascending)
             ->getQuery()
             ->getResult();
     }

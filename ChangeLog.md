@@ -1,5 +1,12 @@
 # Changelog
 
+## v1.9.5
+
+Quality tools updated
+
+- Quality tools updated to PHPStan 2.4.0 and Rector 2.9.3, Rector's new rules applied (04/12/2026)
+- Requires `doctrine/orm` ^3.8, whose query builder takes the `\SortDirection` enum (04/12/2026)
+
 ## v1.9.4
 
 Rector and PHPStan pinned
