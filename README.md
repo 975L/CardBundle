@@ -3,6 +3,7 @@
 [![GitHub](https://img.shields.io/github/license/975L/CardBundle)](https://github.com/975L/CardBundle/blob/main/LICENSE)
 [![Packagist Version](https://img.shields.io/packagist/v/c975l/card-bundle)](https://packagist.org/packages/c975l/card-bundle)
 [![PHP Version](https://img.shields.io/packagist/php-v/c975l/card-bundle)](https://packagist.org/packages/c975l/card-bundle)
+[![OpenSSF Scorecard](https://api.scorecard.dev/projects/github.com/975L/CardBundle/badge)](https://scorecard.dev/viewer/?uri=github.com/975L/CardBundle)
 
 <p align="center"><img src=".github/images/CardBundle.svg" alt="CardBundle"></p>
 

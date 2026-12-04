@@ -1,5 +1,11 @@
 # Changelog
 
+## v1.9.3
+
+OpenSSF Scorecard
+
+- OpenSSF Scorecard run weekly, its badge in the README (04/12/2026)
+
 ## v1.9.2
 
 CI actions bumped, Dependabot grouped in one pull request
