@@ -104,7 +104,7 @@
             </trans-unit>
             <trans-unit id="BFeTy4P">
                 <source>description.guided_step_card_export_follow</source>
-                <target>Rechargez le tableau de bord : la tuile dit l'étape en cours, l'échec et son message, ou la date du dernier export. Pour une seule série, la commande card:export en terminal fait le même travail.</target>
+                <target>Rechargez le tableau de bord : la tuile dit l'étape en cours, l'échec et son message, ou la date du dernier export. Pour une seule série, la commande card:export en terminal fait le même travail. Les fichiers arrivent dans le dossier du réglage « Dossier des cartes exportées », ou dans le projet s'il est vide.</target>
             </trans-unit>
             <trans-unit id="0C_qfFQ">
                 <source>description.guided_step_card_export_open</source>

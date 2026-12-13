@@ -104,7 +104,7 @@
             </trans-unit>
             <trans-unit id="BFeTy4P">
                 <source>description.guided_step_card_export_follow</source>
-                <target>Recargue el panel: el mosaico indica el paso en curso, el error y su mensaje, o la fecha de la última exportación. Para una sola serie, el comando card:export en un terminal hace el mismo trabajo.</target>
+                <target>Recargue el panel: el mosaico indica el paso en curso, el error y su mensaje, o la fecha de la última exportación. Para una sola serie, el comando card:export en un terminal hace el mismo trabajo. Los archivos llegan a la carpeta del ajuste «Carpeta de las cartas exportadas», o al proyecto si está vacío.</target>
             </trans-unit>
             <trans-unit id="0C_qfFQ">
                 <source>description.guided_step_card_export_open</source>

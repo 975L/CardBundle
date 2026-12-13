@@ -1,0 +1,15 @@
+<?xml version="1.0"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+    <file source-language="en" target-language="fr" datatype="plaintext" original="site_config.fr.xlf">
+        <body>
+            <trans-unit id="gk4GjLH">
+                <source>description.card_export_directory</source>
+                <target>Où le poste local écrit l'export des cartes (papier, images et vidéos), un chemin absolu ou commençant par ~/, ex. ~/Documents/Cartes. Vide : le projet lui-même</target>
+            </trans-unit>
+            <trans-unit id="sfBpWA1">
+                <source>label.card_export_directory</source>
+                <target>Dossier des cartes exportées</target>
+            </trans-unit>
+        </body>
+    </file>
+</xliff>

@@ -69,7 +69,7 @@ Each interface is tagged by autoconfiguration, so implementing it is all it take
 
 - One command, `card:export [target] [--force]`, and one dashboard tile: never write a site command or a site exporter around Chrome, Ghostscript or ffmpeg, hand the pages to `CardExportSourceInterface`.
 - A page must render the same twice: no date, random id or token in it, or its fingerprint moves at every run and the export redoes it every time.
-- Paths are relative to the project, outside `public/`; two items never write the same file.
+- Paths are relative to the project, outside `public/`, or to the folder `card-export-directory` names when it is set (a folder of the local machine); two items never write the same file.
 - A social page exposes `still()` and `frame(t)` (seconds, 7 s at 30 fps).
 - The site routes `c975L\CardBundle\Message\ExportCardsMessage` to its async transport.
 

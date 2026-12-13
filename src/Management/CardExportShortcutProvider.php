@@ -12,9 +12,9 @@ namespace c975L\CardBundle\Management;
 
 use c975L\CardBundle\Controller\Management\CardExportController;
 use c975L\CardBundle\Export\CardExporter;
+use c975L\CardBundle\Export\ExportDirectory;
 use c975L\CardBundle\Export\ExportStatus;
 use c975L\ConfigBundle\Management\ShortcutProviderInterface;
-use Symfony\Component\DependencyInjection\Attribute\Autowire;
 use Symfony\Contracts\Translation\TranslatorInterface;
 
 // The export as a dashboard tile, shown only where it can run: Chrome and Ghostscript are installed locally and not on the managed production server
@@ -27,8 +27,7 @@ class CardExportShortcutProvider implements ShortcutProviderInterface
         private readonly CardExporter $cardExporter,
         private readonly ExportStatus $status,
         private readonly TranslatorInterface $translator,
-        #[Autowire(param: 'kernel.project_dir')]
-        private readonly string $projectDir,
+        private readonly ExportDirectory $directory,
     ) {
     }
 
@@ -58,7 +57,12 @@ class CardExportShortcutProvider implements ShortcutProviderInterface
         if (null !== $current) {
             return $this->translator->trans(self::STATES[$current['state']], ['%detail%' => $this->detail($current['detail'])], 'card');
         }
-        $stateFile = $this->projectDir . '/' . CardExporter::STATE_FILE;
+        // A folder refused is told by the run, the dashboard showing its tile all the same
+        try {
+            $stateFile = $this->directory->stateFile();
+        } catch (\InvalidArgumentException) {
+            return '';
+        }
 
         return is_file($stateFile)
             ? $this->translator->trans('label.export_last', ['%date%' => $this->status->localTime((int) filemtime($stateFile), 'd/m/Y H:i')], 'card')

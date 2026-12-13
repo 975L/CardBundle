@@ -104,7 +104,7 @@
             </trans-unit>
             <trans-unit id="BFeTy4P">
                 <source>description.guided_step_card_export_follow</source>
-                <target>Reload the dashboard: the tile shows the current step, the failure and its message, or the date of the last export. For a single series, the card:export command in a terminal does the same job.</target>
+                <target>Reload the dashboard: the tile shows the current step, the failure and its message, or the date of the last export. For a single series, the card:export command in a terminal does the same job. The files land in the folder of the "Folder of the exported cards" setting, or in the project when it is empty.</target>
             </trans-unit>
             <trans-unit id="0C_qfFQ">
                 <source>description.guided_step_card_export_open</source>

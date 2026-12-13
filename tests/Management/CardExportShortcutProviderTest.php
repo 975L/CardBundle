@@ -11,6 +11,7 @@
 namespace c975L\CardBundle\Tests\Management;
 
 use c975L\CardBundle\Export\CardExporter;
+use c975L\CardBundle\Export\ExportDirectory;
 use c975L\CardBundle\Export\ExportStatus;
 use c975L\CardBundle\Management\CardExportShortcutProvider;
 use c975L\ConfigBundle\Service\ConfigServiceInterface;
@@ -66,9 +67,18 @@ class CardExportShortcutProviderTest extends TestCase
     // Nothing under way, the date of the last run
     public function testTheLastRunIsDated(): void
     {
-        new Filesystem()->dumpFile($this->project . '/' . CardExporter::STATE_FILE, '{}');
+        new Filesystem()->dumpFile($this->directory()->stateFile(), '{}');
 
         $this->assertStringStartsWith('label.export_cards (label.export_last[', $this->label());
+    }
+
+    // A folder refused leaves the dashboard its tile
+    public function testAFolderRefusedLeavesTheTile(): void
+    {
+        $config = $this->createStub(ConfigServiceInterface::class);
+        $config->method('get')->willReturn('cards');
+
+        $this->assertSame('label.export_cards', $this->provider(true, new ExportDirectory($config, $this->project))->getShortcuts()[0]['label']);
     }
 
     private function label(): string
@@ -76,7 +86,7 @@ class CardExportShortcutProviderTest extends TestCase
         return $this->provider(true)->getShortcuts()[0]['label'];
     }
 
-    private function provider(bool $available): CardExportShortcutProvider
+    private function provider(bool $available, ?ExportDirectory $directory = null): CardExportShortcutProvider
     {
         $cardExporter = $this->createStub(CardExporter::class);
         $cardExporter->method('isAvailable')->willReturn($available);
@@ -85,6 +95,12 @@ class CardExportShortcutProviderTest extends TestCase
         $translator = $this->createStub(TranslatorInterface::class);
         $translator->method('trans')->willReturnCallback(static fn (string $id, array $parameters = []): string => $id . ([] === $parameters ? '' : '[' . implode(',', $parameters) . ']'));
 
-        return new CardExportShortcutProvider($cardExporter, $this->status, $translator, $this->project);
+        return new CardExportShortcutProvider($cardExporter, $this->status, $translator, $directory ?? $this->directory());
+    }
+
+    // No folder set, the files under the project
+    private function directory(): ExportDirectory
+    {
+        return new ExportDirectory($this->createStub(ConfigServiceInterface::class), $this->project);
     }
 }

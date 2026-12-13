@@ -11,6 +11,7 @@
 namespace c975L\CardBundle\Tests\Management;
 
 use c975L\CardBundle\Export\CardExporter;
+use c975L\CardBundle\Export\ExportDirectory;
 use c975L\CardBundle\Export\ExportStatus;
 use c975L\CardBundle\Management\BackThumbnailsShortcutProvider;
 use c975L\CardBundle\Management\CardExportShortcutProvider;
@@ -35,7 +36,7 @@ class ManagementTargetsTest extends ManagementTargetsTestCase
             new MenuProvider($this->createStub(ConfigServiceInterface::class)),
             // The guided projects generate their urls, so they take the recorders this test case reads them back from
             new CardGuidedProjectProvider($this->adminUrlGenerator(), $this->createStub(ConfigServiceInterface::class), $this->urlGenerator(), $cardExporter, $backThumbnailMaker),
-            new CardExportShortcutProvider($cardExporter, $this->createStub(ExportStatus::class), $this->createStub(TranslatorInterface::class), sys_get_temp_dir()),
+            new CardExportShortcutProvider($cardExporter, $this->createStub(ExportStatus::class), $this->createStub(TranslatorInterface::class), new ExportDirectory($this->createStub(ConfigServiceInterface::class), sys_get_temp_dir())),
             new BackThumbnailsShortcutProvider($backThumbnailMaker, $this->createStub(TranslatorInterface::class)),
         ];
     }

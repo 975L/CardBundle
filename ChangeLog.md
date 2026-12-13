@@ -1,5 +1,12 @@
 # Changelog
 
+## v1.10.0
+
+Cards exported to a folder of one's choice
+
+- New `card-export-directory` setting: the cards export and its state written to that folder of the local machine instead of the project (13/12/2026)
+- [BC-Break] `CardExporter::STATE_FILE` removed, `CardExporter` and `CardExportShortcutProvider` taking an `ExportDirectory` (13/12/2026)
+
 ## v1.9.7
 
 EasyAdmin 5.11 required

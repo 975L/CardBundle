@@ -139,7 +139,7 @@ The skins add three tables, `card_skin`, `card_skin_picture` and `card_collected
 
 ### Nothing to register by hand
 
-No route to import, no config key: the menu entry, the guided projects, the account export, the anonymization listener and the site's own implementations (see [what the site plugs in](#what-the-site-plugs-in)) are picked up by autoconfiguration. A back's or a skin's picture goes through UiBundle's `block_media` upload mapping, under `public/medias/cards/backs/` and `public/medias/cards/skins/`, at the size of a card face (800 px, its thumbnail 500).
+No route to import, no config key to fill: the menu entry, the guided projects, the account export, the anonymization listener and the site's own implementations (see [what the site plugs in](#what-the-site-plugs-in)) are picked up by autoconfiguration. A back's or a skin's picture goes through UiBundle's `block_media` upload mapping, under `public/medias/cards/backs/` and `public/medias/cards/skins/`, at the size of a card face (800 px, its thumbnail 500).
 
 ---
 
@@ -246,7 +246,9 @@ One export, `php bin/console card:export [target] [--force]` or the dashboard ti
 
 `PageRenderer` gives the source what a page opened from disk needs: `stylesheets($paths, $screen)` (urls put onto the disk, the print rules dropped on screen) and `onDisk($html)` (images loaded eagerly, site and AssetMapper paths put onto the disk).
 
-It is idempotent: each item's fingerprint — its pages, and the date and size of every file they read — is kept in `Construction/card-export.json`, and an item whose fingerprint has not moved, its files still there, is left as it is. The first run shoots everything; the next one only what was edited. A full run also removes the files of what the site no longer exports; a target (read by the site: a series, a card) never removes anything. The site routes `c975L\CardBundle\Message\ExportCardsMessage` to its async transport, or the tile runs inside the request, with no time limit. Only one run at a time: a second, from the tile or the terminal, is refused while one is under way.
+It is idempotent: each item's fingerprint — its pages, and the date and size of every file they read — is kept in `card-export.json`, and an item whose fingerprint has not moved, its files still there, is left as it is. The first run shoots everything; the next one only what was edited. A full run also removes the files of what the site no longer exports; a target (read by the site: a series, a card) never removes anything. The site routes `c975L\CardBundle\Message\ExportCardsMessage` to its async transport, or the tile runs inside the request, with no time limit. Only one run at a time: a second, from the tile or the terminal, is refused while one is under way.
+
+The paths a source gives are relative to the project, the state being `Construction/card-export.json`. Set `card-export-directory` (`~/Documents/Cards`) to have the files and their state written out of it: the paths are then relative to that folder. It names a folder of the machine running the export, and is read nowhere else.
 
 ## What the site plugs in
 
@@ -283,7 +285,6 @@ ConfigBundle and UiBundle expose a long list of contribution points, and not bra
 
 | Point | Why not |
 | --- | --- |
-| Config keys (`configs.json`) | it reads only the core's `site-role-editor`, and the limit is UiBundle's favorites one |
 | "What's new" (`whatsnew.json`) | prose to be written when the bundle is actually deployed somewhere, not before — its guided projects are written, see above |
 | Maintenance task | nothing here runs on a schedule: a card is given by the site's own call, and a collection only goes with its account |
 | The catalogue | the cards are the site's own entities, named here by reference |

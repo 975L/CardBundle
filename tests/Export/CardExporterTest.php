@@ -12,6 +12,7 @@ namespace c975L\CardBundle\Tests\Export;
 
 use c975L\CardBundle\Export\CardExporter;
 use c975L\CardBundle\Export\CardExportSourceInterface;
+use c975L\CardBundle\Export\ExportDirectory;
 use c975L\CardBundle\Export\ExportStatus;
 use c975L\CardBundle\Export\PageRenderer;
 use c975L\CardBundle\Export\PdfItem;
@@ -160,7 +161,34 @@ class CardExporterTest extends TestCase
         $this->assertSame(1608.0, CardExporter::imagesTimeout(402));
     }
 
-    private function exporter(): CardExporter
+    // A folder set takes the files and the state out of the project
+    public function testTheFolderSetTakesTheFiles(): void
+    {
+        $folder = $this->project . '/elsewhere';
+        $this->items = [new PdfItem('paper/a.pdf', 'A')];
+
+        $this->assertSame(['made' => 1, 'kept' => 0, 'removed' => 0], $this->exporter($folder)->export());
+        $this->assertSame(['made' => 0, 'kept' => 1, 'removed' => 0], $this->exporter($folder)->export());
+        $this->assertFileExists($folder . '/paper/a.pdf');
+        $this->assertFileExists($folder . '/card-export.json');
+        $this->assertFileDoesNotExist($this->project . '/paper/a.pdf');
+    }
+
+    // A folder refused fails before the run is marked under way, so the next one is not refused
+    public function testAFolderRefusedLeavesNoRunUnderWay(): void
+    {
+        $this->items = [new PdfItem('paper/a.pdf', 'A')];
+        try {
+            $this->exporter('cards')->export();
+            $this->fail('Refused');
+        } catch (\InvalidArgumentException) {
+        }
+
+        $this->assertFalse(new ExportStatus($this->createStub(ConfigServiceInterface::class), $this->project, 'test')->isRunning());
+        $this->assertSame(['made' => 1, 'kept' => 0, 'removed' => 0], $this->exporter()->export());
+    }
+
+    private function exporter(string $folder = ''): CardExporter
     {
         $source = $this->createStub(CardExportSourceInterface::class);
         $source->method('getExportItems')->willReturnCallback(fn (): array => $this->items);
@@ -181,8 +209,10 @@ class CardExporterTest extends TestCase
             }
         });
 
-        $status = new ExportStatus($this->createStub(ConfigServiceInterface::class), $this->project, 'test');
+        // Only the export folder is set, the timezone the status reads left empty
+        $config = $this->createStub(ConfigServiceInterface::class);
+        $config->method('get')->willReturnCallback(static fn (string $key): string => 'card-export-directory' === $key ? $folder : '');
 
-        return new CardExporter([$source], $renderer, $status, $this->project, 'test');
+        return new CardExporter([$source], $renderer, new ExportStatus($config, $this->project, 'test'), new ExportDirectory($config, $this->project), $this->project, 'test');
     }
 }

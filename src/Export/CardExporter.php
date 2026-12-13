@@ -14,12 +14,9 @@ use Symfony\Component\DependencyInjection\Attribute\Autowire;
 use Symfony\Component\DependencyInjection\Attribute\AutowireIterator;
 use Symfony\Component\Filesystem\Filesystem;
 
-// The one export of the cards, paper and social networks alike, from what the site's sources hand over (see CardExportSourceInterface): Chrome prints each document to PDF and Ghostscript draws its faces, Chrome held open shoots the posts and the frames ffmpeg puts together into the videos. Idempotent: an item whose fingerprint has not moved since the last run is left as it is (see ExportState), so a run after a single edit only redoes that edit. The files land where the site says, under the project and outside public/, kept from one run to the next - and pruned of what a full run no longer exports
+// The one export of the cards, paper and social networks alike, from what the site's sources hand over (see CardExportSourceInterface): Chrome prints each document to PDF and Ghostscript draws its faces, Chrome held open shoots the posts and the frames ffmpeg puts together into the videos. Idempotent: an item whose fingerprint has not moved since the last run is left as it is (see ExportState), so a run after a single edit only redoes that edit. The files land where the site says, under the project and outside public/ or in the folder set (see ExportDirectory), kept from one run to the next - and pruned of what a full run no longer exports
 class CardExporter
 {
-    // The state of the last runs, beside the files it describes
-    public const string STATE_FILE = 'Construction/card-export.json';
-
     // The still image, 4:5 as Instagram crops the feed, and the video, 9:16 for Reels and Shorts, its length being what frame(t) of the page plays
     public const int POST_WIDTH = 1080;
     public const int POST_HEIGHT = 1350;
@@ -47,6 +44,7 @@ class CardExporter
         private readonly iterable $sources,
         private readonly PageRenderer $renderer,
         private readonly ExportStatus $status,
+        private readonly ExportDirectory $directory,
         #[Autowire(param: 'kernel.project_dir')]
         private readonly string $projectDir,
         #[Autowire(param: 'kernel.environment')]
@@ -65,7 +63,7 @@ class CardExporter
     /**
      * @return array{made: int, kept: int, removed: int}
      *
-     * @throws \InvalidArgumentException when the target names nothing
+     * @throws \InvalidArgumentException when the target names nothing or the folder set is refused
      * @throws \RuntimeException         when a renderer is missing or fails
      */
     public function export(?string $target = null, bool $force = false, ?\Closure $notify = null): array
@@ -75,10 +73,11 @@ class CardExporter
             throw new \RuntimeException('An export is already running.');
         }
 
+        // A folder refused fails before the run is marked under way, or the next one would be refused for good
         $items = $this->items($target);
+        $stateFile = $this->directory->stateFile();
         $this->status->step(ExportStatus::PREPARING);
         $this->running = true;
-        $stateFile = $this->absolute(self::STATE_FILE);
         $workDir = $this->workDir();
 
         $counts = ['made' => 0, 'kept' => 0, 'removed' => 0];
@@ -169,11 +168,11 @@ class CardExporter
         return $items;
     }
 
-    // A path the source gives, kept under the project
+    // A path the source gives, kept under the folder the export writes to
     private static function assertRelative(string $path): void
     {
         if ('' === $path || str_starts_with($path, '/') || str_contains($path, '..') || str_starts_with($path, 'public/')) {
-            throw new \InvalidArgumentException(\sprintf('Export path refused: "%s". Expected a path relative to the project, outside public/.', $path));
+            throw new \InvalidArgumentException(\sprintf('Export path refused: "%s". Expected a relative path, outside public/.', $path));
         }
     }
 
@@ -325,7 +324,7 @@ class CardExporter
 
     private function absolute(string $path): string
     {
-        return $this->projectDir . '/' . $path;
+        return $this->directory->path($path);
     }
 
     // Each item told to whoever asked - the console, the log - and to the tile

@@ -1,0 +1,13 @@
+[
+    {
+        "label": "label.card_export_directory",
+        "slug": "card-export-directory",
+        "sensitive": false,
+        "restricted": true,
+        "value": null,
+        "kind": "text",
+        "group": "media",
+        "severity": null,
+        "description": "description.card_export_directory"
+    }
+]
