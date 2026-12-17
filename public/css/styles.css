@@ -61,7 +61,7 @@
   content: "";
   position: absolute;
   inset: 0;
-  background: radial-gradient(ellipse at 50% 45%, transparent 30%, rgb(var(--back-shade)/70%) 80%), linear-gradient(180deg, rgb(var(--back-shade)/35%), transparent 30%, transparent 55%, rgb(var(--back-shade)/92%));
+  background: radial-gradient(ellipse at 50% 45%, transparent 30%, rgb(var(--back-shade) / 70%) 80%), linear-gradient(180deg, rgb(var(--back-shade) / 35%), transparent 30%, transparent 55%, rgb(var(--back-shade) / 92%));
 }
 
 .card-back__rule {
@@ -107,7 +107,7 @@
 
 /* The basket's message on a row of its own */
 .card-back-choices > :not(.card-back-choice) {
-  grid-column: 1/-1;
+  grid-column: 1 / -1;
 }
 
 .card-back-choice {

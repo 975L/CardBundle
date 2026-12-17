@@ -1,5 +1,11 @@
 # Changelog
 
+## v1.10.1
+
+Card back and skin screens no longer failing on a lower-case currency
+
+- Price fields of the card backs and skins taking the site's currency in upper case (17/12/2026)
+
 ## v1.10.0
 
 Cards exported to a folder of one's choice

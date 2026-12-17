@@ -83,7 +83,7 @@ class CardSkinCrudController extends AbstractCrudController
             ->onlyOnForms();
 
         yield MoneyField::new('price', t('label.back_price', [], 'card'))
-            ->setCurrency($this->cardCatalog->currency())
+            ->setCurrency(strtoupper($this->cardCatalog->currency()))
             ->setStoredAsCents()
             ->setHelp(t('help.skin_price', [], 'card'));
 
