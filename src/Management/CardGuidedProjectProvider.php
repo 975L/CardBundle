@@ -18,15 +18,17 @@ use c975L\CardBundle\Controller\Management\CardSkinCrudController;
 use c975L\CardBundle\Controller\Management\CardSkinPictureCrudController;
 use c975L\CardBundle\Export\CardExporter;
 use c975L\CardBundle\Service\BackThumbnailMaker;
-use c975L\ConfigBundle\Management\GuidedProjectProviderInterface;
+use c975L\ConfigBundle\Management\AbstractGuidedProjectProvider;
 use c975L\ConfigBundle\Service\ConfigServiceInterface;
 use EasyCorp\Bundle\EasyAdminBundle\Config\Action;
 use EasyCorp\Bundle\EasyAdminBundle\Router\AdminUrlGeneratorInterface;
 use Symfony\Component\Routing\Generator\UrlGeneratorInterface;
 
 // This bundle's guided projects, in the 11000 block GuidedProjectProviderInterface reserves them. Only the opening step carries an url: from there the parcours walks the screen the user has been sent to, highlighting the field they are meant to use next
-class CardGuidedProjectProvider implements GuidedProjectProviderInterface
+class CardGuidedProjectProvider extends AbstractGuidedProjectProvider
 {
+    protected const string TRANSLATION_DOMAIN = 'card';
+
     public function __construct(
         private readonly AdminUrlGeneratorInterface $adminUrlGenerator,
         private readonly ConfigServiceInterface $configService,
@@ -120,31 +122,6 @@ class CardGuidedProjectProvider implements GuidedProjectProviderInterface
             ['key' => 'run', 'highlight' => 'form[action$="/card/back-thumbnails"] button'],
             ['key' => 'done'],
         ]);
-    }
-
-    // A project and its steps, every key named after its slug
-    /** @param list<array<string, string>> $steps */
-    private static function project(string $name, int $order, string $role, array $steps): array
-    {
-        return [
-            'slug' => str_replace('_', '-', $name),
-            'label' => 'label.guided_project_' . $name,
-            'description' => 'description.guided_project_' . $name,
-            'translation_domain' => 'card',
-            'order' => $order,
-            'role' => $role,
-            'steps' => array_map(static function (array $step) use ($name): array {
-                $key = $step['key'];
-                unset($step['key']);
-
-                return [
-                    'label' => 'label.guided_step_' . $name . '_' . $key,
-                    'description' => 'description.guided_step_' . $name . '_' . $key,
-                    'narration' => 'narration.guided_step_' . $name . '_' . $key,
-                    ...$step,
-                ];
-            }, $steps),
-        ];
     }
 
     // The listing a parcours opens on
