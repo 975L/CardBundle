@@ -15,8 +15,6 @@
 
 ▶ [Watch the film](https://youtu.be/KQlQ3dAApnw) · [CardBundle's page](https://bundles.975l.com/en/pages/card-bundle)
 
-> **BUNDLE UNDER DEVELOPMENT — USE AT YOUR OWN RISK**
-
 > **TL;DR** — CardBundle keeps each player's card collection, first on their device and then on their account once they sign in, without ever owning the cards themselves: the catalogue stays the site's. It adds card backs and skins to win, choose or buy, and the plumbing a mobile app's API needs. It rests on CoreBundle; install it with Composer, then follow the installation steps.
 
 ## What you get
