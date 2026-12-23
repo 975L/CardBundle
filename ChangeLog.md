@@ -1,5 +1,12 @@
 # Changelog
 
+## v1.10.4
+
+Prices of backs and skins without their zeros
+
+- `BackChoice`: price written without its decimals when they are zeros, "1 €" yet "1,50 €" (23/12/2026)
+- Required `c975l/payment-bundle` ^6.39.5 (23/12/2026)
+
 ## v1.10.3
 
 Under development warning and Composer stability settings removed

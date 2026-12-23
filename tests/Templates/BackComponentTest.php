@@ -46,7 +46,7 @@ class BackComponentTest extends TestCase
         $this->assertStringContainsString('name="{{ kind }}" value="{{ choice.slug }}"', $choice);
         $this->assertStringContainsString('name="_token"', $choice);
         $this->assertStringContainsString("csrf_token('submit')", $choice);
-        $this->assertStringContainsString("format_currency(currency ?: config('shop-currency') ?: 'EUR')", $choice);
+        $this->assertStringContainsString("choice.price|payment_short_price(currency ?: config('shop-currency') ?: 'EUR')", $choice);
         $this->assertStringContainsString("'" . SkinBasketItemProvider::KIND . "' : '" . BackBasketItemProvider::KIND . "'", $this->read('templates/components/_back_buy.html.twig'));
     }
 

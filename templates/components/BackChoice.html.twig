@@ -2,7 +2,7 @@
 {% props choice, name, chooseUrl, currency = null, kind = 'back', pack = null %}
 {% set dialogId = kind ~ '-' ~ choice.slug ~ (pack ? '-' ~ pack|lower : '') %}
 {% set drawn %}{% block content %}{% endblock %}{% endset %}
-{% set price = (choice.forSale ?? false) ? (choice.price / 100)|format_currency(currency ?: config('shop-currency') ?: 'EUR') : null %}
+{% set price = (choice.forSale ?? false) ? choice.price|payment_short_price(currency ?: config('shop-currency') ?: 'EUR') : null %}
 <div class="card-back-choice{{ choice.chosen ? ' is-chosen' }}{{ choice.held ? '' : ' is-locked' }}">
 	<div class="card-back-choice__preview">{{ drawn }}</div>
 	<span class="card-back-choice__name">{{ name }}</span>
