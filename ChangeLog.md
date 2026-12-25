@@ -1,5 +1,11 @@
 # Changelog
 
+## v1.10.5
+
+Contact address of the 975L Community
+
+- Contact address of the 975L Community author given in `composer.json` (25/12/2026)
+
 ## v1.10.4
 
 Prices of backs and skins without their zeros
