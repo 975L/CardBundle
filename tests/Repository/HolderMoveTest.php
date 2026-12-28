@@ -91,7 +91,7 @@ class HolderMoveTest extends TestCase
         });
         $connection->method('transactional')->willReturnCallback(static fn (\Closure $move): mixed => $move($connection));
 
-        new $class($this->registry($connection, $class))->$method(...$arguments);
+        new $class($this->registry($connection, $class))->{$method}(...$arguments);
 
         return $statements;
     }

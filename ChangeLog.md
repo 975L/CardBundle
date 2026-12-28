@@ -1,5 +1,11 @@
 # Changelog
 
+## v1.10.7
+
+Braces around the dynamic method call of a test
+
+- Tests: braces around the dynamic method call of `HolderMoveTest` (28/12/2026)
+
 ## v1.10.6
 
 CI no longer failing on an outage of Codacy
