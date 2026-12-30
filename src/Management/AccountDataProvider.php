@@ -21,7 +21,7 @@ use c975L\CardBundle\Service\CardHolder;
 use c975L\ConfigBundle\Account\AccountDataProviderInterface;
 use c975L\ConfigBundle\Contract\UserInterface;
 
-// The cards part of a member's data export (ConfigBundle's /account/export): every card, every back and every skin held. The "Ma collection" section of the account page is the site's own, its count and its link being the site's collection
+// Cards part of the member data export, the account section being left to the site
 class AccountDataProvider implements AccountDataProviderInterface
 {
     public function __construct(

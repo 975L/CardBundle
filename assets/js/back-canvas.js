@@ -1,4 +1,12 @@
-// What a site's own back controller extends to draw on a card back (see templates/components/Back.html.twig, its "controller"): a canvas laid over the back, drawn while in view only, an index possibly holding dozens of them, and once only for who asked for less motion. The site writes paint(context, time), and wanted() to leave a back without a canvas
+/*
+ * (c) 2026: 975L <contact@975l.com>
+ * (c) 2026: Laurent Marquet <laurent.marquet@laposte.net>
+ *
+ * This source file is subject to the MIT license that is bundled
+ * with this source code in the file LICENSE.
+ */
+
+// Base for a site back controller drawing on a canvas, only in view and once for reduced-motion visitors
 import { Controller } from "@hotwired/stimulus";
 
 const reduce = window.matchMedia("(prefers-reduced-motion: reduce)");

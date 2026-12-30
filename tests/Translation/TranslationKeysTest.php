@@ -19,7 +19,7 @@ use PHPUnit\Framework\Attributes\DataProvider;
 use PHPUnit\Framework\TestCase;
 use Symfony\Component\Routing\Generator\UrlGeneratorInterface;
 
-// Every key the code names is shipped in the three languages - read off the code itself, the enums and the guided project building theirs from a value, which a search of the sources for literal keys would never see
+// Every translation key named in code ships in three languages, read from code including enum-built ones
 class TranslationKeysTest extends TestCase
 {
     /** @return iterable<string, array{string}> */

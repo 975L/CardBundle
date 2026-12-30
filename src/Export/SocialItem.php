@@ -10,7 +10,7 @@
 
 namespace c975L\CardBundle\Export;
 
-// One card in one finish for the social networks: the still image a post shows (1080x1350) and the video Reels and Shorts play (1080x1920), the page exposing still() and frame(t) to pose them. Its entry goes into the manifest the drafts of the posts are made from
+// One card finish for networks, still 1080x1350 and video 1080x1920 via still() and frame(t), added to the manifest
 final readonly class SocialItem
 {
     /** @param array<string, mixed> $entry what the manifest says of the card, the files and duration added by the export */

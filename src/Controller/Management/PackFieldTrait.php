@@ -20,7 +20,7 @@ use function Symfony\Component\Translation\t;
 // The pack field a back's picture and a skin's picture share, the class holding $cardCatalog
 trait PackFieldTrait
 {
-    // A list of the site's packs when it gives one (see CardPackProviderInterface), the key typed by hand otherwise. A disabled field is not submitted either, so a picture whose pack left the site's list still saves, and the list shows the raw key so that such a pack stays readable
+    // Pack list when the site gives one, else a typed key, a disabled field still saving a pack that left the list
     private function packField(string $pageName, bool $isLocked, TranslatableInterface $help, TranslatableInterface $typedHelp): ChoiceField | TextField
     {
         $packs = Crud::PAGE_INDEX === $pageName ? [] : $this->cardCatalog->packs();

@@ -10,7 +10,7 @@
 
 namespace c975L\CardBundle\Export;
 
-// One headless Chrome held open and driven through its DevTools protocol over a pipe - no port, no WebSocket client, no Composer dependency: messages are JSON separated by a NUL byte, written to its fd 3 and read from its fd 4. What lets a video be shot frame by frame without launching Chrome for each one (see CardExporter)
+// One headless Chrome over a DevTools pipe, NUL-separated JSON on fd 3 and fd 4, to shoot video frame by frame
 class ChromeSession
 {
     // Past this silence Chrome is taken for stuck rather than busy

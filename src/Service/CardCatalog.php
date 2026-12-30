@@ -16,7 +16,7 @@ use c975L\ConfigBundle\Service\ConfigServiceInterface;
 use Symfony\Component\DependencyInjection\Attribute\AutowireIterator;
 use Symfony\Contracts\Service\ResetInterface;
 
-// What this bundle reads of the site's catalogue, asked of whatever the site tagged (see CardCatalogInterface, CardPackProviderInterface) - none at all being a site that has not said, where the raw keys stand in
+// Site catalogue read from tagged services, raw keys standing in when none is tagged
 class CardCatalog implements ResetInterface
 {
     // Asked of the providers once per request - or per message in a worker (see reset()) - the back office's pack field reading them for every picture

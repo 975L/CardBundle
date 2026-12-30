@@ -16,7 +16,7 @@ use c975L\CardBundle\Repository\CollectedSkinRepository;
 use Doctrine\DBAL\Connection;
 use PHPUnit\Framework\TestCase;
 
-// The device-to-account move is raw SQL, MariaDB's multi-table DELETE and UPDATE, which no stub of the ORM would ever run: what is checked is what it says, all of it inside one transaction - for the backs, the device's choice carried to the account first, then the duplicates dropped, then, for the backs, the device's choice cleared where the account chose one, then the key rewritten
+// Checks the raw MariaDB merge SQL no ORM stub runs, all in one transaction, backs first carrying the device choice
 class HolderMoveTest extends TestCase
 {
     use RegistryStubTrait;
@@ -54,7 +54,7 @@ class HolderMoveTest extends TestCase
         $this->assertStringEndsWith('SET a.chosen = 1 WHERE a.holder = :to AND taken.holder IS NULL', $statement);
     }
 
-    // A choice per pack: the device's choice carried to the account in each pack the account chose none in, then the duplicates of the same skin and pack dropped, then the device's choice cleared in each pack the account chose in
+    // Device choice per pack carried to accounts with none, duplicates dropped, then device choices cleared
     public function testTheSkinsCarryAndClearTheChoicePackByPack(): void
     {
         $statements = $this->statements(CollectedSkinRepository::class, 'moveHolder', ['abc', 'u1']);

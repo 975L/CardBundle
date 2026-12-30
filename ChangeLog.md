@@ -1,5 +1,13 @@
 # Changelog
 
+## v1.10.8
+
+Skin or back kept when another order bought it too
+
+- Refund: a skin or a back also bought by another order no longer withdrawn from its holder (30/12/2026)
+- License header on every source file (30/12/2026)
+- Comments: shortened, one line each, in English (30/12/2026)
+
 ## v1.10.7
 
 Braces around the dynamic method call of a test

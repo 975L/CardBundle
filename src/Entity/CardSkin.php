@@ -22,7 +22,7 @@ use Symfony\Bridge\Doctrine\Validator\Constraints\UniqueEntity;
 use Symfony\Component\Validator\Constraints as Assert;
 use Vich\UploaderBundle\Mapping\Attribute as Vich;
 
-// A skin of the card faces - toon, sketch - held pack by pack, unlike a back held once for every pack: a holder wins or buys it for one pack and its cards wear it once chosen there. Each card's picture of it is a CardSkinPicture, the packs it dresses being those its pictures are for; a card with none keeps its own picture, and a finish still changes the frame and the numbers, never the skin
+// A card face skin held pack by pack, each card's picture a CardSkinPicture, a finish changing frame and numbers, never skin
 #[ORM\Entity(repositoryClass: CardSkinRepository::class)]
 #[ORM\Table(name: 'card_skin')]
 #[ORM\HasLifecycleCallbacks]
@@ -180,7 +180,7 @@ class CardSkin implements VichMediaNamableInterface, VichMultiSizeImageInterface
         return null !== $this->price && null !== $this->slug ? self::productIdOf($this->slug, $pack) : null;
     }
 
-    // A skin's slug and a pack turned into an id both stores accept (see InAppProduct::idFor()), a period between them since neither holds one: "skin.toon.gob", read back by CardSkinRepository::findByProductId()
+    // Skin slug and pack as a store id (see InAppProduct::idFor()), joined by a period neither holds, as "skin.toon.gob"
     public static function productIdOf(string $slug, string $pack): string
     {
         return InAppProduct::idFor(self::PRODUCT_PREFIX, $slug) . '.' . str_replace('-', '_', strtolower($pack));

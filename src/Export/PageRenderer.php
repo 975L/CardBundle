@@ -14,7 +14,7 @@ use Symfony\Component\DependencyInjection\Attribute\Autowire;
 use Symfony\Component\Process\ExecutableFinder;
 use Symfony\Component\Process\Process;
 
-// What every offline rendering of the cards owes to the disk rather than to the site: the browser found on the machine, the site's stylesheets copied into the page and its paths put back onto the disk. The site's source calls it while rendering its pages (see CardExportSourceInterface), the export while shooting them. Local only, Chrome, Ghostscript and ffmpeg being no Composer dependency
+// Disk side of offline card rendering, browser, stylesheets and paths, local only with no Composer dependency
 class PageRenderer
 {
     // The accepted binaries, in the order they are looked for
@@ -51,7 +51,7 @@ class PageRenderer
         return false === $path ? null : $path;
     }
 
-    // The project's stylesheets, read in the order given and their urls put back onto the disk. On screen by default: the site's print rules lay a web page onto A4 in black ink, where a card is its background. A missing file is skipped - the built ones only exist once the cache is warmed, and a bare page shows at once
+    // Project stylesheets in order with urls on disk, screen media since print rules would ruin card backgrounds
     /** @param list<string> $paths relative to the project */
     public function stylesheets(array $paths, bool $screen = true): string
     {

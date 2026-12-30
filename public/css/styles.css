@@ -5,7 +5,6 @@
  * This source file is subject to the MIT license that is bundled
  * with this source code in the file LICENSE.
  */
-/* A card's back (see templates/components/Back.html.twig): its picture under a vignette, a thin rule inside the frame, the site's own content over it. Sized on its own width (cqw), so it reads the same at a card's size and at a thumbnail. The frame's metal, its light, its shade and its shape are variables a site sets, by camp or otherwise: their defaults weigh nothing, so the site's win whichever stylesheet comes last. Its tones and effects are the site's own (see BackStyleProviderInterface) */
 :where(.card-back) {
   --back-frame: #c8952b;
   --back-light: #e8c46a;
@@ -39,7 +38,6 @@
   pointer-events: none;
 }
 
-/* The picture is an <img> stretched over the back, the CSP refusing style="": isolated so it paints under the pseudo-elements of a site's tones and effects and blends with them. "--back-px" is a pixel of a 352px-wide back, for a site to draw in, a thumbnail then showing as the card turned over does, only smaller */
 .card-back__picture {
   --back-px: calc(100cqw / 352);
   position: absolute;

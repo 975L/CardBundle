@@ -13,7 +13,7 @@ namespace c975L\CardBundle\Service;
 use c975L\UiBundle\Contract\BundleScriptProviderInterface;
 use c975L\UiBundle\Contract\BundleStylesheetProviderInterface;
 
-// The backs drawn on public pages (see templates/components/Back.html.twig): their controller and their stylesheet, loaded site-wide by UiBundle's layout, the controller itself registered only on a page showing a back
+// Controller and stylesheet of public card backs, loaded site-wide, the controller registered only where a back shows
 class AssetProvider implements BundleScriptProviderInterface, BundleStylesheetProviderInterface
 {
     public function getScripts(): array

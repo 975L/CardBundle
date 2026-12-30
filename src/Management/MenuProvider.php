@@ -17,7 +17,7 @@ use c975L\CardBundle\Controller\Management\CardSkinPictureCrudController;
 use c975L\ConfigBundle\Management\MenuProviderInterface;
 use c975L\ConfigBundle\Service\ConfigServiceInterface;
 
-// Four entries, the card backs and their pictures pack by pack, the skins and their pictures card by card: the cards themselves are the site's catalogue and have their own screens there, and the collections are what players did rather than what an admin makes
+// Four entries for backs, skins and their pictures, cards and collections having no screen here
 class MenuProvider implements MenuProviderInterface
 {
     public function __construct(

@@ -14,7 +14,7 @@ use c975L\ConfigBundle\Service\ConfigServiceInterface;
 use Symfony\Component\DependencyInjection\Attribute\Autowire;
 use Symfony\Component\Filesystem\Filesystem;
 
-// Where an export stands, read by the dashboard tile from another process than the one running it: the order dropped at the click, the step written as the run goes, the failure left when it does not reach its end. Under the environment's own var/ folder, so a test suite posting the tile leaves no trace on the dashboard the developer is looking at
+// Export state read by the dashboard tile from another process, kept per environment var/ so tests leave no trace
 class ExportStatus
 {
     private const string STEP_FILE = 'card-export.etape';

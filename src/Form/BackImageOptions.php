@@ -13,7 +13,7 @@ namespace c975L\CardBundle\Form;
 use c975L\UiBundle\Form\VichImageOptions;
 use Symfony\Component\Validator\Constraints\File;
 
-// The upload field of a card back's images, its thumbnail as its packs' pictures: UiBundle's options, limited to the images whose stored extension UiMediaNamer decides itself, read off the file's own bytes
+// Upload field for back images, limited to types whose stored extension UiMediaNamer reads from the file bytes
 final class BackImageOptions
 {
     private const string MAX_SIZE = '10M';

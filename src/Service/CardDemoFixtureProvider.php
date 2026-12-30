@@ -17,7 +17,7 @@ use c975L\UiBundle\Registry\PlaceholderMediaRegistry;
 use c975L\UiBundle\Service\DemoFixtureMediaCopier;
 use Symfony\Contracts\Translation\TranslatorInterface;
 
-// The demo's card backs: three published variants and their pictures over the site's first two packs, UiBundle's placeholder images. No catalogue and no collection: the cards are a site's own, and what players hold is what they did
+// Demo card backs, three published variants with pictures over the first two packs, no catalogue or collection
 class CardDemoFixtureProvider implements DemoFixtureProviderInterface
 {
     // Slug, index of the pack its picture is for, name key

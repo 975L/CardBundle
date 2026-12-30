@@ -14,7 +14,7 @@ use c975L\CardBundle\Repository\CollectedSkinRepository;
 use Doctrine\ORM\Mapping as ORM;
 use Symfony\Component\Validator\Constraints as Assert;
 
-// A skin a holder has for one pack, under the same key as their cards (see CollectedCard), and whether it is the one that pack's cards wear: one chosen at most per pack, none meaning the cards' own pictures
+// A skin held for one pack and whether its cards wear it, at most one chosen per pack
 #[ORM\Entity(repositoryClass: CollectedSkinRepository::class)]
 #[ORM\Table(name: 'card_collected_skin')]
 #[ORM\UniqueConstraint(name: 'uniq_card_collected_skin', columns: ['holder', 'skin_id', 'pack'])]

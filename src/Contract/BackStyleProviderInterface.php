@@ -13,7 +13,7 @@ namespace c975L\CardBundle\Contract;
 use Symfony\Component\DependencyInjection\Attribute\AutoconfigureTag;
 use Symfony\Contracts\Translation\TranslatableInterface;
 
-// The tones and effects a site offers its card backs, which it draws itself: a value becomes the classes "card-back--tone-<value>" and "card-back--<value>" for its stylesheet and its own controller (see templates/components/Back.html.twig). Optional and tagged: without one a back has neither
+// Optional site card back tones and effects, becoming "card-back--tone-<value>" and "card-back--<value>" classes
 #[AutoconfigureTag('c975l.card_back_style_provider')]
 interface BackStyleProviderInterface
 {

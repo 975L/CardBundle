@@ -20,6 +20,7 @@ use c975L\ConfigBundle\Contract\UserInterface;
 use c975L\PaymentBundle\Contract\AccountBasketItemProviderInterface;
 use c975L\PaymentBundle\Entity\Basket;
 use c975L\PaymentBundle\Enum\BasketStatus;
+use c975L\PaymentBundle\Repository\BasketRepository;
 use PHPUnit\Framework\TestCase;
 use Psr\Log\LoggerInterface;
 use Symfony\Bundle\SecurityBundle\Security;
@@ -169,8 +170,20 @@ class BackBasketItemProviderTest extends TestCase
         $this->provider(null, $back, false, $collector)->onBasketRefunded(new Basket()->setUser($this->user()), [1 => ['quantity' => 1]]);
     }
 
-    private function provider(?UserInterface $user, ?CardBack $found = null, bool $held = false, ?BackCollector $collector = null, ?LoggerInterface $logger = null): BackBasketItemProvider
+    // The refund of a second order leaves the back the first one still pays for
+    public function testARefundLeavesABackPaidByAnotherOrder(): void
     {
+        $collector = $this->createMock(BackCollector::class);
+        $collector->expects($this->never())->method('revoke');
+
+        $this->provider(null, $this->back(), false, $collector, paidElsewhere: true)->onBasketRefunded(new Basket()->setUser($this->user()), [1 => ['quantity' => 1]]);
+    }
+
+    private function provider(?UserInterface $user, ?CardBack $found = null, bool $held = false, ?BackCollector $collector = null, ?LoggerInterface $logger = null, bool $paidElsewhere = false): BackBasketItemProvider
+    {
+        $basketRepository = $this->createStub(BasketRepository::class);
+        $basketRepository->method('hasPaidFor')->willReturn($paidElsewhere);
+
         $backRepository = $this->createStub(CardBackRepository::class);
         $backRepository->method('find')->willReturn($found);
 
@@ -183,7 +196,7 @@ class BackBasketItemProviderTest extends TestCase
         $translator = $this->createStub(TranslatorInterface::class);
         $translator->method('trans')->willReturnArgument(0);
 
-        return new BackBasketItemProvider($backRepository, $collectedRepository, $collector ?? $this->createStub(BackCollector::class), $this->catalog(), $security, $translator, $logger ?? $this->createStub(LoggerInterface::class));
+        return new BackBasketItemProvider($backRepository, $collectedRepository, $collector ?? $this->createStub(BackCollector::class), $this->catalog(), $security, $translator, $logger ?? $this->createStub(LoggerInterface::class), $basketRepository);
     }
 
     private function back(): CardBack

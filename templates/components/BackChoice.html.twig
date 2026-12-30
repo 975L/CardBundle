@@ -1,4 +1,4 @@
-{# <twig:c975LCard:BackChoice choice="{{ choice }}" name="..." chooseUrl="..." [currency="USD"] [kind="skin" pack="GOB"]><twig:c975LCard:Back .../></twig:c975LCard:BackChoice> - one back to choose from, inside a <div class="card-back-choices" data-controller="basket">: the site's own drawing of it given in the tag. "choice" holds "slug", "held", "chosen" and, not held, "forSale", "price" (in cents) and "id". Chosen it says so; held, a tap posts "back" and "_token" (the CSRF token "submit") to "chooseUrl"; not held it is greyed and padlocked, seen large in a dialog and bought from its price, there or beside "see", in "currency" or else the shop's own. A skin is chosen the same way for one pack: kind "skin" posts "skin" and "pack" instead, and buys under the "cardskin" kind, "id" being its store product id #}
+{# One back or pack skin to choose, posting "back" or "skin" and "pack" with CSRF "submit", buyable if not held #}
 {% props choice, name, chooseUrl, currency = null, kind = 'back', pack = null %}
 {% set dialogId = kind ~ '-' ~ choice.slug ~ (pack ? '-' ~ pack|lower : '') %}
 {% set drawn %}{% block content %}{% endblock %}{% endset %}

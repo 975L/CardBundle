@@ -18,11 +18,12 @@ use c975L\ConfigBundle\Contract\UserInterface;
 use c975L\PaymentBundle\Contract\AccountBasketItemProviderInterface;
 use c975L\PaymentBundle\Contract\RefundableBasketItemProviderInterface;
 use c975L\PaymentBundle\Entity\Basket;
+use c975L\PaymentBundle\Repository\BasketRepository;
 use Psr\Log\LoggerInterface;
 use Symfony\Bundle\SecurityBundle\Security;
 use Symfony\Contracts\Translation\TranslatorInterface;
 
-// The skins on sale, pack by pack, in PaymentBundle's basket (see BasketItemProviderInterface), as BackBasketItemProvider sells the backs: an item is a skin for one pack, filed under its store product id ("skin.toon.gob"), landing on an account and given once paid through SkinCollector as "shop" and taken back on a full refund
+// Skins sold per pack in the basket, id like "skin.toon.gob", given once paid as "shop" and taken back on refund
 class SkinBasketItemProvider implements RefundableBasketItemProviderInterface, AccountBasketItemProviderInterface
 {
     use CardBasketTrait;
@@ -36,6 +37,7 @@ class SkinBasketItemProvider implements RefundableBasketItemProviderInterface, A
         private readonly Security $security,
         private readonly TranslatorInterface $translator,
         private readonly LoggerInterface $logger,
+        private readonly BasketRepository $basketRepository,
     ) {
     }
 
@@ -75,7 +77,7 @@ class SkinBasketItemProvider implements RefundableBasketItemProviderInterface, A
         return $user instanceof UserInterface && $this->holds($user, $item) ? $this->translator->trans('label.skin_already_held', [], 'card') : null;
     }
 
-    // Asked again at the checkout: a skin may have been withdrawn since, it needs an account to land on - the one signed in now when the basket was filled before signing in - and that account may have earned it in the meantime
+    // Rechecked at checkout, the skin maybe withdrawn or already earned, the account being needed to receive it
     public function validateCheckout(Basket $basket, array $itemsOfThisKind): ?string
     {
         $user = $this->accountOf($basket);
@@ -101,7 +103,7 @@ class SkinBasketItemProvider implements RefundableBasketItemProviderInterface, A
         return $this->basketData($item->getId(), $item->skin->getName() . ' - ' . $this->cardCatalog->packName($item->pack), $item->skin->getImage(), (int) $item->skin->getPrice(), $item->skin->getVat(), 'label.card_skins', $quantity);
     }
 
-    // Gives each skin for its pack to the account, one withdrawn since given all the same, the purchase being owed, and one earned in the meantime or gone logged for the admin to refund. A basket in test mode gives nothing real
+    // Gives each skin even if withdrawn since, logging ones already earned or gone for refund, test baskets give nothing
     public function onBasketPaid(Basket $basket, array $itemsOfThisKind, array $checkoutData): void
     {
         $user = $basket->getUser();
@@ -117,7 +119,7 @@ class SkinBasketItemProvider implements RefundableBasketItemProviderInterface, A
         }
     }
 
-    // A full refund takes back each skin the payment gave for its pack, the same one earned another way staying, a test basket having given none
+    // A full refund takes back each skin the payment gave for its pack, the same one earned another way or paid by another order staying, a test basket having given none
     public function onBasketRefunded(Basket $basket, array $itemsOfThisKind): void
     {
         $user = $basket->getUser();
@@ -127,7 +129,7 @@ class SkinBasketItemProvider implements RefundableBasketItemProviderInterface, A
 
         foreach (array_keys($itemsOfThisKind) as $id) {
             $item = $this->item((string) $id);
-            if (null !== $item) {
+            if (null !== $item && !$this->basketRepository->hasPaidFor($user, self::KIND, $id)) {
                 $this->skinCollector->revoke(CardHolder::ofUser($user), $item->skin, $item->pack, BackBasketItemProvider::SOURCE);
             }
         }

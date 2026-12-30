@@ -34,7 +34,7 @@ use Vich\UploaderBundle\Form\Type\VichImageType;
 
 use function Symfony\Component\Translation\t;
 
-// The card backs: the standard one every card wears until another is chosen, and the variants, each held once for every pack; their pictures, pack by pack, are CardBackPictureCrudController's, a back with none for a pack drawn on the pack's own picture; the listing shows no preview of how a back is drawn (the Back component and the site's own content over it) unless the site overrides its template
+// Standard back and variants, one per all packs, pack pictures edited separately, no preview unless template overridden
 /** @extends AbstractCrudController<CardBack> */
 class CardBackCrudController extends AbstractCrudController
 {
@@ -62,7 +62,7 @@ class CardBackCrudController extends AbstractCrudController
     #[\Override]
     public function configureFields(string $pageName): iterable
     {
-        // Read off the slug, never empty: EasyAdmin draws an empty value as "Empty" without calling the field's template. A site drawing its backs as its app does overrides that template (templates/bundles/c975LCardBundle/management/field_card_back.html.twig), which shows nothing otherwise
+        // Read off the slug, never empty, since EasyAdmin draws empty values without calling the field's template
         yield Field::new('slug', t('label.back_image', [], 'card'))
             ->setTemplatePath('@c975LCard/management/field_card_back.html.twig')
             ->onlyOnIndex();

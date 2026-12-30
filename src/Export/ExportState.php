@@ -10,7 +10,7 @@
 
 namespace c975L\CardBundle\Export;
 
-// What the last runs produced, by item: the fingerprint of what was shot and the files it left. It is what makes the export idempotent - an item whose pages, stylesheets and images are what they were, its files still there, is not shot again - and what a full run prunes, the files of an item the site no longer exports going with it
+// Fingerprints and files per item, making export idempotent and letting full runs prune items no longer exported
 final class ExportState
 {
     /** @param array<string, array{fingerprint: string, outputs: list<string>, manifest?: string, entry?: array<string, mixed>}> $items */
@@ -37,7 +37,7 @@ final class ExportState
         file_put_contents($file, json_encode(['items' => $this->items], \JSON_PRETTY_PRINT | \JSON_UNESCAPED_UNICODE | \JSON_UNESCAPED_SLASHES | \JSON_THROW_ON_ERROR) . "\n");
     }
 
-    // What an item is made of: its pages - the stylesheets being written into them - and every file they read from disk, by date and size, an illustration re-uploaded under the same name counting as a change. The salt is the export's own way of rendering, so a change there redoes everything
+    // Fingerprint of pages and read files by date and size, salted by the rendering so its change redoes everything
     public static function fingerprint(string $salt, string ...$pages): string
     {
         $files = [];

@@ -19,6 +19,7 @@ use c975L\CardBundle\Service\SkinCollector;
 use c975L\ConfigBundle\Contract\UserInterface;
 use c975L\PaymentBundle\Entity\Basket;
 use c975L\PaymentBundle\Enum\BasketStatus;
+use c975L\PaymentBundle\Repository\BasketRepository;
 use PHPUnit\Framework\TestCase;
 use Psr\Log\LoggerInterface;
 use Symfony\Bundle\SecurityBundle\Security;
@@ -131,6 +132,15 @@ class SkinBasketItemProviderTest extends TestCase
         $this->provider([$skin, 'hur'], false, $collector)->onBasketRefunded(new Basket()->setUser($this->user()), ['skin.toon.hur' => ['quantity' => 1]]);
     }
 
+    // The refund of a second order leaves the skin the first one still pays for
+    public function testARefundLeavesASkinPaidByAnotherOrder(): void
+    {
+        $collector = $this->createMock(SkinCollector::class);
+        $collector->expects($this->never())->method('revoke');
+
+        $this->provider([$this->skin(), 'hur'], false, $collector, paidElsewhere: true)->onBasketRefunded(new Basket()->setUser($this->user()), ['skin.toon.hur' => ['quantity' => 1]]);
+    }
+
     // A shared order whose account is gone never lands on whoever is signed in
     public function testASharedOrderWithoutItsAccountIsRefused(): void
     {
@@ -141,8 +151,10 @@ class SkinBasketItemProviderTest extends TestCase
     }
 
     /** @param array{CardSkin, string}|null $found */
-    private function provider(?array $found, bool $held = false, ?SkinCollector $collector = null, ?LoggerInterface $logger = null): SkinBasketItemProvider
+    private function provider(?array $found, bool $held = false, ?SkinCollector $collector = null, ?LoggerInterface $logger = null, bool $paidElsewhere = false): SkinBasketItemProvider
     {
+        $basketRepository = $this->createStub(BasketRepository::class);
+        $basketRepository->method('hasPaidFor')->willReturn($paidElsewhere);
         $repository = $this->createStub(CardSkinRepository::class);
         $repository->method('findByProductId')->willReturn($found);
         if (null === $collector) {
@@ -154,7 +166,7 @@ class SkinBasketItemProviderTest extends TestCase
         $translator = $this->createStub(TranslatorInterface::class);
         $translator->method('trans')->willReturnArgument(0);
 
-        return new SkinBasketItemProvider($repository, $collector, $this->catalog(), $security, $translator, $logger ?? $this->createStub(LoggerInterface::class));
+        return new SkinBasketItemProvider($repository, $collector, $this->catalog(), $security, $translator, $logger ?? $this->createStub(LoggerInterface::class), $basketRepository);
     }
 
     private function user(): UserInterface

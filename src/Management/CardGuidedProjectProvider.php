@@ -24,7 +24,7 @@ use EasyCorp\Bundle\EasyAdminBundle\Config\Action;
 use EasyCorp\Bundle\EasyAdminBundle\Router\AdminUrlGeneratorInterface;
 use Symfony\Component\Routing\Generator\UrlGeneratorInterface;
 
-// This bundle's guided projects, in the 11000 block GuidedProjectProviderInterface reserves them. Only the opening step carries an url: from there the parcours walks the screen the user has been sent to, highlighting the field they are meant to use next
+// Guided projects in the 11000 block, only the first step having a url before highlighting the next field
 class CardGuidedProjectProvider extends AbstractGuidedProjectProvider
 {
     protected const string TRANSLATION_DOMAIN = 'card';

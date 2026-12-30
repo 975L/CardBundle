@@ -12,14 +12,14 @@ namespace c975L\CardBundle\Contract;
 
 use Symfony\Component\DependencyInjection\Attribute\AutoconfigureTag;
 
-// Whatever a site keeps under a holder's key beside the cards - the backs here, a child's Plumes on Papa Câlin - so CardHolder hands it over to the account a device is connected to, and HolderAnonymizedListener erases it with the account. Implemented by a repository, or by a service when the move has rules of its own (the Plumes, capped per day); autoconfiguration tags it
+// Holder-keyed data a site keeps, handed to the account by CardHolder and erased by HolderAnonymizedListener
 #[AutoconfigureTag('c975l.card_holder_store')]
 interface HolderStoreInterface
 {
     // Whether the holder has anything at all, read before a move that would otherwise lock the table for nothing
     public function hasHolder(string $holder): bool;
 
-    // Hands everything of $from over to $to, the account keeping its own where both hold the same thing. Whatever is capped per holder and per day (rewards, Plumes) is recounted against the account's own caps of the day, only what still fits being moved: any 32-hex string is a fresh device token, so the caps of a token are no cap at all
+    // Moves $from to $to within the account's daily caps, since any 32-hex string is a fresh token and token caps cap nothing
     public function moveHolder(string $from, string $to): void;
 
     // Forgets everything of the holder

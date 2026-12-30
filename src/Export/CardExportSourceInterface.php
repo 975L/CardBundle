@@ -12,7 +12,7 @@ namespace c975L\CardBundle\Export;
 
 use Symfony\Component\DependencyInjection\Attribute\AutoconfigureTag;
 
-// What the site exports of its cards, paper and social networks alike: the pages come already rendered by the site's own Twig under its own stylesheets (see PageRenderer), the bundle only shooting them and keeping what has not changed. Tagged rather than aliased, so a site implementing it has nothing to configure - without one the export tile and the command have nothing to do
+// Site card exports for paper and networks, pages rendered by the site, the bundle shooting and caching them
 #[AutoconfigureTag('c975l.card_export_source')]
 interface CardExportSourceInterface
 {

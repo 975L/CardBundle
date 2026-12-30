@@ -10,7 +10,7 @@
 
 namespace c975L\CardBundle\Enum;
 
-// The three finishes a card is held in. The finish is no other card: a card in gold is still that card, only seen differently - so a holding is a card and a finish, never a card of its own. What each finish is called and what it adds is the site's (metal and fire on La Guilde), not this enum's
+// The three finishes of a card, a holding being a card plus a finish, their names and effects left to the site
 enum CardFinish: string
 {
     case Normal = 'normal';

@@ -14,7 +14,7 @@ services:
             - { name: 'ui.stylesheet', priority: 100 }
             - { name: 'ui.script', priority: 100 }
 
-    # UiBundle's favorites limiter, optional: a site that does not declare it calls unlimited. Wired here because the "@?" of an optional reference only exists in this format, #[Autowire] reading it as a service id
+    # UiBundle's optional favorites limiter, wired here since "@?" exists only in this format
     c975L\CardBundle\Service\CardRequest:
         arguments:
             $limiterFactory: '@?limiter.ui_favorite'

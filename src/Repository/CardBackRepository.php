@@ -55,7 +55,7 @@ class CardBackRepository extends ServiceEntityRepository
             ->getResult();
     }
 
-    // The variant a store product id names, whether or not it is still on sale: a refund reaches a back long after it was withdrawn. The id is the slug read back (see CardBack::getProductId()), slugs holding hyphens where ids hold underscores
+    // Variant named by a store id even if off sale, the id being the slug with underscores for hyphens
     public function findByProductId(string $productId): ?CardBack
     {
         if (!str_starts_with($productId, CardBack::PRODUCT_PREFIX . '.')) {

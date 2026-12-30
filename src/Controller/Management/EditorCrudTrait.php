@@ -57,7 +57,7 @@ trait EditorCrudTrait
         return EasyAdminActionHelper::iconOnlyDefaults($actions, $this->translator);
     }
 
-    // Deletes an article nobody holds, else flashes the refusal: its purchases would go with it in cascade, a restore then answering invalid_proof - unpublishing keeps them. Called from deleteEntity(), which EasyAdmin's batch delete also calls, that action being disabled all the same
+    // Refuses to delete an article someone holds, as purchases would cascade and restores fail, batch delete being disabled
     /** @param class-string $collectedClass */
     private function deleteUnlessHeld(EntityManagerInterface $entityManager, object $entity, string $collectedClass, string $field, string $refusal): void
     {

@@ -16,7 +16,7 @@ use c975L\ConfigBundle\Event\UserAnonymizedEvent;
 use Symfony\Component\DependencyInjection\Attribute\AutowireIterator;
 use Symfony\Component\EventDispatcher\Attribute\AsEventListener;
 
-// An account deleted or anonymized loses its collection: it is held under "u<id>", a key no foreign key ties to the account, so nothing would erase it otherwise - every store, the site's own included (see HolderStoreInterface)
+// Deleting or anonymizing an account erases its "u<id>" collection, which no foreign key ties to it
 #[AsEventListener]
 class HolderAnonymizedListener
 {

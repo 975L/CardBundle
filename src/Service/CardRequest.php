@@ -17,7 +17,7 @@ use Symfony\Component\HttpFoundation\Request;
 use Symfony\Component\HttpFoundation\Response;
 use Symfony\Component\RateLimiter\RateLimiterFactoryInterface;
 
-// What every card call of a mobile app reads before anything else: the limit, the token and the json body, then answers privately. The routes and their payloads stay the site's own controllers, an app's api being what it is (an album and its Plumes, a collection and its packs) - only this plumbing is shared
+// Shared plumbing of app card calls, limit, token, JSON body and private answer, routes staying the site's
 class CardRequest
 {
     public function __construct(

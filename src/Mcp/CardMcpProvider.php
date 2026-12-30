@@ -21,7 +21,7 @@ use Doctrine\ORM\EntityManagerInterface;
 use Doctrine\ORM\QueryBuilder;
 use Mcp\Server\Exception\ToolCallException;
 
-// The card backs and skins on the site's MCP endpoint, for an account that edits them on the back office: listed, read, an unpublished back added and its name and style written, the skins and what is sold of both joined from CardAdminTools, pictures left to a human
+// Card backs and skins on MCP for back office editors, unpublished backs added and edited, pictures left to humans
 class CardMcpProvider implements McpToolProviderInterface
 {
     // Backs a list gives at most

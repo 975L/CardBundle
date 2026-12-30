@@ -25,7 +25,7 @@ class SkinCollector
     ) {
     }
 
-    // Gives a skin for one pack, and says whether it was given: false for a pack it has no picture in, when already held there or not published - the same gift sent twice at once included, the unique index refusing the second (Doctrine then closes the EntityManager, so nothing else is written in that request). A paid skin is given even unpublished or with its pictures of that pack gone since, a purchase being owed
+    // Gives a skin for a pack unless without picture, held or unpublished, doubles refused, paid ones always given
     public function grant(string $holder, CardSkin $skin, string $pack, string $source, bool $paid = false): bool
     {
         if ((!$paid && (!$skin->isPublished() || !$skin->dresses($pack))) || $this->holds($holder, $skin, $pack)) {
@@ -42,7 +42,7 @@ class SkinCollector
         return true;
     }
 
-    // Takes back a skin the given source gave for a pack, and says whether one was held: a refunded purchase. The same skin earned another way stays, and a chosen one taken back leaves the pack's cards to their own pictures
+    // Takes back a pack skin from the given source on refund, others staying, a chosen one reverting to pack pictures
     public function revoke(string $holder, CardSkin $skin, string $pack, string $source): bool
     {
         $collected = $this->collectedSkinRepository->findOneBy(['holder' => $holder, 'skin' => $skin, 'pack' => $pack, 'source' => $source]);
@@ -56,7 +56,7 @@ class SkinCollector
         return true;
     }
 
-    // Makes a skin held for a pack the one that pack's cards wear, or none - their own pictures - and says whether it was done: false for a skin not held there or not published. The other packs keep their choice
+    // Sets or clears the skin worn by one pack, false if not held there or unpublished, other packs unchanged
     public function choose(string $holder, string $pack, ?CardSkin $skin): bool
     {
         $held = array_filter($this->collectedSkinRepository->findByHolder($holder), static fn (CollectedSkin $collected): bool => $pack === $collected->getPack());

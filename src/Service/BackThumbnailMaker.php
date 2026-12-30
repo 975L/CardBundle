@@ -21,7 +21,7 @@ use Symfony\Component\DependencyInjection\Attribute\AutowireIterator;
 use Symfony\Component\Filesystem\Filesystem;
 use Symfony\Component\HttpFoundation\File\UploadedFile;
 
-// Each back's thumbnail, the one the basket shows, shot from the site's page showing it alone (see CardBackPageProviderInterface) by a headless Chrome and stored as an upload in the back office would be. Local only, Chrome being no Composer dependency and absent from the managed production server
+// Thumbnails shot by headless Chrome from the site page showing a back alone, local only, not on production
 class BackThumbnailMaker
 {
     /** @param iterable<CardBackPageProviderInterface> $pageProviders */
@@ -42,7 +42,7 @@ class BackThumbnailMaker
         return [] !== iterator_to_array($this->pageProviders, false) && null !== $this->renderer->browser();
     }
 
-    // Every published variant's thumbnail, or those named, after letting each back move the given time: an animated back shot at its first frame shows none of its effect. Returns slug => the stored image, null for a back the site cannot show alone
+    // Thumbnails after letting backs animate, as a first frame shows no effect, null when the site cannot show one
     /**
      * @param list<string> $slugs
      *

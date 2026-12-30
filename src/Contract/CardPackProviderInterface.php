@@ -12,7 +12,7 @@ namespace c975L\CardBundle\Contract;
 
 use Symfony\Component\DependencyInjection\Attribute\AutoconfigureTag;
 
-// The packs a card back can be made for, as the site cuts its catalogue - a castle's twelve cards on La Guilde, a set on Papa Câlin. Optional and tagged, as CardCatalogInterface: without one the pack is typed in the back office
+// Optional tagged packs a back can be made for, as the site cuts its catalogue, else typed in the back office
 #[AutoconfigureTag('c975l.card_pack_provider')]
 interface CardPackProviderInterface
 {

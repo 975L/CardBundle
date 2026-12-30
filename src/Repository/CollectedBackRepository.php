@@ -44,7 +44,7 @@ class CollectedBackRepository extends ServiceEntityRepository implements HolderS
         return false !== $this->getEntityManager()->getConnection()->fetchOne('SELECT 1 FROM card_collected_back WHERE holder = :holder LIMIT 1', ['holder' => $holder]);
     }
 
-    // A back both hold is dropped from the device, its choice carried to the account first when the account chose none, and the account's choice wins: the device's is cleared where the account already chose one. One transaction, a move never stopping halfway
+    // Drops backs both hold, the account's choice winning over the device's, in one transaction
     public function moveHolder(string $from, string $to): void
     {
         $this->getEntityManager()->getConnection()->transactional(static function (Connection $connection) use ($from, $to): void {

@@ -13,7 +13,7 @@ namespace c975L\CardBundle\Contract;
 use c975L\CardBundle\Entity\CardBack;
 use Symfony\Component\DependencyInjection\Attribute\AutoconfigureTag;
 
-// The page of the site showing a back alone, as its cards wear it (the Back component and the site's own content over it): what the thumbnails are shot from (see BackThumbnailMaker). Optional and tagged, as CardPackProviderInterface: without one the thumbnails are uploaded by hand
+// Optional site page showing a back alone, what thumbnails are shot from, else they are uploaded by hand
 #[AutoconfigureTag('c975l.card_back_page_provider')]
 interface CardBackPageProviderInterface
 {

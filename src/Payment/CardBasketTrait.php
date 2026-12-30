@@ -30,7 +30,7 @@ trait CardBasketTrait
         return [];
     }
 
-    // The account the basket lands on, the one signed in now when it was filled before signing in, null when none is - or when it is already an order (a shared one paid by a third party) whose account is gone, a third party paying a shared order never receiving it
+    // The basket's account, the current one if filled before sign-in, null when none or a shared order's account is gone
     private function accountOf(Basket $basket): ?UserInterface
     {
         if (null === $basket->getUser() && BasketStatus::New === $basket->getStatus()) {
@@ -50,7 +50,7 @@ trait CardBasketTrait
         return $this->translator->trans(BasketStatus::New === $basket->getStatus() ? $signIn : 'label.account_not_found', [], 'card');
     }
 
-    // An item as the basket stores it, under its kind's heading, with no catalogue page of its own: it is bought where the collection shows it, the basket row drawing its image without a link (see PaymentBundle's Basket:Item)
+    // Basket item with no catalogue page, bought where the collection shows it, its image drawn without link
     /** @return array<string, mixed> */
     private function basketData(int | string $id, string $title, ?string $media, int $price, float $vat, string $heading, int $quantity): array
     {

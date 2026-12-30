@@ -10,7 +10,7 @@
 
 namespace c975L\CardBundle\Export;
 
-// One document printed to PDF from a page the site rendered: a booklet, a plate, a series of printer-ready cards. With faces, each page is also drawn as an image at 600 dpi into the folder named after the PDF, a face left null being a page dropped (the same back on every card)
+// Prints a rendered page to PDF, faces also imaged at 600 dpi, a null face dropping a repeated back
 final readonly class PdfItem
 {
     /** @param list<string|null> $faces the name of each page, in their order, without extension */

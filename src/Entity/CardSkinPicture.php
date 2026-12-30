@@ -19,7 +19,7 @@ use Symfony\Bridge\Doctrine\Validator\Constraints\UniqueEntity;
 use Symfony\Component\Validator\Constraints as Assert;
 use Vich\UploaderBundle\Mapping\Attribute as Vich;
 
-// A skin's picture for one card - that hero in toon - named by the card's reference and filed under its pack, the site's own keys (see CardPackProviderInterface): the bundle never reads which pack a card belongs to, so the picture says it. A card with none keeps its own picture
+// A skin's picture for one card, filed under its pack since the bundle never reads which pack a card is in
 #[ORM\Entity(repositoryClass: CardSkinPictureRepository::class)]
 #[ORM\Table(name: 'card_skin_picture')]
 #[ORM\UniqueConstraint(name: 'uniq_card_skin_picture', columns: ['skin_id', 'reference'])]

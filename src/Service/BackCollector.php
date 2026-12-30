@@ -27,7 +27,7 @@ class BackCollector
     ) {
     }
 
-    // Gives a back, and says whether it was given: false for the standard back, worn by all without being given, when already held or not published - the same gift sent twice at once included, the unique index refusing the second (Doctrine then closes the EntityManager, so nothing else is written in that request). A paid back is given even unpublished, a purchase being owed: it stays out of sight until republished (see chosen())
+    // Gives a back unless standard, held or unpublished, the unique index refusing doubles, paid ones even unpublished
     public function grant(string $holder, CardBack $back, string $source, bool $paid = false): bool
     {
         if ($back->isStandard() || (!$paid && !$back->isPublished()) || null !== $this->collectedBackRepository->findOneBy(['holder' => $holder, 'back' => $back])) {
@@ -44,7 +44,7 @@ class BackCollector
         return true;
     }
 
-    // Takes back a back the given source gave, and says whether one was held: a refunded purchase. The same back earned another way stays, and a chosen one taken back leaves the cards to their packs' own pictures
+    // Takes back a back from the given source on refund, one earned otherwise staying, a chosen one reverting to packs
     public function revoke(string $holder, CardBack $back, string $source): bool
     {
         $collected = $this->collectedBackRepository->findOneBy(['holder' => $holder, 'back' => $back, 'source' => $source]);
@@ -83,7 +83,7 @@ class BackCollector
         return true;
     }
 
-    // Chooses a back by the slug an app sends, null naming the standard one: whether it was worn as choose() says, null for a slug no published back carries - anything else than a string included, so that a malformed body never clears the choice
+    // Chooses a back by slug, null for standard, unknown or non-string returning null so bad bodies never clear the choice
     public function chooseBySlug(string $holder, mixed $slug): ?bool
     {
         $back = \is_string($slug) ? $this->cardBackRepository->findPublishedBySlug($slug) : null;

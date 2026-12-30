@@ -15,7 +15,7 @@ use c975L\CardBundle\Repository\CollectedCardRepository;
 use Doctrine\ORM\Mapping as ORM;
 use Symfony\Component\Validator\Constraints as Assert;
 
-// One finish of one card in a holder's collection. What is collected is the holding, not the card: the catalogue is the site's own (see CardCatalogInterface), named here by its reference rather than tied by a foreign key, so a site whose cards are eight kinds of fiche needs one column and not eight. Held under a key rather than a relation to the account - "u<id>" for an account, the token the device made up otherwise - so a device collects before anyone signs up (see CardHolder)
+// One finish of one card held by reference, keyed "u<id>" or by device token so devices collect before signup
 #[ORM\Entity(repositoryClass: CollectedCardRepository::class)]
 #[ORM\Table(name: 'card_collected')]
 #[ORM\UniqueConstraint(name: 'uniq_card_collected', columns: ['holder', 'reference', 'finish'])]

@@ -16,7 +16,7 @@ use c975L\CardBundle\Repository\CollectedCardRepository;
 use Doctrine\DBAL\Exception\UniqueConstraintViolationException;
 use Doctrine\ORM\EntityManagerInterface;
 
-// The one door a card enters a collection by, whatever gave it - a quiz, a draw, a parcours. Which card and which finish is the site's decision, taken before calling: a site giving a finish only over the one below checks CardFinish::requires() itself
+// The single way a card enters a collection, the site choosing card and finish and checking CardFinish::requires()
 class CardCollector
 {
     public function __construct(
@@ -25,7 +25,7 @@ class CardCollector
     ) {
     }
 
-    // Gives a card in a finish and returns the holding, null when that finish is held already - the same gift sent twice at once included, the unique index refusing the second (Doctrine then closes the EntityManager, so nothing else is written in that request)
+    // Gives a card finish, null if already held, doubles refused by the unique index which closes the EntityManager
     public function grant(string $holder, string $reference, CardFinish $finish, string $source): ?CollectedCard
     {
         if (null !== $this->collectedCardRepository->findOneBy(['holder' => $holder, 'reference' => $reference, 'finish' => $finish])) {

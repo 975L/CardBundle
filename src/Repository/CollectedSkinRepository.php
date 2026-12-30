@@ -57,7 +57,7 @@ class CollectedSkinRepository extends ServiceEntityRepository implements HolderS
         return false !== $this->getEntityManager()->getConnection()->fetchOne('SELECT 1 FROM card_collected_skin WHERE holder = :holder LIMIT 1', ['holder' => $holder]);
     }
 
-    // As the backs, pack by pack: a skin both hold for a pack is dropped from the device, its choice carried to the account first when the account chose none in that pack, and the account's choice wins: the device's is cleared in each pack the account already chose in. One transaction, a move never stopping halfway
+    // Same per pack for skins, the account's choice winning over the device's, in one transaction
     public function moveHolder(string $from, string $to): void
     {
         $this->getEntityManager()->getConnection()->transactional(static function (Connection $connection) use ($from, $to): void {

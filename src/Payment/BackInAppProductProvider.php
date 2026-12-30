@@ -19,7 +19,7 @@ use c975L\PaymentBundle\Contract\InAppProductProviderInterface;
 use Psr\Log\LoggerInterface;
 use Symfony\Contracts\Translation\TranslatorInterface;
 
-// The backs on sale, as the app stores sell them (see InAppProductProviderInterface): PaymentBundle verifies the purchase, this gives the back through BackCollector under the store's name, and takes it back on a refund
+// Backs as app stores sell them, verified by PaymentBundle, given under the store name and taken back on refund
 class BackInAppProductProvider implements InAppProductProviderInterface
 {
     // Apple's limits, the tighter of the two stores: what goes past them is refused at publishing

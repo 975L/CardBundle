@@ -18,7 +18,7 @@ use Symfony\Component\Console\Command\Command;
 use Symfony\Component\Console\Command\SignalableCommandInterface;
 use Symfony\Component\Console\Style\SymfonyStyle;
 
-// The export from the terminal, the same run the dashboard tile queues: everything the site exports, only what changed since the last run - a target to try one card or one series, --force to shoot everything again
+// Terminal export, same run as the dashboard tile, only what changed, with a target and --force
 #[AsCommand(name: 'card:export', description: 'Exporte les cartes (papier et réseaux sociaux), seulement ce qui a changé depuis le dernier export')]
 class CardExportCommand implements SignalableCommandInterface
 {

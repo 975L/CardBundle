@@ -1,4 +1,4 @@
-{# A back's purchase, or a skin's for one pack ("kind" being "skin"), beside "see" or in its dialog ("dialog" its id, closed by the purchase so the basket's message shows). Offered to a visitor too, the sign-in being asked at the checkout (see BackBasketItemProvider) #}
+{# Purchase of a back or pack skin, closing its dialog for the basket message, sign-in asked at checkout #}
 {# @symfony-lsp-ignore stimulus.unknown_controller (registered by PaymentBundle's controllers.js, which lsp:check does not read) #}
 <button type="button" data-action="click->basket#addItem"
 		{% if dialog|default(false) %}commandfor="{{ dialog }}" command="close"{% endif %}

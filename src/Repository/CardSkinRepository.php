@@ -49,7 +49,7 @@ class CardSkinRepository extends ServiceEntityRepository
             ->getResult();
     }
 
-    // The skin and the pack a store product id names (see CardSkin::productIdOf()), whether or not it is still on sale: a refund reaches a skin long after it was withdrawn, and a pack whose pictures went since is found among those it was given in, a pack's key losing its case in the id
+    // Skin and pack named by a store id even if off sale, the lowercased pack found among those it was given in
     /** @return array{CardSkin, string}|null */
     public function findByProductId(string $productId): ?array
     {

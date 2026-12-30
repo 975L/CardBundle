@@ -16,7 +16,7 @@ use c975L\CardBundle\Repository\CardBackRepository;
 use Symfony\Contracts\Service\ResetInterface;
 use Twig\Attribute\AsTwigFunction;
 
-// The standard back as the Back component draws it, for a site whose every card wears it: its name, tone and effect, and its picture for a pack when it has one - a site drawing its own picture lays it in the component's content instead
+// Standard back as the Back component draws it, with a pack picture if any, or one laid in the component content
 class BackExtension implements ResetInterface
 {
     // Read once per request - or per message in a worker (see reset()) - a page calling it for every card it draws, false while not read yet

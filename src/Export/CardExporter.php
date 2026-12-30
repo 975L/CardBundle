@@ -14,7 +14,7 @@ use Symfony\Component\DependencyInjection\Attribute\Autowire;
 use Symfony\Component\DependencyInjection\Attribute\AutowireIterator;
 use Symfony\Component\Filesystem\Filesystem;
 
-// The one export of the cards, paper and social networks alike, from what the site's sources hand over (see CardExportSourceInterface): Chrome prints each document to PDF and Ghostscript draws its faces, Chrome held open shoots the posts and the frames ffmpeg puts together into the videos. Idempotent: an item whose fingerprint has not moved since the last run is left as it is (see ExportState), so a run after a single edit only redoes that edit. The files land where the site says, under the project and outside public/ or in the folder set (see ExportDirectory), kept from one run to the next - and pruned of what a full run no longer exports
+// Exports the cards of every source with Chrome, Ghostscript and ffmpeg, skipping items whose fingerprint is unchanged and pruning on full runs
 class CardExporter
 {
     // The still image, 4:5 as Instagram crops the feed, and the video, 9:16 for Reels and Shorts, its length being what frame(t) of the page plays
@@ -115,7 +115,7 @@ class CardExporter
         return $counts;
     }
 
-    // A run cut short by a signal, which exits without reaching the finally above: Chrome closed, the work folder removed and the failure left in place of the step, so the next run is not refused as one already under way
+    // A signal skips finally, so Chrome and work folder are cleaned and the failure recorded to unblock the next run
     public function abort(string $message): void
     {
         if (!$this->running) {

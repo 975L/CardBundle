@@ -20,11 +20,12 @@ use c975L\ConfigBundle\Contract\UserInterface;
 use c975L\PaymentBundle\Contract\AccountBasketItemProviderInterface;
 use c975L\PaymentBundle\Contract\RefundableBasketItemProviderInterface;
 use c975L\PaymentBundle\Entity\Basket;
+use c975L\PaymentBundle\Repository\BasketRepository;
 use Psr\Log\LoggerInterface;
 use Symfony\Bundle\SecurityBundle\Security;
 use Symfony\Contracts\Translation\TranslatorInterface;
 
-// The backs on sale, in PaymentBundle's basket (see BasketItemProviderInterface): the site's own sale, beside the app stores'. A back lands on an account, so the visitor is asked to sign in at the checkout (see AccountBasketItemProviderInterface), once paid it is given through BackCollector as "shop", and taken back on a full refund (see RefundableBasketItemProviderInterface)
+// Backs sold in PaymentBundle's basket, needing an account, given as "shop" once paid and taken back on refund
 class BackBasketItemProvider implements RefundableBasketItemProviderInterface, AccountBasketItemProviderInterface
 {
     use CardBasketTrait;
@@ -42,6 +43,7 @@ class BackBasketItemProvider implements RefundableBasketItemProviderInterface, A
         private readonly Security $security,
         private readonly TranslatorInterface $translator,
         private readonly LoggerInterface $logger,
+        private readonly BasketRepository $basketRepository,
     ) {
     }
 
@@ -81,7 +83,7 @@ class BackBasketItemProvider implements RefundableBasketItemProviderInterface, A
         return $user instanceof UserInterface && $this->holds($user, $item) ? $this->translator->trans('label.back_already_held', [], 'card') : null;
     }
 
-    // Asked again at the checkout: a back may have been withdrawn since, it needs an account to land on - the one signed in now when the basket was filled before signing in - and that account may have earned it in the meantime
+    // Rechecked at checkout, the back maybe withdrawn or already earned, the account being needed to receive it
     public function validateCheckout(Basket $basket, array $itemsOfThisKind): ?string
     {
         $user = $this->accountOf($basket);
@@ -113,7 +115,7 @@ class BackBasketItemProvider implements RefundableBasketItemProviderInterface, A
         return $this->basketData((int) $item->getId(), (string) $item->getName(), $item->getImage(), (int) $item->getPrice(), $item->getVat(), 'label.card_backs', $quantity);
     }
 
-    // Gives each back to the account, validateCheckout() having made sure just before the payment that it was still on sale - one withdrawn since is given all the same, the purchase being owed, and one earned in the meantime or gone is logged for the admin to refund. A basket in test mode gives nothing real
+    // Gives each back even if withdrawn since, logging ones already earned or gone for refund, test baskets give nothing
     public function onBasketPaid(Basket $basket, array $itemsOfThisKind, array $checkoutData): void
     {
         $user = $basket->getUser();
@@ -129,7 +131,7 @@ class BackBasketItemProvider implements RefundableBasketItemProviderInterface, A
         }
     }
 
-    // A full refund takes back each back the payment gave, the same one earned another way staying, a test basket having given none
+    // A full refund takes back each back the payment gave, the same one earned another way or paid by another order staying, a test basket having given none
     public function onBasketRefunded(Basket $basket, array $itemsOfThisKind): void
     {
         $user = $basket->getUser();
@@ -139,7 +141,7 @@ class BackBasketItemProvider implements RefundableBasketItemProviderInterface, A
 
         foreach (array_keys($itemsOfThisKind) as $id) {
             $back = $this->backRepository->find((int) $id);
-            if (null !== $back) {
+            if (null !== $back && !$this->basketRepository->hasPaidFor($user, self::KIND, $id)) {
                 $this->backCollector->revoke(CardHolder::ofUser($user), $back, self::SOURCE);
             }
         }

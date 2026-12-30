@@ -16,7 +16,7 @@ use c975L\UiBundle\Service\FavoriteService;
 use Symfony\Bundle\SecurityBundle\Security;
 use Symfony\Component\DependencyInjection\Attribute\AutowireIterator;
 
-// Whose collection a call is about: the account when one is signed in (the site's session, or the app's token), else the token the device made up - the very key UiBundle holds favorites and plays under (see FavoriteService::resolveHolder()), so a player has one identity across the three
+// Caller's collection, the signed-in account or device token, the same key UiBundle uses for favorites and plays
 class CardHolder
 {
     /** @param iterable<HolderStoreInterface> $stores */
@@ -28,7 +28,7 @@ class CardHolder
     ) {
     }
 
-    // The key, null for a caller with neither an account nor a usable token. What the device held is handed over to the account on the way, every call doing it rather than a login listener: the token lives in the device's own storage, which no login event sees
+    // Returns the key or null, handing device holdings to the account on every call since no login event sees the token
     public function resolve(?string $token): ?string
     {
         $holder = $this->favoriteService->resolveHolder($token);

@@ -20,7 +20,7 @@ use c975L\PaymentBundle\Contract\InAppProductProviderInterface;
 use Psr\Log\LoggerInterface;
 use Symfony\Contracts\Translation\TranslatorInterface;
 
-// The skins on sale, as the app stores sell them (see InAppProductProviderInterface): one product per skin and pack it dresses, PaymentBundle verifying the purchase and this giving the skin for that pack through SkinCollector under the store's name, and taking it back on a refund
+// Skins as app stores sell them, one product per skin and pack, given under the store name and taken back on refund
 class SkinInAppProductProvider implements InAppProductProviderInterface
 {
     // Apple's limits, the tighter of the two stores: what goes past them is refused at publishing
@@ -36,7 +36,7 @@ class SkinInAppProductProvider implements InAppProductProviderInterface
     ) {
     }
 
-    // Every skin on sale in every pack it dresses, named and described in each store locale. Two packs whose keys give the same product id ("GOB" and "gob") stop the publishing, naming both: the buyer of one would receive the other
+    // Skins on sale per pack and locale, publishing stops if two pack keys give one product id like "GOB" and "gob"
     public function getProducts(): iterable
     {
         $packOf = [];
@@ -64,7 +64,7 @@ class SkinInAppProductProvider implements InAppProductProviderInterface
         return null !== $this->skinRepository->findByProductId($productId);
     }
 
-    // Gives the bought skin for its pack under the store's name, even one unpublished since: the purchase is owed, and one that could not be given is logged for the admin, a purchase restored on a holder already holding it excepted
+    // Gives the bought skin even if unpublished since, logging failures except a restore by its current holder
     public function deliver(string $holder, string $productId, string $store): void
     {
         // Bought by an account only: a device's token moves to the account it signs in to, its store purchase then refunded on a key nobody holds any more
