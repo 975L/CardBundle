@@ -85,7 +85,7 @@ Add CardBundle on top of the shared [CoreBundle](https://github.com/975L/CoreBun
 - Four back-office screens contributed to the EasyAdmin dashboard (`MenuProviderInterface`): the card backs and their pictures pack by pack, the skins and their pictures card by card
 - Guided projects (`GuidedProjectProviderInterface`): making a card back, giving it its picture for a pack, making a skin, giving it its picture for a card, exporting the cards, making the backs' thumbnails
 - A demo dataset (UiBundle's `DemoFixtureProviderInterface`): three card backs, their pictures over the site's first two packs, each illustrated by its own placeholder when the site declares one under `keyed_images['card/<slug>']` (`demo-dawn`, `demo-storm`, `demo-night`), one of the generic pool otherwise — no catalogue, no collection and no skin, a skin's picture needing a card reference only the site knows
-- Its own `card` translation catalogue, in English, French, Spanish, Italian, German, Portuguese, Dutch, Swedish, Norwegian and Finnish
+- Its own `card` translation catalogue, in English, French, Spanish, Italian, German, Portuguese, Dutch, Swedish, Norwegian, Finnish, Danish and Polish
 - Tools for AI agents on the site's MCP endpoint (`CardMcpProvider`): the backs and skins listed and read, an unpublished back added and its name and style written — see [MCP tools](#mcp-tools)
 - **A skill for coding agents**, shipped in the package and read straight from `vendor/` — see [AI agent skills](#ai-agent-skills)
 
@@ -263,7 +263,7 @@ Six interfaces, each tagged by autoconfiguration — implementing one is all it 
 
 ## Translations
 
-Everything the back office shows is in the `card` domain, in ten languages, its spoken narrations in `card_narration`, in English, French and Spanish.
+Everything the back office shows is in the `card` domain, in twelve languages, its spoken narrations in `card_narration`, in English, French and Spanish.
 
 ---
 

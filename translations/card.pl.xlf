@@ -1,0 +1,703 @@
+<?xml version="1.0"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+    <file source-language="en" target-language="pl" datatype="plaintext" original="card.en.xlf">
+        <body>
+            <trans-unit id="iIWC3BD">
+                <source>description.guided_project_card_back</source>
+                <target>Utwórz wariant rewersu kart, który gracze będą mogli zdobyć lub kupić dla wszystkich pakietów, a potem wybrać, i w razie chęci wystaw go na sprzedaż.</target>
+            </trans-unit>
+            <trans-unit id="LRGZYLV">
+                <source>description.guided_project_card_back_picture</source>
+                <target>Dodaj do rewersu jego obraz dla pakietu: ten zamek o świcie, pod śniegiem… Bez obrazu rewers przejmuje obraz pakietu.</target>
+            </trans-unit>
+            <trans-unit id="dE6ztVA">
+                <source>description.guided_project_card_back_thumbnails</source>
+                <target>Sfotografuj każdy rewers na stronie witryny, która pokazuje go osobno, zamiast dodawać jego miniatury jedną po drugiej.</target>
+            </trans-unit>
+            <trans-unit id="uTfo64l">
+                <source>description.guided_project_card_export</source>
+                <target>Tworzenie plików PDF, obrazów i filmów kart z kafelka na pulpicie: na nowo powstaje tylko to, co zmieniło się od ostatniego eksportu.</target>
+            </trans-unit>
+            <trans-unit id="25Xzf8D">
+                <source>description.guided_project_card_skin</source>
+                <target>Utwórz skórkę awersu kart, którą gracze będą mogli zdobyć lub kupić pakiet po pakiecie, a potem wybrać dla kart z tego pakietu, i w razie chęci wystaw ją na sprzedaż.</target>
+            </trans-unit>
+            <trans-unit id="nq5C7Kx">
+                <source>description.guided_project_card_skin_picture</source>
+                <target>Dodaj do skórki jej obraz dla karty: ten bohater w stylu kreskówki… Skórka obejmuje te pakiety, dla których ma obrazy.</target>
+            </trans-unit>
+            <trans-unit id="1lnvqC.">
+                <source>description.guided_step_card_back_done</source>
+                <target>Rewers jest gotowy: nagroda, zakup lub kod przyznają go według jego sluga. Dodaj jego obrazy pakiet po pakiecie za pomocą „Zilustruj rewers dla pakietu”.</target>
+            </trans-unit>
+            <trans-unit id="zWKy_oI">
+                <source>description.guided_step_card_back_effect</source>
+                <target>Ruch rewersu, spośród tych, które proponuje witryna.</target>
+            </trans-unit>
+            <trans-unit id="oUvgEpU">
+                <source>description.guided_step_card_back_name</source>
+                <target>Jego własna nazwa, taka sama dla wszystkich pakietów: „O świcie”. Na jej podstawie powstaje slug.</target>
+            </trans-unit>
+            <trans-unit id="ZMGIO0U">
+                <source>description.guided_step_card_back_new</source>
+                <target>Nowy wariant, dla kart ze wszystkich pakietów.</target>
+            </trans-unit>
+            <trans-unit id="HJJbJh0">
+                <source>description.guided_step_card_back_open</source>
+                <target>Lista wariantów, w ich kolejności.</target>
+            </trans-unit>
+            <trans-unit id="1kGBRYG">
+                <source>description.guided_step_card_back_picture_back</source>
+                <target>Wariant, który ilustruje obraz.</target>
+            </trans-unit>
+            <trans-unit id="jseD9hj">
+                <source>description.guided_step_card_back_picture_done</source>
+                <target>Obraz zdobi teraz karty z tego pakietu z tym rewersem.</target>
+            </trans-unit>
+            <trans-unit id="yDrF2ST">
+                <source>description.guided_step_card_back_picture_image</source>
+                <target>W formacie karty, w pionie.</target>
+            </trans-unit>
+            <trans-unit id="SoXEWWr">
+                <source>description.guided_step_card_back_picture_new</source>
+                <target>Jeden obraz dla rewersu i pakietu.</target>
+            </trans-unit>
+            <trans-unit id="GtDITQn">
+                <source>description.guided_step_card_back_picture_open</source>
+                <target>Obrazy każdego rewersu, pakiet po pakiecie.</target>
+            </trans-unit>
+            <trans-unit id="hzwCHh_">
+                <source>description.guided_step_card_back_picture_pack</source>
+                <target>Karty z tego pakietu będą miały ten obraz, gdy gracz wybierze ten rewers.</target>
+            </trans-unit>
+            <trans-unit id="42Qz7Vk">
+                <source>description.guided_step_card_back_price</source>
+                <target>Ta sama cena w witrynie i w aplikacji, na przykład 1,00 € lub 2,00 €. Z VAT, a jego stawka jest tuż poniżej (0 przy zwolnieniu). Pozostaw puste dla rewersu, który można tylko podarować, zdobyć na ścieżce lub otrzymać dzięki kodowi.</target>
+            </trans-unit>
+            <trans-unit id="fKPkQe5">
+                <source>description.guided_step_card_back_published</source>
+                <target>Tylko opublikowany rewers można przyznać i wybrać.</target>
+            </trans-unit>
+            <trans-unit id="4LJDoId">
+                <source>description.guided_step_card_back_standard</source>
+                <target>Podstawowy rewers, który mają wszystkie karty, dopóki nie wybrano innego. Tylko jeden na witrynę.</target>
+            </trans-unit>
+            <trans-unit id="HSMDdco">
+                <source>description.guided_step_card_back_thumbnail</source>
+                <target>Sam rewers, w formacie karty, w pionie: tak pokazują go koszyk, e-maile dotyczące zamówienia i faktura, bez zamku.</target>
+            </trans-unit>
+            <trans-unit id="hIpJ.kR">
+                <source>description.guided_step_card_back_thumbnails_done</source>
+                <target>Komunikat podaje, ile miniatur powstało, a każdy rewers pokazuje swoją na liście. Dla zaledwie kilku rewersów to samo robi polecenie card:back-thumbnails w terminalu.</target>
+            </trans-unit>
+            <trans-unit id="jfaV6mr">
+                <source>description.guided_step_card_back_thumbnails_open</source>
+                <target>Kafelek Miniatury rewersów znajduje się wśród skrótów na pulpicie, na komputerze, na którym jest zainstalowany Chrome.</target>
+            </trans-unit>
+            <trans-unit id="Z0HsMRk">
+                <source>description.guided_step_card_back_thumbnails_run</source>
+                <target>Kliknij kafelek: każdy opublikowany wariant jest fotografowany po kilku sekundach, gdy zdąży się poruszyć.</target>
+            </trans-unit>
+            <trans-unit id="U2U4GGg">
+                <source>description.guided_step_card_back_tone</source>
+                <target>Światło padające na obraz każdego pakietu, spośród tych, które proponuje witryna. Dopasowuje się do niego każdy efekt.</target>
+            </trans-unit>
+            <trans-unit id="BFeTy4P">
+                <source>description.guided_step_card_export_follow</source>
+                <target>Odśwież pulpit: kafelek pokazuje bieżący etap, błąd i jego komunikat albo datę ostatniego eksportu. Dla jednej serii to samo robi polecenie card:export w terminalu. Pliki trafiają do folderu z ustawienia „Folder wyeksportowanych kart” albo do projektu, jeśli jest puste.</target>
+            </trans-unit>
+            <trans-unit id="0C_qfFQ">
+                <source>description.guided_step_card_export_open</source>
+                <target>Kafelek eksportu znajduje się wśród skrótów na pulpicie, na komputerze, na którym są zainstalowane Chrome i Ghostscript.</target>
+            </trans-unit>
+            <trans-unit id="gGRXzN8">
+                <source>description.guided_step_card_export_run</source>
+                <target>Kliknij kafelek: eksport przejmuje worker Messenger, a Ty możesz od razu pracować dalej.</target>
+            </trans-unit>
+            <trans-unit id="yEi5qUq">
+                <source>description.guided_step_card_skin_done</source>
+                <target>Skórka jest gotowa: nagroda, zakup lub kod przyznają ją według jej sluga, dla jednego pakietu. Dodaj jej obrazy karta po karcie za pomocą „Zilustruj skórkę dla karty”.</target>
+            </trans-unit>
+            <trans-unit id="wHNlswK">
+                <source>description.guided_step_card_skin_name</source>
+                <target>Jej własna nazwa, taka sama dla wszystkich pakietów: „Kreskówka”. Na jej podstawie powstaje slug.</target>
+            </trans-unit>
+            <trans-unit id="qW79bBD">
+                <source>description.guided_step_card_skin_new</source>
+                <target>Nowa skórka, którą każdy pakiet będzie miał osobno.</target>
+            </trans-unit>
+            <trans-unit id="PYMKPuR">
+                <source>description.guided_step_card_skin_open</source>
+                <target>Lista skórek, w ich kolejności.</target>
+            </trans-unit>
+            <trans-unit id="NtJ2VUT">
+                <source>description.guided_step_card_skin_picture_done</source>
+                <target>Obraz zdobi teraz tę kartę z tą skórką.</target>
+            </trans-unit>
+            <trans-unit id="jEZ5euv">
+                <source>description.guided_step_card_skin_picture_image</source>
+                <target>W formacie karty, w pionie.</target>
+            </trans-unit>
+            <trans-unit id="EjNyvK0">
+                <source>description.guided_step_card_skin_picture_new</source>
+                <target>Jeden obraz dla skórki i karty.</target>
+            </trans-unit>
+            <trans-unit id="pJRw8AR">
+                <source>description.guided_step_card_skin_picture_open</source>
+                <target>Obrazy każdej skórki, karta po karcie.</target>
+            </trans-unit>
+            <trans-unit id="kfnQcWe">
+                <source>description.guided_step_card_skin_picture_pack</source>
+                <target>Pakiet karty: skórkę zdobywa się i kupuje dla tego pakietu.</target>
+            </trans-unit>
+            <trans-unit id="BXkazzU">
+                <source>description.guided_step_card_skin_picture_reference</source>
+                <target>Numer karty w zapisie używanym w witrynie: „GOB 01”.</target>
+            </trans-unit>
+            <trans-unit id="ZM934fs">
+                <source>description.guided_step_card_skin_picture_skin</source>
+                <target>Skórka, którą ilustruje obraz.</target>
+            </trans-unit>
+            <trans-unit id="hVrDbvm">
+                <source>description.guided_step_card_skin_price</source>
+                <target>Cena jednego pakietu, taka sama w witrynie i w aplikacji, na przykład 1,00 € lub 2,00 €. Z VAT, a jego stawka jest tuż poniżej (0 przy zwolnieniu). Pozostaw puste dla skórki, którą można tylko podarować, zdobyć na ścieżce lub otrzymać dzięki kodowi.</target>
+            </trans-unit>
+            <trans-unit id="lJIsTkY">
+                <source>description.guided_step_card_skin_published</source>
+                <target>Tylko opublikowaną skórkę można przyznać i wybrać.</target>
+            </trans-unit>
+            <trans-unit id="dqH_yxk">
+                <source>description.guided_step_card_skin_thumbnail</source>
+                <target>Sama skórka, w formacie karty, w pionie: tak pokazują ją koszyk, e-maile dotyczące zamówienia i faktura.</target>
+            </trans-unit>
+            <trans-unit id="F_kUhYO">
+                <source>flash.back_thumbnails_made</source>
+                <target>Utworzone miniatury rewersów: %count%.</target>
+            </trans-unit>
+            <trans-unit id="3DW3sx7">
+                <source>flash.export_running</source>
+                <target>Eksport już trwa lub oczekuje. Nie uruchomiono niczego nowego.</target>
+            </trans-unit>
+            <trans-unit id="qZXs66x">
+                <source>flash.export_started</source>
+                <target>Eksport uruchomiony: na nowo powstaje tylko to, co zmieniło się od ostatniego. Odśwież stronę, aby śledzić kafelek.</target>
+            </trans-unit>
+            <trans-unit id="ii3aJ0K">
+                <source>help.back_effect</source>
+                <target>Animacja rewersu, rysowana przez witrynę i jej aplikację.</target>
+            </trans-unit>
+            <trans-unit id="Fsv4oD6">
+                <source>help.back_image</source>
+                <target>W formacie karty, w pionie. Bez obrazu dla pakietu rewers przejmuje obraz pakietu w swojej tonacji.</target>
+            </trans-unit>
+            <trans-unit id="WgS5NsT">
+                <source>help.back_name</source>
+                <target>Nazwa wariantu, taka sama dla wszystkich pakietów: „O świcie”, „Zachód słońca”.</target>
+            </trans-unit>
+            <trans-unit id="3FgP2nj">
+                <source>help.back_pack</source>
+                <target>Pakiet, którego karty zdobi ten obraz, gdy gracz używa tego rewersu.</target>
+            </trans-unit>
+            <trans-unit id="CV05C_b">
+                <source>help.back_pack_typed</source>
+                <target>Klucz pakietu w zapisie używanym w witrynie (prefiks zamku, slug serii), złożony z liter, cyfr i łączników: ten obraz zdobi jego karty, gdy gracz używa tego rewersu.</target>
+            </trans-unit>
+            <trans-unit id="rlWZ0_L">
+                <source>help.back_picture_back</source>
+                <target>Wariant, który ten obraz ilustruje dla pakietu.</target>
+            </trans-unit>
+            <trans-unit id="iQyCGJQ">
+                <source>help.back_position</source>
+                <target>Kolejność wariantów.</target>
+            </trans-unit>
+            <trans-unit id="uckuSVZ">
+                <source>help.back_price</source>
+                <target>Cena z VAT, taka sama w witrynie i w aplikacji, gdzie wyznacza próg cenowy w sklepach z aplikacjami (1,00 € jest jednym z nich). Puste dla rewersu, który nie jest w sprzedaży, tylko do podarowania.</target>
+            </trans-unit>
+            <trans-unit id="NPdfLtf">
+                <source>help.back_published</source>
+                <target>Tylko opublikowany rewers można przyznać i wybrać.</target>
+            </trans-unit>
+            <trans-unit id="Tpik29q">
+                <source>help.back_slug</source>
+                <target>To, co podaje nagroda, zakup lub kod, aby przyznać ten rewers.</target>
+            </trans-unit>
+            <trans-unit id="8NbWFto">
+                <source>help.back_slug_locked</source>
+                <target>Ustalony przy tworzeniu: znają go nagrody, kody i sklepy z aplikacjami.</target>
+            </trans-unit>
+            <trans-unit id="GZ1hq.d">
+                <source>help.back_standard</source>
+                <target>Rewers, który mają wszystkie karty, dopóki nie wybrano innego. Tylko jeden na witrynę: zaznaczenie tutaj odbiera to oznaczenie poprzedniemu. Nigdy nie jest sprzedawany ani przyznawany, a jego cena jest pomijana.</target>
+            </trans-unit>
+            <trans-unit id="T2hS5aX">
+                <source>help.back_thumbnail</source>
+                <target>Sam rewers, w formacie karty, w pionie: to pokazują koszyk, e-maile dotyczące zamówienia i faktura.</target>
+            </trans-unit>
+            <trans-unit id="JefzzOt">
+                <source>help.back_tone</source>
+                <target>Światło padające na obraz, spośród tych, które proponuje witryna.</target>
+            </trans-unit>
+            <trans-unit id="E9GkcBn">
+                <source>help.back_vat</source>
+                <target>Stawka VAT zawarta w cenie, 0 dla sprzedawcy zwolnionego z VAT.</target>
+            </trans-unit>
+            <trans-unit id="CcIIuka">
+                <source>help.skin_image</source>
+                <target>W formacie karty, w pionie. Bez obrazu karta zachowuje własny z tą skórką.</target>
+            </trans-unit>
+            <trans-unit id="qW1RCV7">
+                <source>help.skin_name</source>
+                <target>Nazwa skórki, taka sama dla wszystkich pakietów: „Kreskówka”, „Szkic”.</target>
+            </trans-unit>
+            <trans-unit id="j3oINa6">
+                <source>help.skin_pack</source>
+                <target>Pakiet karty: to dla niego skórkę się zdobywa, kupuje i wybiera.</target>
+            </trans-unit>
+            <trans-unit id="lVUCCQk">
+                <source>help.skin_pack_typed</source>
+                <target>Klucz pakietu karty w zapisie używanym w witrynie (prefiks zamku, slug serii), złożony z liter, cyfr i łączników: to dla niego skórkę się zdobywa, kupuje i wybiera.</target>
+            </trans-unit>
+            <trans-unit id="jeecArp">
+                <source>help.skin_picture_skin</source>
+                <target>Skórka, którą ten obraz ilustruje dla karty.</target>
+            </trans-unit>
+            <trans-unit id="Q0.5aj9">
+                <source>help.skin_position</source>
+                <target>Kolejność skórek.</target>
+            </trans-unit>
+            <trans-unit id="BV9MjiG">
+                <source>help.skin_price</source>
+                <target>Cena jednego pakietu z VAT, taka sama dla każdego pakietu, w witrynie i w aplikacji, gdzie wyznacza próg cenowy w sklepach z aplikacjami (1,00 € jest jednym z nich). Puste dla skórki, która nie jest w sprzedaży, tylko do podarowania.</target>
+            </trans-unit>
+            <trans-unit id="2J5SeLr">
+                <source>help.skin_published</source>
+                <target>Tylko opublikowaną skórkę można przyznać i wybrać.</target>
+            </trans-unit>
+            <trans-unit id="fw8qD0t">
+                <source>help.skin_reference</source>
+                <target>Numer karty w zapisie używanym w witrynie: „GOB 01”.</target>
+            </trans-unit>
+            <trans-unit id="t9c3RBQ">
+                <source>help.skin_slug</source>
+                <target>To, co podaje nagroda, zakup lub kod, aby przyznać tę skórkę.</target>
+            </trans-unit>
+            <trans-unit id="IXNB0uT">
+                <source>help.skin_slug_locked</source>
+                <target>Ustalony przy tworzeniu: znają go nagrody, kody i sklepy z aplikacjami.</target>
+            </trans-unit>
+            <trans-unit id="yForm.n">
+                <source>help.skin_thumbnail</source>
+                <target>Sama skórka, w formacie karty, w pionie: to pokazują koszyk, e-maile dotyczące zamówienia i faktura.</target>
+            </trans-unit>
+            <trans-unit id="Cw5ufCW">
+                <source>label.account_not_found</source>
+                <target>Nie znaleziono konta z tego zamówienia.</target>
+            </trans-unit>
+            <trans-unit id="uxioU5s">
+                <source>label.back_already_held</source>
+                <target>Masz już ten rewers.</target>
+            </trans-unit>
+            <trans-unit id="3Vo7ge.">
+                <source>label.back_buy</source>
+                <target>Kup %name%, %price%</target>
+            </trans-unit>
+            <trans-unit id="9SkQ40k">
+                <source>label.back_buy_for</source>
+                <target>Kup %price%</target>
+            </trans-unit>
+            <trans-unit id="PgbqMXg">
+                <source>label.back_choose</source>
+                <target>Wybierz rewers %name%</target>
+            </trans-unit>
+            <trans-unit id="zWPkTsJ">
+                <source>label.back_chosen</source>
+                <target>Wybrany</target>
+            </trans-unit>
+            <trans-unit id=".Kew4lH">
+                <source>label.back_effect</source>
+                <target>Efekt</target>
+            </trans-unit>
+            <trans-unit id="0LjkTmi">
+                <source>label.back_effect_none</source>
+                <target>Brak</target>
+            </trans-unit>
+            <trans-unit id="VQrYQ0y">
+                <source>label.back_held_not_deleted</source>
+                <target>Ten rewers mają gracze: nie można go usunąć, cofnij jego publikację, aby wycofać go ze sprzedaży.</target>
+            </trans-unit>
+            <trans-unit id="PUQJ_3g">
+                <source>label.back_image</source>
+                <target>Obraz</target>
+            </trans-unit>
+            <trans-unit id="EKXhi3O">
+                <source>label.back_name</source>
+                <target>Nazwa</target>
+            </trans-unit>
+            <trans-unit id="oNOnejJ">
+                <source>label.back_once</source>
+                <target>Rewers kupuje się tylko raz.</target>
+            </trans-unit>
+            <trans-unit id="XiPi2zM">
+                <source>label.back_pack</source>
+                <target>Pakiet</target>
+            </trans-unit>
+            <trans-unit id="NQfNncO">
+                <source>label.back_position</source>
+                <target>Kolejność</target>
+            </trans-unit>
+            <trans-unit id="FsM2Tpr">
+                <source>label.back_price</source>
+                <target>Cena</target>
+            </trans-unit>
+            <trans-unit id="1xkZvVV">
+                <source>label.back_product_description</source>
+                <target>Rewers dla wszystkich Twoich kart</target>
+            </trans-unit>
+            <trans-unit id="GFs84ZN">
+                <source>label.back_product_name</source>
+                <target>Rewers „%name%”</target>
+            </trans-unit>
+            <trans-unit id="oMHBw_6">
+                <source>label.back_published</source>
+                <target>Opublikowano</target>
+            </trans-unit>
+            <trans-unit id="v4oNzvm">
+                <source>label.back_see</source>
+                <target>Zobacz</target>
+            </trans-unit>
+            <trans-unit id="iuOHX.5">
+                <source>label.back_slug</source>
+                <target>Slug</target>
+            </trans-unit>
+            <trans-unit id="Nb6GUwk">
+                <source>label.back_standard</source>
+                <target>Standardowy rewers</target>
+            </trans-unit>
+            <trans-unit id="C8KDNul">
+                <source>label.back_thumbnail</source>
+                <target>Miniatura</target>
+            </trans-unit>
+            <trans-unit id="cl.69qD">
+                <source>label.back_thumbnails_make</source>
+                <target>Miniatury rewersów</target>
+            </trans-unit>
+            <trans-unit id="sz35eBo">
+                <source>label.back_tone</source>
+                <target>Tonacja</target>
+            </trans-unit>
+            <trans-unit id="pUcrr9a">
+                <source>label.back_tone_none</source>
+                <target>Brak</target>
+            </trans-unit>
+            <trans-unit id="_0O26Hm">
+                <source>label.back_unavailable</source>
+                <target>Tego rewersu nie ma już w sprzedaży.</target>
+            </trans-unit>
+            <trans-unit id="_yCUITt">
+                <source>label.back_vat</source>
+                <target>VAT (%)</target>
+            </trans-unit>
+            <trans-unit id="EIhguyB">
+                <source>label.card_back</source>
+                <target>Rewers karty</target>
+            </trans-unit>
+            <trans-unit id="qdA4sym">
+                <source>label.card_back_picture</source>
+                <target>Obraz rewersu</target>
+            </trans-unit>
+            <trans-unit id="27lh5xp">
+                <source>label.card_back_pictures</source>
+                <target>Obrazy rewersów</target>
+            </trans-unit>
+            <trans-unit id="u6Tx7Tp">
+                <source>label.card_backs</source>
+                <target>Rewersy kart</target>
+            </trans-unit>
+            <trans-unit id="NbKpIgC">
+                <source>label.card_skin</source>
+                <target>Skórka karty</target>
+            </trans-unit>
+            <trans-unit id="UlMmKXw">
+                <source>label.card_skin_picture</source>
+                <target>Obraz skórki</target>
+            </trans-unit>
+            <trans-unit id="P7QqcxD">
+                <source>label.card_skin_pictures</source>
+                <target>Obrazy skórek</target>
+            </trans-unit>
+            <trans-unit id="VkD1ra4">
+                <source>label.card_skins</source>
+                <target>Skórki kart</target>
+            </trans-unit>
+            <trans-unit id="gTzWFQi">
+                <source>label.cards</source>
+                <target>Karty</target>
+            </trans-unit>
+            <trans-unit id="iF__m.e">
+                <source>label.demo_back_dawn</source>
+                <target>O świcie</target>
+            </trans-unit>
+            <trans-unit id="Y0U1sDV">
+                <source>label.demo_back_night</source>
+                <target>Gwiaździsta noc</target>
+            </trans-unit>
+            <trans-unit id="TUwgZJ9">
+                <source>label.demo_back_storm</source>
+                <target>W czasie burzy</target>
+            </trans-unit>
+            <trans-unit id="qvaZjdW">
+                <source>label.export_cards</source>
+                <target>Eksportuj karty</target>
+            </trans-unit>
+            <trans-unit id="fXR3caG">
+                <source>label.export_failed</source>
+                <target>błąd %detail%</target>
+            </trans-unit>
+            <trans-unit id="7UgDMlN">
+                <source>label.export_last</source>
+                <target>ostatni: %date%</target>
+            </trans-unit>
+            <trans-unit id="di2k6UM">
+                <source>label.export_preparing</source>
+                <target>przygotowanie</target>
+            </trans-unit>
+            <trans-unit id="wGev2dJ">
+                <source>label.export_requested</source>
+                <target>zlecony %detail%, jeszcze nie podjęty - czy worker Messenger działa?</target>
+            </trans-unit>
+            <trans-unit id="662xQ7R">
+                <source>label.export_running</source>
+                <target>w toku: %detail%</target>
+            </trans-unit>
+            <trans-unit id="jCyZK2Q">
+                <source>label.export_stale</source>
+                <target>przerwany, brak aktywności od %time%</target>
+            </trans-unit>
+            <trans-unit id="cXttzl_">
+                <source>label.guided_project_card_back</source>
+                <target>Utwórz rewers karty</target>
+            </trans-unit>
+            <trans-unit id="pPtbp6r">
+                <source>label.guided_project_card_back_picture</source>
+                <target>Zilustruj rewers dla pakietu</target>
+            </trans-unit>
+            <trans-unit id="R9_5P1U">
+                <source>label.guided_project_card_back_thumbnails</source>
+                <target>Zrób miniatury rewersów</target>
+            </trans-unit>
+            <trans-unit id="IzejoBX">
+                <source>label.guided_project_card_export</source>
+                <target>Eksportuj karty</target>
+            </trans-unit>
+            <trans-unit id="TjJFKai">
+                <source>label.guided_project_card_skin</source>
+                <target>Utwórz skórkę karty</target>
+            </trans-unit>
+            <trans-unit id="FwQnKvr">
+                <source>label.guided_project_card_skin_picture</source>
+                <target>Zilustruj skórkę dla karty</target>
+            </trans-unit>
+            <trans-unit id="MavYpWS">
+                <source>label.guided_step_card_back_done</source>
+                <target>Zapisz</target>
+            </trans-unit>
+            <trans-unit id="IUWI87y">
+                <source>label.guided_step_card_back_effect</source>
+                <target>Wybierz efekt</target>
+            </trans-unit>
+            <trans-unit id="DPZSu2K">
+                <source>label.guided_step_card_back_name</source>
+                <target>Nazwij wariant</target>
+            </trans-unit>
+            <trans-unit id="HXzE0EF">
+                <source>label.guided_step_card_back_new</source>
+                <target>Utwórz rewers</target>
+            </trans-unit>
+            <trans-unit id="KmG1y8.">
+                <source>label.guided_step_card_back_open</source>
+                <target>Otwórz rewersy kart</target>
+            </trans-unit>
+            <trans-unit id="9zZUD26">
+                <source>label.guided_step_card_back_picture_back</source>
+                <target>Wybierz rewers</target>
+            </trans-unit>
+            <trans-unit id="mQStV63">
+                <source>label.guided_step_card_back_picture_done</source>
+                <target>Zapisz</target>
+            </trans-unit>
+            <trans-unit id="ru2DxNF">
+                <source>label.guided_step_card_back_picture_image</source>
+                <target>Dodaj obraz</target>
+            </trans-unit>
+            <trans-unit id="C7PnUml">
+                <source>label.guided_step_card_back_picture_new</source>
+                <target>Dodaj obraz</target>
+            </trans-unit>
+            <trans-unit id="97enhUD">
+                <source>label.guided_step_card_back_picture_open</source>
+                <target>Otwórz obrazy rewersów</target>
+            </trans-unit>
+            <trans-unit id="xv7WAoI">
+                <source>label.guided_step_card_back_picture_pack</source>
+                <target>Wybierz pakiet</target>
+            </trans-unit>
+            <trans-unit id="1uvf.r0">
+                <source>label.guided_step_card_back_price</source>
+                <target>Ustal jego cenę, jeśli jest w sprzedaży</target>
+            </trans-unit>
+            <trans-unit id="c8kDmoG">
+                <source>label.guided_step_card_back_published</source>
+                <target>Opublikuj go</target>
+            </trans-unit>
+            <trans-unit id="hQlkDDX">
+                <source>label.guided_step_card_back_standard</source>
+                <target>Oznacz go jako standardowy, jeśli jest podstawowy</target>
+            </trans-unit>
+            <trans-unit id="0A4FaNY">
+                <source>label.guided_step_card_back_thumbnail</source>
+                <target>Dodaj jego miniaturę</target>
+            </trans-unit>
+            <trans-unit id="Bd7fmXL">
+                <source>label.guided_step_card_back_thumbnails_done</source>
+                <target>Sprawdź miniatury</target>
+            </trans-unit>
+            <trans-unit id="_qujOb2">
+                <source>label.guided_step_card_back_thumbnails_open</source>
+                <target>Otwórz pulpit</target>
+            </trans-unit>
+            <trans-unit id="iHg837p">
+                <source>label.guided_step_card_back_thumbnails_run</source>
+                <target>Uruchom tworzenie miniatur</target>
+            </trans-unit>
+            <trans-unit id="Ou7jNu4">
+                <source>label.guided_step_card_back_tone</source>
+                <target>Wybierz tonację</target>
+            </trans-unit>
+            <trans-unit id="q6Ygcsn">
+                <source>label.guided_step_card_export_follow</source>
+                <target>Śledź eksport</target>
+            </trans-unit>
+            <trans-unit id="WzLb9z3">
+                <source>label.guided_step_card_export_open</source>
+                <target>Otwórz pulpit</target>
+            </trans-unit>
+            <trans-unit id="XTkwIIT">
+                <source>label.guided_step_card_export_run</source>
+                <target>Uruchom eksport</target>
+            </trans-unit>
+            <trans-unit id="v06V79L">
+                <source>label.guided_step_card_skin_done</source>
+                <target>Zapisz</target>
+            </trans-unit>
+            <trans-unit id="XqXK_RV">
+                <source>label.guided_step_card_skin_name</source>
+                <target>Nazwij skórkę</target>
+            </trans-unit>
+            <trans-unit id="76LOOYx">
+                <source>label.guided_step_card_skin_new</source>
+                <target>Utwórz skórkę</target>
+            </trans-unit>
+            <trans-unit id="NDoXBGT">
+                <source>label.guided_step_card_skin_open</source>
+                <target>Otwórz skórki kart</target>
+            </trans-unit>
+            <trans-unit id="_q2RkyW">
+                <source>label.guided_step_card_skin_picture_done</source>
+                <target>Zapisz</target>
+            </trans-unit>
+            <trans-unit id="otgX3Nh">
+                <source>label.guided_step_card_skin_picture_image</source>
+                <target>Dodaj obraz</target>
+            </trans-unit>
+            <trans-unit id="daaPETf">
+                <source>label.guided_step_card_skin_picture_new</source>
+                <target>Dodaj obraz</target>
+            </trans-unit>
+            <trans-unit id="gp1XfcD">
+                <source>label.guided_step_card_skin_picture_open</source>
+                <target>Otwórz obrazy skórek</target>
+            </trans-unit>
+            <trans-unit id="pwPusgS">
+                <source>label.guided_step_card_skin_picture_pack</source>
+                <target>Wybierz pakiet</target>
+            </trans-unit>
+            <trans-unit id="65.NJ8c">
+                <source>label.guided_step_card_skin_picture_reference</source>
+                <target>Wpisz kartę</target>
+            </trans-unit>
+            <trans-unit id="TlcWnZi">
+                <source>label.guided_step_card_skin_picture_skin</source>
+                <target>Wybierz skórkę</target>
+            </trans-unit>
+            <trans-unit id="jLGWIb_">
+                <source>label.guided_step_card_skin_price</source>
+                <target>Ustal jej cenę, jeśli jest w sprzedaży</target>
+            </trans-unit>
+            <trans-unit id="pa0VEsJ">
+                <source>label.guided_step_card_skin_published</source>
+                <target>Opublikuj ją</target>
+            </trans-unit>
+            <trans-unit id="NLaXNQO">
+                <source>label.guided_step_card_skin_thumbnail</source>
+                <target>Dodaj jej miniaturę</target>
+            </trans-unit>
+            <trans-unit id="e8W.GdF">
+                <source>label.info_card_back_pictures</source>
+                <target>Obraz każdego rewersu dla każdego pakietu: zamek o świcie to obraz tego zamku. Bez obrazu dla pakietu rewers przejmuje obraz pakietu w swojej tonacji.</target>
+            </trans-unit>
+            <trans-unit id="jm7lrtY">
+                <source>label.info_card_backs</source>
+                <target>Warianty rewersu kart: gracz zdobywa je lub kupuje, każdy dla wszystkich pakietów, a potem wybiera ten, który mają wszystkie jego karty. Bez wybranego wariantu karta zachowuje rewers swojego pakietu.</target>
+            </trans-unit>
+            <trans-unit id="jsceDPO">
+                <source>label.info_card_skin_pictures</source>
+                <target>Obraz każdej skórki dla każdej karty, ułożony według pakietu karty: skórka obejmuje te pakiety, dla których ma obrazy. Bez obrazu karta zachowuje własny z tą skórką.</target>
+            </trans-unit>
+            <trans-unit id="uU25ECk">
+                <source>label.info_card_skins</source>
+                <target>Skórki awersów kart: gracz zdobywa je lub kupuje pakiet po pakiecie, a potem wybiera tę, którą mają karty z tego pakietu. Bez wybranej skórki karta zachowuje swój obraz.</target>
+            </trans-unit>
+            <trans-unit id="yGOxphS">
+                <source>label.sign_in_required</source>
+                <target>Zaloguj się, aby otrzymać ten rewers na swoje konto.</target>
+            </trans-unit>
+            <trans-unit id="Q2yv5ga">
+                <source>label.sign_in_required_skin</source>
+                <target>Zaloguj się, aby otrzymać tę skórkę na swoje konto.</target>
+            </trans-unit>
+            <trans-unit id="nglah2z">
+                <source>label.skin_already_held</source>
+                <target>Masz już tę skórkę dla tego pakietu.</target>
+            </trans-unit>
+            <trans-unit id="Ly4.SRZ">
+                <source>label.skin_choose</source>
+                <target>Wybierz skórkę %name%</target>
+            </trans-unit>
+            <trans-unit id="c.NA60f">
+                <source>label.skin_held_not_deleted</source>
+                <target>Tę skórkę mają gracze: nie można jej usunąć, cofnij jej publikację, aby wycofać ją ze sprzedaży.</target>
+            </trans-unit>
+            <trans-unit id="GFO8g2s">
+                <source>label.skin_once</source>
+                <target>Skórkę kupuje się tylko raz na pakiet.</target>
+            </trans-unit>
+            <trans-unit id="1wXsNoi">
+                <source>label.skin_product_description</source>
+                <target>Skórka dla kart z jednego pakietu</target>
+            </trans-unit>
+            <trans-unit id="miShM4u">
+                <source>label.skin_product_name</source>
+                <target>Skórka „%name%” %pack%</target>
+            </trans-unit>
+            <trans-unit id="NVLHiz0">
+                <source>label.skin_reference</source>
+                <target>Karta</target>
+            </trans-unit>
+            <trans-unit id="qGVSOye">
+                <source>label.skin_unavailable</source>
+                <target>Tej skórki nie ma już w sprzedaży dla tego pakietu.</target>
+            </trans-unit>
+        </body>
+    </file>
+</xliff>

@@ -1,5 +1,12 @@
 # Changelog
 
+## v1.12.0
+
+Interface in Danish and Polish
+
+- Interface in Danish and Polish, the spoken narrations staying in English, French and Spanish (31/12/2026)
+- Requires `c975l/payment-bundle` ^6.46.0, the stores then given Danish and Polish (31/12/2026)
+
 ## v1.11.0
 
 Interface in seven more languages

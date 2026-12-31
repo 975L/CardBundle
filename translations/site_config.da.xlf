@@ -1,0 +1,15 @@
+<?xml version="1.0"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+    <file source-language="en" target-language="da" datatype="plaintext" original="site_config.fr.xlf">
+        <body>
+            <trans-unit id="gk4GjLH">
+                <source>description.card_export_directory</source>
+                <target>Hvor den lokale computer skriver eksporten af kortene (papir, billeder og videoer), en absolut sti eller en, der begynder med ~/, f.eks. ~/Documents/Kort. Tomt: selve projektet</target>
+            </trans-unit>
+            <trans-unit id="sfBpWA1">
+                <source>label.card_export_directory</source>
+                <target>Mappe til eksporterede kort</target>
+            </trans-unit>
+        </body>
+    </file>
+</xliff>

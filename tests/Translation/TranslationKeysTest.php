@@ -28,7 +28,7 @@ class TranslationKeysTest extends TestCase
     /** @return iterable<string, array{string}> */
     public static function locales(): iterable
     {
-        foreach (['fr', 'en', 'es', 'it', 'no', 'pt', 'sv', 'nl', 'de', 'fi'] as $locale) {
+        foreach (['fr', 'en', 'es', 'it', 'no', 'pt', 'sv', 'nl', 'de', 'fi', 'da', 'pl'] as $locale) {
             yield $locale => [$locale];
         }
     }
