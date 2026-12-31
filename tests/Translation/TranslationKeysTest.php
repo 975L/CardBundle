@@ -19,13 +19,16 @@ use PHPUnit\Framework\Attributes\DataProvider;
 use PHPUnit\Framework\TestCase;
 use Symfony\Component\Routing\Generator\UrlGeneratorInterface;
 
-// Every translation key named in code ships in three languages, read from code including enum-built ones
+// Every translation key named in code ships in every language, read from code including enum-built ones
 class TranslationKeysTest extends TestCase
 {
+    // The narrations of the guided projects are spoken in these languages only
+    private const array NARRATION_LOCALES = ['fr', 'en', 'es'];
+
     /** @return iterable<string, array{string}> */
     public static function locales(): iterable
     {
-        foreach (['fr', 'en', 'es'] as $locale) {
+        foreach (['fr', 'en', 'es', 'it', 'no', 'pt', 'sv', 'nl', 'de', 'fi'] as $locale) {
             yield $locale => [$locale];
         }
     }
@@ -34,9 +37,13 @@ class TranslationKeysTest extends TestCase
     public function testEveryKeyIsShipped(string $locale): void
     {
         $catalogue = self::catalogue('card', $locale);
-        $narration = self::catalogue('card_narration', $locale);
+        $narration = \in_array($locale, self::NARRATION_LOCALES, true) ? self::catalogue('card_narration', $locale) : null;
 
         foreach ($this->usedKeys() as $key) {
+            if (null === $narration && str_starts_with($key, 'narration.')) {
+                continue;
+            }
+
             $this->assertArrayHasKey($key, str_starts_with($key, 'narration.') ? $narration : $catalogue, sprintf('"%s" is missing from the %s catalogue', $key, $locale));
         }
     }

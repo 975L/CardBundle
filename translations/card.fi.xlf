@@ -1,0 +1,703 @@
+<?xml version="1.0"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+    <file source-language="en" target-language="fi" datatype="plaintext" original="card.en.xlf">
+        <body>
+            <trans-unit id="iIWC3BD">
+                <source>description.guided_project_card_back</source>
+                <target>Luo korttien selkäpuolesta versio, jonka pelaajat voivat voittaa tai ostaa kaikkiin paketteihin ja sitten valita, ja aseta se halutessasi myyntiin.</target>
+            </trans-unit>
+            <trans-unit id="LRGZYLV">
+                <source>description.guided_project_card_back_picture</source>
+                <target>Anna selkäpuolelle kuva yhtä pakettia varten: tämä linna aamunkoitteessa, lumen alla… Ilman kuvaa selkäpuoli käyttää paketin kuvaa.</target>
+            </trans-unit>
+            <trans-unit id="dE6ztVA">
+                <source>description.guided_project_card_back_thumbnails</source>
+                <target>Kuvaa jokainen selkäpuoli sivuston sivulta, joka näyttää sen yksinään, sen sijaan että lisäisit pikkukuvat yksitellen.</target>
+            </trans-unit>
+            <trans-unit id="uTfo64l">
+                <source>description.guided_project_card_export</source>
+                <target>Tuota korttien PDF-tiedostot, kuvat ja videot koontinäytön laatasta: vain viime viennin jälkeen muuttunut tehdään uudelleen.</target>
+            </trans-unit>
+            <trans-unit id="25Xzf8D">
+                <source>description.guided_project_card_skin</source>
+                <target>Luo korttien etupuolille skini, jonka pelaajat voivat voittaa tai ostaa paketti kerrallaan ja sitten valita kyseisen paketin kortteihin, ja aseta se halutessasi myyntiin.</target>
+            </trans-unit>
+            <trans-unit id="nq5C7Kx">
+                <source>description.guided_project_card_skin_picture</source>
+                <target>Anna skinille kuva yhtä korttia varten: tämä sankari piirroshahmona… Skini kattaa ne paketit, joihin sillä on kuvia.</target>
+            </trans-unit>
+            <trans-unit id="1lnvqC.">
+                <source>description.guided_step_card_back_done</source>
+                <target>Selkäpuoli on valmis: palkinto, osto tai koodi antaa sen slugin perusteella. Anna sille kuvat paketti kerrallaan ohjeella ”Kuvita selkäpuoli pakettia varten”.</target>
+            </trans-unit>
+            <trans-unit id="zWKy_oI">
+                <source>description.guided_step_card_back_effect</source>
+                <target>Selkäpuolen liike, valittuna sivuston tarjoamista.</target>
+            </trans-unit>
+            <trans-unit id="oUvgEpU">
+                <source>description.guided_step_card_back_name</source>
+                <target>Selkäpuolen oma nimi, joka pätee kaikissa paketeissa: ”Aamunkoitto”. Slug johdetaan siitä.</target>
+            </trans-unit>
+            <trans-unit id="ZMGIO0U">
+                <source>description.guided_step_card_back_new</source>
+                <target>Uusi versio kaikkien pakettien kortteihin.</target>
+            </trans-unit>
+            <trans-unit id="HJJbJh0">
+                <source>description.guided_step_card_back_open</source>
+                <target>Versioiden luettelo järjestyksessään.</target>
+            </trans-unit>
+            <trans-unit id="1kGBRYG">
+                <source>description.guided_step_card_back_picture_back</source>
+                <target>Versio, jota kuva kuvittaa.</target>
+            </trans-unit>
+            <trans-unit id="jseD9hj">
+                <source>description.guided_step_card_back_picture_done</source>
+                <target>Kuva koristaa nyt tämän paketin kortteja, kun tämä selkäpuoli on valittu.</target>
+            </trans-unit>
+            <trans-unit id="yDrF2ST">
+                <source>description.guided_step_card_back_picture_image</source>
+                <target>Kortin kokoisena, pystysuunnassa.</target>
+            </trans-unit>
+            <trans-unit id="SoXEWWr">
+                <source>description.guided_step_card_back_picture_new</source>
+                <target>Yksi kuva yhdelle selkäpuolelle ja yhdelle paketille.</target>
+            </trans-unit>
+            <trans-unit id="GtDITQn">
+                <source>description.guided_step_card_back_picture_open</source>
+                <target>Kunkin selkäpuolen kuvat paketti paketilta.</target>
+            </trans-unit>
+            <trans-unit id="hzwCHh_">
+                <source>description.guided_step_card_back_picture_pack</source>
+                <target>Tämän paketin korteissa on tämä kuva, kun pelaaja valitsee tämän selkäpuolen.</target>
+            </trans-unit>
+            <trans-unit id="42Qz7Vk">
+                <source>description.guided_step_card_back_price</source>
+                <target>Sama hinta sivustolla ja sovelluksessa, esimerkiksi 1,00 € tai 2,00 €. Sisältää arvonlisäveron, jonka kanta on heti alla (0, jos myyjä on vapautettu arvonlisäverosta). Jätä tyhjäksi, jos selkäpuolen saa vain lahjaksi, reitiltä voittamalla tai koodilla.</target>
+            </trans-unit>
+            <trans-unit id="fKPkQe5">
+                <source>description.guided_step_card_back_published</source>
+                <target>Vain julkaistun selkäpuolen voi antaa ja valita.</target>
+            </trans-unit>
+            <trans-unit id="4LJDoId">
+                <source>description.guided_step_card_back_standard</source>
+                <target>Perusselkäpuoli, joka on kaikissa korteissa, kunnes jokin muu valitaan. Vain yksi sivustoa kohden.</target>
+            </trans-unit>
+            <trans-unit id="HSMDdco">
+                <source>description.guided_step_card_back_thumbnail</source>
+                <target>Pelkkä selkäpuoli, kortin kokoisena, pystysuunnassa: ostoskori, tilaussähköpostit ja lasku näyttävät sen näin, ilman linnaa.</target>
+            </trans-unit>
+            <trans-unit id="hIpJ.kR">
+                <source>description.guided_step_card_back_thumbnails_done</source>
+                <target>Viesti kertoo, montako pikkukuvaa on tehty, ja jokainen selkäpuoli näyttää omansa luettelossa. Vain muutamaa selkäpuolta varten päätteen komento card:back-thumbnails tekee saman työn.</target>
+            </trans-unit>
+            <trans-unit id="jfaV6mr">
+                <source>description.guided_step_card_back_thumbnails_open</source>
+                <target>Laatta Selkäpuolten pikkukuvat on koontinäytön pikatoimintojen joukossa sillä koneella, johon Chrome on asennettu.</target>
+            </trans-unit>
+            <trans-unit id="Z0HsMRk">
+                <source>description.guided_step_card_back_thumbnails_run</source>
+                <target>Napsauta laattaa: jokainen julkaistu versio kuvataan muutaman sekunnin kuluttua, jotta se ehtii liikkua.</target>
+            </trans-unit>
+            <trans-unit id="U2U4GGg">
+                <source>description.guided_step_card_back_tone</source>
+                <target>Kunkin paketin kuvaan lisättävä valo, valittuna sivuston tarjoamista. Jokainen tehoste mukautuu siihen.</target>
+            </trans-unit>
+            <trans-unit id="BFeTy4P">
+                <source>description.guided_step_card_export_follow</source>
+                <target>Lataa koontinäyttö uudelleen: laatta kertoo meneillään olevan vaiheen, epäonnistumisen ja sen viestin tai viime viennin päivämäärän. Vain yhtä sarjaa varten päätteen komento card:export tekee saman työn. Tiedostot tulevat asetuksen ”Vietyjen korttien kansio” kansioon tai projektiin, jos asetus on tyhjä.</target>
+            </trans-unit>
+            <trans-unit id="0C_qfFQ">
+                <source>description.guided_step_card_export_open</source>
+                <target>Vientilaatta on koontinäytön pikatoimintojen joukossa sillä koneella, johon Chrome ja Ghostscript on asennettu.</target>
+            </trans-unit>
+            <trans-unit id="gGRXzN8">
+                <source>description.guided_step_card_export_run</source>
+                <target>Napsauta laattaa: vienti siirtyy Messenger-workerille, ja voit heti jatkaa työtäsi.</target>
+            </trans-unit>
+            <trans-unit id="yEi5qUq">
+                <source>description.guided_step_card_skin_done</source>
+                <target>Skini on valmis: palkinto, osto tai koodi antaa sen slugin perusteella yhteen pakettiin. Anna sille kuvat kortti kerrallaan ohjeella ”Kuvita skini korttia varten”.</target>
+            </trans-unit>
+            <trans-unit id="wHNlswK">
+                <source>description.guided_step_card_skin_name</source>
+                <target>Skinin oma nimi, joka pätee kaikissa paketeissa: ”Toon”. Slug johdetaan siitä.</target>
+            </trans-unit>
+            <trans-unit id="qW79bBD">
+                <source>description.guided_step_card_skin_new</source>
+                <target>Uusi skini, joka hankitaan kuhunkin pakettiin erikseen.</target>
+            </trans-unit>
+            <trans-unit id="PYMKPuR">
+                <source>description.guided_step_card_skin_open</source>
+                <target>Skinien luettelo järjestyksessään.</target>
+            </trans-unit>
+            <trans-unit id="NtJ2VUT">
+                <source>description.guided_step_card_skin_picture_done</source>
+                <target>Kuva koristaa nyt tätä korttia, kun tämä skini on valittu.</target>
+            </trans-unit>
+            <trans-unit id="jEZ5euv">
+                <source>description.guided_step_card_skin_picture_image</source>
+                <target>Kortin kokoisena, pystysuunnassa.</target>
+            </trans-unit>
+            <trans-unit id="EjNyvK0">
+                <source>description.guided_step_card_skin_picture_new</source>
+                <target>Yksi kuva yhdelle skinille ja yhdelle kortille.</target>
+            </trans-unit>
+            <trans-unit id="pJRw8AR">
+                <source>description.guided_step_card_skin_picture_open</source>
+                <target>Kunkin skinin kuvat kortti kortilta.</target>
+            </trans-unit>
+            <trans-unit id="kfnQcWe">
+                <source>description.guided_step_card_skin_picture_pack</source>
+                <target>Kortin paketti: skini voitetaan ja ostetaan tähän pakettiin.</target>
+            </trans-unit>
+            <trans-unit id="BXkazzU">
+                <source>description.guided_step_card_skin_picture_reference</source>
+                <target>Kortin numero sellaisena kuin sivusto sen nimeää: ”GOB 01”.</target>
+            </trans-unit>
+            <trans-unit id="ZM934fs">
+                <source>description.guided_step_card_skin_picture_skin</source>
+                <target>Skini, jota kuva kuvittaa.</target>
+            </trans-unit>
+            <trans-unit id="hVrDbvm">
+                <source>description.guided_step_card_skin_price</source>
+                <target>Yhden paketin hinta, sama sivustolla ja sovelluksessa, esimerkiksi 1,00 € tai 2,00 €. Sisältää arvonlisäveron, jonka kanta on heti alla (0, jos myyjä on vapautettu arvonlisäverosta). Jätä tyhjäksi, jos skinin saa vain lahjaksi, reitiltä voittamalla tai koodilla.</target>
+            </trans-unit>
+            <trans-unit id="lJIsTkY">
+                <source>description.guided_step_card_skin_published</source>
+                <target>Vain julkaistun skinin voi antaa ja valita.</target>
+            </trans-unit>
+            <trans-unit id="dqH_yxk">
+                <source>description.guided_step_card_skin_thumbnail</source>
+                <target>Pelkkä skini, kortin kokoisena, pystysuunnassa: ostoskori, tilaussähköpostit ja lasku näyttävät sen näin.</target>
+            </trans-unit>
+            <trans-unit id="F_kUhYO">
+                <source>flash.back_thumbnails_made</source>
+                <target>Tehdyt selkäpuolten pikkukuvat: %count%.</target>
+            </trans-unit>
+            <trans-unit id="3DW3sx7">
+                <source>flash.export_running</source>
+                <target>Vienti on jo käynnissä tai odottamassa. Uutta ei käynnistetty.</target>
+            </trans-unit>
+            <trans-unit id="qZXs66x">
+                <source>flash.export_started</source>
+                <target>Vienti käynnistetty: vain edellisen jälkeen muuttunut tehdään uudelleen. Lataa sivu uudelleen, niin voit seurata laattaa.</target>
+            </trans-unit>
+            <trans-unit id="ii3aJ0K">
+                <source>help.back_effect</source>
+                <target>Selkäpuolen animaatio, jonka sivusto ja sen sovellus piirtävät.</target>
+            </trans-unit>
+            <trans-unit id="Fsv4oD6">
+                <source>help.back_image</source>
+                <target>Kortin kokoisena, pystysuunnassa. Jos paketille ei ole kuvaa, selkäpuoli käyttää paketin kuvaa omalla sävyllään.</target>
+            </trans-unit>
+            <trans-unit id="WgS5NsT">
+                <source>help.back_name</source>
+                <target>Version nimi, joka pätee kaikissa paketeissa: ”Aamunkoitto”, ”Auringonlasku”.</target>
+            </trans-unit>
+            <trans-unit id="3FgP2nj">
+                <source>help.back_pack</source>
+                <target>Paketti, jonka kortteja tämä kuva koristaa, kun pelaajalla on tämä selkäpuoli.</target>
+            </trans-unit>
+            <trans-unit id="CV05C_b">
+                <source>help.back_pack_typed</source>
+                <target>Paketin avain sellaisena kuin sivusto sen nimeää (linnan etuliite, sarjan slug), kirjaimina, numeroina ja väliviivoina: tämä kuva koristaa sen kortteja, kun pelaajalla on tämä selkäpuoli.</target>
+            </trans-unit>
+            <trans-unit id="rlWZ0_L">
+                <source>help.back_picture_back</source>
+                <target>Versio, jota tämä kuva kuvittaa yhdessä paketissa.</target>
+            </trans-unit>
+            <trans-unit id="iQyCGJQ">
+                <source>help.back_position</source>
+                <target>Versioiden järjestys.</target>
+            </trans-unit>
+            <trans-unit id="uckuSVZ">
+                <source>help.back_price</source>
+                <target>Hinta arvonlisäveroineen, sama sivustolla ja sovelluksessa, jossa se määrää sovelluskauppojen hintatason (1,00 € on yksi niistä). Tyhjä, jos selkäpuoli ei ole myynnissä vaan sen saa vain lahjaksi.</target>
+            </trans-unit>
+            <trans-unit id="NPdfLtf">
+                <source>help.back_published</source>
+                <target>Vain julkaistun selkäpuolen voi antaa ja valita.</target>
+            </trans-unit>
+            <trans-unit id="Tpik29q">
+                <source>help.back_slug</source>
+                <target>Tunnus, jolla palkinto, osto tai koodi antaa tämän selkäpuolen.</target>
+            </trans-unit>
+            <trans-unit id="8NbWFto">
+                <source>help.back_slug_locked</source>
+                <target>Määräytyy luotaessa: palkinnot, koodit ja sovelluskaupat tuntevat sen.</target>
+            </trans-unit>
+            <trans-unit id="GZ1hq.d">
+                <source>help.back_standard</source>
+                <target>Selkäpuoli, joka on kaikissa korteissa, kunnes jokin muu valitaan. Vain yksi sivustoa kohden: kun valitset tämän, valinta poistuu toiselta. Sitä ei koskaan myydä eikä anneta, ja sen hintaa ei huomioida.</target>
+            </trans-unit>
+            <trans-unit id="T2hS5aX">
+                <source>help.back_thumbnail</source>
+                <target>Pelkkä selkäpuoli, kortin kokoisena, pystysuunnassa: tämän näyttävät ostoskori, tilaussähköpostit ja lasku.</target>
+            </trans-unit>
+            <trans-unit id="JefzzOt">
+                <source>help.back_tone</source>
+                <target>Kuvaan lisättävä valo, valittuna sivuston tarjoamista.</target>
+            </trans-unit>
+            <trans-unit id="E9GkcBn">
+                <source>help.back_vat</source>
+                <target>Hintaan sisältyvä arvonlisäverokanta, 0 arvonlisäverosta vapautetulle myyjälle.</target>
+            </trans-unit>
+            <trans-unit id="CcIIuka">
+                <source>help.skin_image</source>
+                <target>Kortin kokoisena, pystysuunnassa. Ilman kuvaa kortti säilyttää omansa tässä skinissä.</target>
+            </trans-unit>
+            <trans-unit id="qW1RCV7">
+                <source>help.skin_name</source>
+                <target>Skinin nimi, joka pätee kaikissa paketeissa: ”Toon”, ”Luonnos”.</target>
+            </trans-unit>
+            <trans-unit id="j3oINa6">
+                <source>help.skin_pack</source>
+                <target>Kortin paketti: siihen skini voitetaan, ostetaan ja valitaan.</target>
+            </trans-unit>
+            <trans-unit id="lVUCCQk">
+                <source>help.skin_pack_typed</source>
+                <target>Kortin paketin avain sellaisena kuin sivusto sen nimeää (linnan etuliite, sarjan slug), kirjaimina, numeroina ja väliviivoina: siihen skini voitetaan, ostetaan ja valitaan.</target>
+            </trans-unit>
+            <trans-unit id="jeecArp">
+                <source>help.skin_picture_skin</source>
+                <target>Skini, jota tämä kuva kuvittaa yhdessä kortissa.</target>
+            </trans-unit>
+            <trans-unit id="Q0.5aj9">
+                <source>help.skin_position</source>
+                <target>Skinien järjestys.</target>
+            </trans-unit>
+            <trans-unit id="BV9MjiG">
+                <source>help.skin_price</source>
+                <target>Yhden paketin hinta arvonlisäveroineen, sama kaikille paketeille, sivustolla ja sovelluksessa, jossa se määrää sovelluskauppojen hintatason (1,00 € on yksi niistä). Tyhjä, jos skini ei ole myynnissä vaan sen saa vain lahjaksi.</target>
+            </trans-unit>
+            <trans-unit id="2J5SeLr">
+                <source>help.skin_published</source>
+                <target>Vain julkaistun skinin voi antaa ja valita.</target>
+            </trans-unit>
+            <trans-unit id="fw8qD0t">
+                <source>help.skin_reference</source>
+                <target>Kortin numero sellaisena kuin sivusto sen nimeää: ”GOB 01”.</target>
+            </trans-unit>
+            <trans-unit id="t9c3RBQ">
+                <source>help.skin_slug</source>
+                <target>Tunnus, jolla palkinto, osto tai koodi antaa tämän skinin.</target>
+            </trans-unit>
+            <trans-unit id="IXNB0uT">
+                <source>help.skin_slug_locked</source>
+                <target>Määräytyy luotaessa: palkinnot, koodit ja sovelluskaupat tuntevat sen.</target>
+            </trans-unit>
+            <trans-unit id="yForm.n">
+                <source>help.skin_thumbnail</source>
+                <target>Pelkkä skini, kortin kokoisena, pystysuunnassa: tämän näyttävät ostoskori, tilaussähköpostit ja lasku.</target>
+            </trans-unit>
+            <trans-unit id="Cw5ufCW">
+                <source>label.account_not_found</source>
+                <target>Tämän tilauksen tiliä ei löydy.</target>
+            </trans-unit>
+            <trans-unit id="uxioU5s">
+                <source>label.back_already_held</source>
+                <target>Sinulla on jo tämä selkäpuoli.</target>
+            </trans-unit>
+            <trans-unit id="3Vo7ge.">
+                <source>label.back_buy</source>
+                <target>Osta %name%, %price%</target>
+            </trans-unit>
+            <trans-unit id="9SkQ40k">
+                <source>label.back_buy_for</source>
+                <target>Osta %price%</target>
+            </trans-unit>
+            <trans-unit id="PgbqMXg">
+                <source>label.back_choose</source>
+                <target>Valitse selkäpuoli %name%</target>
+            </trans-unit>
+            <trans-unit id="zWPkTsJ">
+                <source>label.back_chosen</source>
+                <target>Valittu</target>
+            </trans-unit>
+            <trans-unit id=".Kew4lH">
+                <source>label.back_effect</source>
+                <target>Tehoste</target>
+            </trans-unit>
+            <trans-unit id="0LjkTmi">
+                <source>label.back_effect_none</source>
+                <target>Ei mitään</target>
+            </trans-unit>
+            <trans-unit id="VQrYQ0y">
+                <source>label.back_held_not_deleted</source>
+                <target>Pelaajilla on tämä selkäpuoli: sitä ei voi poistaa, poista sen julkaisu, jos haluat sen pois myynnistä.</target>
+            </trans-unit>
+            <trans-unit id="PUQJ_3g">
+                <source>label.back_image</source>
+                <target>Kuva</target>
+            </trans-unit>
+            <trans-unit id="EKXhi3O">
+                <source>label.back_name</source>
+                <target>Nimi</target>
+            </trans-unit>
+            <trans-unit id="oNOnejJ">
+                <source>label.back_once</source>
+                <target>Selkäpuolen voi ostaa vain kerran.</target>
+            </trans-unit>
+            <trans-unit id="XiPi2zM">
+                <source>label.back_pack</source>
+                <target>Paketti</target>
+            </trans-unit>
+            <trans-unit id="NQfNncO">
+                <source>label.back_position</source>
+                <target>Järjestys</target>
+            </trans-unit>
+            <trans-unit id="FsM2Tpr">
+                <source>label.back_price</source>
+                <target>Hinta</target>
+            </trans-unit>
+            <trans-unit id="1xkZvVV">
+                <source>label.back_product_description</source>
+                <target>Selkäpuoli kaikkiin kortteihisi</target>
+            </trans-unit>
+            <trans-unit id="GFs84ZN">
+                <source>label.back_product_name</source>
+                <target>Selkäpuoli ”%name%”</target>
+            </trans-unit>
+            <trans-unit id="oMHBw_6">
+                <source>label.back_published</source>
+                <target>Julkaistu</target>
+            </trans-unit>
+            <trans-unit id="v4oNzvm">
+                <source>label.back_see</source>
+                <target>Näytä</target>
+            </trans-unit>
+            <trans-unit id="iuOHX.5">
+                <source>label.back_slug</source>
+                <target>Slug</target>
+            </trans-unit>
+            <trans-unit id="Nb6GUwk">
+                <source>label.back_standard</source>
+                <target>Vakioselkäpuoli</target>
+            </trans-unit>
+            <trans-unit id="C8KDNul">
+                <source>label.back_thumbnail</source>
+                <target>Pikkukuva</target>
+            </trans-unit>
+            <trans-unit id="cl.69qD">
+                <source>label.back_thumbnails_make</source>
+                <target>Selkäpuolten pikkukuvat</target>
+            </trans-unit>
+            <trans-unit id="sz35eBo">
+                <source>label.back_tone</source>
+                <target>Sävy</target>
+            </trans-unit>
+            <trans-unit id="pUcrr9a">
+                <source>label.back_tone_none</source>
+                <target>Ei mitään</target>
+            </trans-unit>
+            <trans-unit id="_0O26Hm">
+                <source>label.back_unavailable</source>
+                <target>Tämä selkäpuoli ei ole enää myynnissä.</target>
+            </trans-unit>
+            <trans-unit id="_yCUITt">
+                <source>label.back_vat</source>
+                <target>Alv (%)</target>
+            </trans-unit>
+            <trans-unit id="EIhguyB">
+                <source>label.card_back</source>
+                <target>Kortin selkäpuoli</target>
+            </trans-unit>
+            <trans-unit id="qdA4sym">
+                <source>label.card_back_picture</source>
+                <target>Selkäpuolen kuva</target>
+            </trans-unit>
+            <trans-unit id="27lh5xp">
+                <source>label.card_back_pictures</source>
+                <target>Selkäpuolten kuvat</target>
+            </trans-unit>
+            <trans-unit id="u6Tx7Tp">
+                <source>label.card_backs</source>
+                <target>Korttien selkäpuolet</target>
+            </trans-unit>
+            <trans-unit id="NbKpIgC">
+                <source>label.card_skin</source>
+                <target>Kortin skini</target>
+            </trans-unit>
+            <trans-unit id="UlMmKXw">
+                <source>label.card_skin_picture</source>
+                <target>Skinin kuva</target>
+            </trans-unit>
+            <trans-unit id="P7QqcxD">
+                <source>label.card_skin_pictures</source>
+                <target>Skinien kuvat</target>
+            </trans-unit>
+            <trans-unit id="VkD1ra4">
+                <source>label.card_skins</source>
+                <target>Korttien skinit</target>
+            </trans-unit>
+            <trans-unit id="gTzWFQi">
+                <source>label.cards</source>
+                <target>Kortit</target>
+            </trans-unit>
+            <trans-unit id="iF__m.e">
+                <source>label.demo_back_dawn</source>
+                <target>Aamunkoitto</target>
+            </trans-unit>
+            <trans-unit id="Y0U1sDV">
+                <source>label.demo_back_night</source>
+                <target>Tähtiyö</target>
+            </trans-unit>
+            <trans-unit id="TUwgZJ9">
+                <source>label.demo_back_storm</source>
+                <target>Ukkosmyrsky</target>
+            </trans-unit>
+            <trans-unit id="qvaZjdW">
+                <source>label.export_cards</source>
+                <target>Vie kortit</target>
+            </trans-unit>
+            <trans-unit id="fXR3caG">
+                <source>label.export_failed</source>
+                <target>epäonnistui: %detail%</target>
+            </trans-unit>
+            <trans-unit id="7UgDMlN">
+                <source>label.export_last</source>
+                <target>viimeisin: %date%</target>
+            </trans-unit>
+            <trans-unit id="di2k6UM">
+                <source>label.export_preparing</source>
+                <target>valmistellaan</target>
+            </trans-unit>
+            <trans-unit id="wGev2dJ">
+                <source>label.export_requested</source>
+                <target>pyydetty %detail%, ei vielä otettu käsittelyyn – onko Messenger-worker käynnissä?</target>
+            </trans-unit>
+            <trans-unit id="662xQ7R">
+                <source>label.export_running</source>
+                <target>käynnissä: %detail%</target>
+            </trans-unit>
+            <trans-unit id="jCyZK2Q">
+                <source>label.export_stale</source>
+                <target>keskeytynyt, viimeisin merkki %time%</target>
+            </trans-unit>
+            <trans-unit id="cXttzl_">
+                <source>label.guided_project_card_back</source>
+                <target>Luo kortin selkäpuoli</target>
+            </trans-unit>
+            <trans-unit id="pPtbp6r">
+                <source>label.guided_project_card_back_picture</source>
+                <target>Kuvita selkäpuoli pakettia varten</target>
+            </trans-unit>
+            <trans-unit id="R9_5P1U">
+                <source>label.guided_project_card_back_thumbnails</source>
+                <target>Tee selkäpuolten pikkukuvat</target>
+            </trans-unit>
+            <trans-unit id="IzejoBX">
+                <source>label.guided_project_card_export</source>
+                <target>Vie kortit</target>
+            </trans-unit>
+            <trans-unit id="TjJFKai">
+                <source>label.guided_project_card_skin</source>
+                <target>Luo kortin skini</target>
+            </trans-unit>
+            <trans-unit id="FwQnKvr">
+                <source>label.guided_project_card_skin_picture</source>
+                <target>Kuvita skini korttia varten</target>
+            </trans-unit>
+            <trans-unit id="MavYpWS">
+                <source>label.guided_step_card_back_done</source>
+                <target>Tallenna</target>
+            </trans-unit>
+            <trans-unit id="IUWI87y">
+                <source>label.guided_step_card_back_effect</source>
+                <target>Valitse tehoste</target>
+            </trans-unit>
+            <trans-unit id="DPZSu2K">
+                <source>label.guided_step_card_back_name</source>
+                <target>Nimeä versio</target>
+            </trans-unit>
+            <trans-unit id="HXzE0EF">
+                <source>label.guided_step_card_back_new</source>
+                <target>Luo selkäpuoli</target>
+            </trans-unit>
+            <trans-unit id="KmG1y8.">
+                <source>label.guided_step_card_back_open</source>
+                <target>Avaa korttien selkäpuolet</target>
+            </trans-unit>
+            <trans-unit id="9zZUD26">
+                <source>label.guided_step_card_back_picture_back</source>
+                <target>Valitse selkäpuoli</target>
+            </trans-unit>
+            <trans-unit id="mQStV63">
+                <source>label.guided_step_card_back_picture_done</source>
+                <target>Tallenna</target>
+            </trans-unit>
+            <trans-unit id="ru2DxNF">
+                <source>label.guided_step_card_back_picture_image</source>
+                <target>Lisää kuvatiedosto</target>
+            </trans-unit>
+            <trans-unit id="C7PnUml">
+                <source>label.guided_step_card_back_picture_new</source>
+                <target>Lisää kuva</target>
+            </trans-unit>
+            <trans-unit id="97enhUD">
+                <source>label.guided_step_card_back_picture_open</source>
+                <target>Avaa selkäpuolten kuvat</target>
+            </trans-unit>
+            <trans-unit id="xv7WAoI">
+                <source>label.guided_step_card_back_picture_pack</source>
+                <target>Valitse paketti</target>
+            </trans-unit>
+            <trans-unit id="1uvf.r0">
+                <source>label.guided_step_card_back_price</source>
+                <target>Määritä sen hinta, jos se on myynnissä</target>
+            </trans-unit>
+            <trans-unit id="c8kDmoG">
+                <source>label.guided_step_card_back_published</source>
+                <target>Julkaise se</target>
+            </trans-unit>
+            <trans-unit id="hQlkDDX">
+                <source>label.guided_step_card_back_standard</source>
+                <target>Merkitse se vakioksi, jos se on perusselkäpuoli</target>
+            </trans-unit>
+            <trans-unit id="0A4FaNY">
+                <source>label.guided_step_card_back_thumbnail</source>
+                <target>Lisää sen pikkukuva</target>
+            </trans-unit>
+            <trans-unit id="Bd7fmXL">
+                <source>label.guided_step_card_back_thumbnails_done</source>
+                <target>Tarkista pikkukuvat</target>
+            </trans-unit>
+            <trans-unit id="_qujOb2">
+                <source>label.guided_step_card_back_thumbnails_open</source>
+                <target>Avaa koontinäyttö</target>
+            </trans-unit>
+            <trans-unit id="iHg837p">
+                <source>label.guided_step_card_back_thumbnails_run</source>
+                <target>Käynnistä pikkukuvien teko</target>
+            </trans-unit>
+            <trans-unit id="Ou7jNu4">
+                <source>label.guided_step_card_back_tone</source>
+                <target>Valitse sävy</target>
+            </trans-unit>
+            <trans-unit id="q6Ygcsn">
+                <source>label.guided_step_card_export_follow</source>
+                <target>Seuraa vientiä</target>
+            </trans-unit>
+            <trans-unit id="WzLb9z3">
+                <source>label.guided_step_card_export_open</source>
+                <target>Avaa koontinäyttö</target>
+            </trans-unit>
+            <trans-unit id="XTkwIIT">
+                <source>label.guided_step_card_export_run</source>
+                <target>Käynnistä vienti</target>
+            </trans-unit>
+            <trans-unit id="v06V79L">
+                <source>label.guided_step_card_skin_done</source>
+                <target>Tallenna</target>
+            </trans-unit>
+            <trans-unit id="XqXK_RV">
+                <source>label.guided_step_card_skin_name</source>
+                <target>Nimeä skini</target>
+            </trans-unit>
+            <trans-unit id="76LOOYx">
+                <source>label.guided_step_card_skin_new</source>
+                <target>Luo skini</target>
+            </trans-unit>
+            <trans-unit id="NDoXBGT">
+                <source>label.guided_step_card_skin_open</source>
+                <target>Avaa korttien skinit</target>
+            </trans-unit>
+            <trans-unit id="_q2RkyW">
+                <source>label.guided_step_card_skin_picture_done</source>
+                <target>Tallenna</target>
+            </trans-unit>
+            <trans-unit id="otgX3Nh">
+                <source>label.guided_step_card_skin_picture_image</source>
+                <target>Lisää kuvatiedosto</target>
+            </trans-unit>
+            <trans-unit id="daaPETf">
+                <source>label.guided_step_card_skin_picture_new</source>
+                <target>Lisää kuva</target>
+            </trans-unit>
+            <trans-unit id="gp1XfcD">
+                <source>label.guided_step_card_skin_picture_open</source>
+                <target>Avaa skinien kuvat</target>
+            </trans-unit>
+            <trans-unit id="pwPusgS">
+                <source>label.guided_step_card_skin_picture_pack</source>
+                <target>Valitse paketti</target>
+            </trans-unit>
+            <trans-unit id="65.NJ8c">
+                <source>label.guided_step_card_skin_picture_reference</source>
+                <target>Kirjoita kortti</target>
+            </trans-unit>
+            <trans-unit id="TlcWnZi">
+                <source>label.guided_step_card_skin_picture_skin</source>
+                <target>Valitse skini</target>
+            </trans-unit>
+            <trans-unit id="jLGWIb_">
+                <source>label.guided_step_card_skin_price</source>
+                <target>Määritä sen hinta, jos se on myynnissä</target>
+            </trans-unit>
+            <trans-unit id="pa0VEsJ">
+                <source>label.guided_step_card_skin_published</source>
+                <target>Julkaise se</target>
+            </trans-unit>
+            <trans-unit id="NLaXNQO">
+                <source>label.guided_step_card_skin_thumbnail</source>
+                <target>Lisää sen pikkukuva</target>
+            </trans-unit>
+            <trans-unit id="e8W.GdF">
+                <source>label.info_card_back_pictures</source>
+                <target>Kunkin selkäpuolen kuva kuhunkin pakettiin: linna aamunkoitteessa on juuri tämän linnan kuva. Jos paketille ei ole kuvaa, selkäpuoli käyttää siinä paketin kuvaa omalla sävyllään.</target>
+            </trans-unit>
+            <trans-unit id="jm7lrtY">
+                <source>label.info_card_backs</source>
+                <target>Korttien selkäpuolen versiot: pelaaja voittaa tai ostaa ne, kunkin kaikkiin paketteihin, ja valitsee sitten sen, joka on kaikissa hänen korteissaan. Jos versiota ei ole valittu, kortti säilyttää pakettinsa selkäpuolen.</target>
+            </trans-unit>
+            <trans-unit id="jsceDPO">
+                <source>label.info_card_skin_pictures</source>
+                <target>Kunkin skinin kuva kuhunkin korttiin, järjestettynä kortin paketin alle: skini kattaa ne paketit, joihin sillä on kuvia. Ilman kuvaa kortti säilyttää omansa tässä skinissä.</target>
+            </trans-unit>
+            <trans-unit id="uU25ECk">
+                <source>label.info_card_skins</source>
+                <target>Korttien etupuolten skinit: pelaaja voittaa tai ostaa ne paketti kerrallaan ja valitsee sitten sen, joka on kyseisen paketin korteissa. Jos skiniä ei ole valittu, kortti säilyttää kuvansa.</target>
+            </trans-unit>
+            <trans-unit id="yGOxphS">
+                <source>label.sign_in_required</source>
+                <target>Kirjaudu sisään, niin saat tämän selkäpuolen tilillesi.</target>
+            </trans-unit>
+            <trans-unit id="Q2yv5ga">
+                <source>label.sign_in_required_skin</source>
+                <target>Kirjaudu sisään, niin saat tämän skinin tilillesi.</target>
+            </trans-unit>
+            <trans-unit id="nglah2z">
+                <source>label.skin_already_held</source>
+                <target>Sinulla on jo tämä skini tähän pakettiin.</target>
+            </trans-unit>
+            <trans-unit id="Ly4.SRZ">
+                <source>label.skin_choose</source>
+                <target>Valitse skini %name%</target>
+            </trans-unit>
+            <trans-unit id="c.NA60f">
+                <source>label.skin_held_not_deleted</source>
+                <target>Pelaajilla on tämä skini: sitä ei voi poistaa, poista sen julkaisu, jos haluat sen pois myynnistä.</target>
+            </trans-unit>
+            <trans-unit id="GFO8g2s">
+                <source>label.skin_once</source>
+                <target>Skinin voi ostaa vain kerran pakettia kohden.</target>
+            </trans-unit>
+            <trans-unit id="1wXsNoi">
+                <source>label.skin_product_description</source>
+                <target>Skini yhden paketin kortteihin</target>
+            </trans-unit>
+            <trans-unit id="miShM4u">
+                <source>label.skin_product_name</source>
+                <target>Skini ”%name%” %pack%</target>
+            </trans-unit>
+            <trans-unit id="NVLHiz0">
+                <source>label.skin_reference</source>
+                <target>Kortti</target>
+            </trans-unit>
+            <trans-unit id="qGVSOye">
+                <source>label.skin_unavailable</source>
+                <target>Tämä skini ei ole enää myynnissä tähän pakettiin.</target>
+            </trans-unit>
+        </body>
+    </file>
+</xliff>

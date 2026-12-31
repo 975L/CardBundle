@@ -15,6 +15,7 @@ use c975L\CardBundle\Entity\CardSkinPicture;
 use c975L\CardBundle\Payment\SkinInAppProductProvider;
 use c975L\CardBundle\Repository\CardSkinRepository;
 use c975L\CardBundle\Service\SkinCollector;
+use c975L\ConfigBundle\Service\SiteLocales;
 use PHPUnit\Framework\TestCase;
 use Psr\Log\LoggerInterface;
 use Symfony\Contracts\Translation\TranslatorInterface;
@@ -30,9 +31,10 @@ class SkinInAppProductProviderTest extends TestCase
 
         $this->assertSame(['skin.toon.hur', 'skin.toon.gob'], array_map(static fn ($product): string => $product->productId, $products));
         $this->assertSame(100, $products[0]->price);
+        $this->assertSame(['fr', 'en'], array_keys($products[0]->names));
         $this->assertSame('Skin Toon Hurlton', $products[0]->names['fr']);
         $this->assertSame('Skin Toon gob', $products[1]->names['en']);
-        $this->assertSame('label.skin_product_description', $products[0]->descriptions['es']);
+        $this->assertSame('label.skin_product_description', $products[0]->descriptions['en']);
     }
 
     // A name past Apple's 30 characters keeps the skin and the pack alone, cut to fit
@@ -135,7 +137,7 @@ class SkinInAppProductProviderTest extends TestCase
         $translator = $this->createStub(TranslatorInterface::class);
         $translator->method('trans')->willReturnCallback(static fn (string $key, array $parameters): string => isset($parameters['%name%']) ? 'Skin ' . $parameters['%name%'] . ' ' . $parameters['%pack%'] : $key);
 
-        return new SkinInAppProductProvider($repository, $collector ?? $this->createStub(SkinCollector::class), $this->catalog(), $translator, $logger ?? $this->createStub(LoggerInterface::class));
+        return new SkinInAppProductProvider($repository, $collector ?? $this->createStub(SkinCollector::class), $this->catalog(), $translator, $logger ?? $this->createStub(LoggerInterface::class), new SiteLocales(['fr', 'en', 'ja'], 'fr'));
     }
 
     // A skin on sale, dressing "hur" (listed by the site as Hurlton) and "gob" (not listed)

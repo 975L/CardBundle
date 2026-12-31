@@ -1,5 +1,14 @@
 # Changelog
 
+## v1.11.0
+
+Interface in seven more languages
+
+- Interface in Italian, German, Portuguese, Dutch, Swedish, Norwegian and Finnish, the spoken narrations staying in English, French and Spanish (31/12/2026)
+- In-app products: named and described in the languages of the site only, no longer in every store language (31/12/2026)
+- Requires `c975l/payment-bundle` ^6.45.0, the stores then given the seven new languages (31/12/2026)
+- French: guided project of the backs naming the « Rendu » field as the form does (31/12/2026)
+
 ## v1.10.8
 
 Skin or back kept when another order bought it too

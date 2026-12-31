@@ -1,0 +1,703 @@
+<?xml version="1.0"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+    <file source-language="en" target-language="it" datatype="plaintext" original="card.en.xlf">
+        <body>
+            <trans-unit id="iIWC3BD">
+                <source>description.guided_project_card_back</source>
+                <target>Crea una variante del retro delle carte, che i giocatori potranno vincere o acquistare per tutti i pacchetti e poi scegliere, e mettila in vendita se vuoi.</target>
+            </trans-unit>
+            <trans-unit id="LRGZYLV">
+                <source>description.guided_project_card_back_picture</source>
+                <target>Dai a un retro la sua immagine per un pacchetto: quel castello all'alba, sotto la neve… Senza immagine, il retro riprende quella del pacchetto.</target>
+            </trans-unit>
+            <trans-unit id="dE6ztVA">
+                <source>description.guided_project_card_back_thumbnails</source>
+                <target>Fotografa ogni retro nella pagina del sito che lo mostra da solo, invece di caricare le sue miniature una per una.</target>
+            </trans-unit>
+            <trans-unit id="uTfo64l">
+                <source>description.guided_project_card_export</source>
+                <target>Produrre i PDF, le immagini e i video delle carte dal riquadro della dashboard: viene rifatto solo ciò che è cambiato dall'ultima esportazione.</target>
+            </trans-unit>
+            <trans-unit id="25Xzf8D">
+                <source>description.guided_project_card_skin</source>
+                <target>Crea una skin dei fronti delle carte, che i giocatori potranno vincere o acquistare pacchetto per pacchetto e poi scegliere per le carte di quel pacchetto, e mettila in vendita se vuoi.</target>
+            </trans-unit>
+            <trans-unit id="nq5C7Kx">
+                <source>description.guided_project_card_skin_picture</source>
+                <target>Dai a una skin la sua immagine per una carta: quell'eroe in stile cartoon… I pacchetti che la skin veste sono quelli delle sue immagini.</target>
+            </trans-unit>
+            <trans-unit id="1lnvqC.">
+                <source>description.guided_step_card_back_done</source>
+                <target>Il retro è pronto: una ricompensa, un acquisto o un codice lo assegnano tramite il suo slug. Dagli le sue immagini pacchetto per pacchetto con «Illustra un retro per un pacchetto».</target>
+            </trans-unit>
+            <trans-unit id="zWKy_oI">
+                <source>description.guided_step_card_back_effect</source>
+                <target>Il movimento del retro, tra quelli che il sito propone.</target>
+            </trans-unit>
+            <trans-unit id="oUvgEpU">
+                <source>description.guided_step_card_back_name</source>
+                <target>Il suo nome, valido per tutti i pacchetti: «All'alba». Lo slug ne viene ricavato.</target>
+            </trans-unit>
+            <trans-unit id="ZMGIO0U">
+                <source>description.guided_step_card_back_new</source>
+                <target>Una nuova variante, per le carte di tutti i pacchetti.</target>
+            </trans-unit>
+            <trans-unit id="HJJbJh0">
+                <source>description.guided_step_card_back_open</source>
+                <target>L'elenco delle varianti, nel loro ordine.</target>
+            </trans-unit>
+            <trans-unit id="1kGBRYG">
+                <source>description.guided_step_card_back_picture_back</source>
+                <target>La variante illustrata dall'immagine.</target>
+            </trans-unit>
+            <trans-unit id="jseD9hj">
+                <source>description.guided_step_card_back_picture_done</source>
+                <target>L'immagine veste ormai le carte di questo pacchetto con questo retro.</target>
+            </trans-unit>
+            <trans-unit id="yDrF2ST">
+                <source>description.guided_step_card_back_picture_image</source>
+                <target>Nel formato di una carta, in verticale.</target>
+            </trans-unit>
+            <trans-unit id="SoXEWWr">
+                <source>description.guided_step_card_back_picture_new</source>
+                <target>Un'immagine per un retro e un pacchetto.</target>
+            </trans-unit>
+            <trans-unit id="GtDITQn">
+                <source>description.guided_step_card_back_picture_open</source>
+                <target>Le immagini di ogni retro, pacchetto per pacchetto.</target>
+            </trans-unit>
+            <trans-unit id="hzwCHh_">
+                <source>description.guided_step_card_back_picture_pack</source>
+                <target>Le carte di questo pacchetto porteranno questa immagine quando il giocatore sceglierà questo retro.</target>
+            </trans-unit>
+            <trans-unit id="42Qz7Vk">
+                <source>description.guided_step_card_back_price</source>
+                <target>Lo stesso prezzo sul sito e nell'app, per esempio 1,00 € o 2,00 €. IVA inclusa, con la sua aliquota subito sotto (0 in regime di franchigia). Lascia vuoto per un retro solo regalato, vinto in un percorso o con un codice.</target>
+            </trans-unit>
+            <trans-unit id="fKPkQe5">
+                <source>description.guided_step_card_back_published</source>
+                <target>Solo un retro pubblicato può essere assegnato e scelto.</target>
+            </trans-unit>
+            <trans-unit id="4LJDoId">
+                <source>description.guided_step_card_back_standard</source>
+                <target>Il retro di base, portato da tutte le carte finché non ne viene scelto un altro. Uno solo per sito.</target>
+            </trans-unit>
+            <trans-unit id="HSMDdco">
+                <source>description.guided_step_card_back_thumbnail</source>
+                <target>Il retro da solo, nel formato di una carta, in verticale: il carrello, le email degli ordini e la fattura lo mostrano così, senza castello.</target>
+            </trans-unit>
+            <trans-unit id="hIpJ.kR">
+                <source>description.guided_step_card_back_thumbnails_done</source>
+                <target>Il messaggio dice quante miniature sono state create; ogni retro mostra la sua nell'elenco. Solo per alcuni retri, il comando card:back-thumbnails nel terminale fa lo stesso lavoro.</target>
+            </trans-unit>
+            <trans-unit id="jfaV6mr">
+                <source>description.guided_step_card_back_thumbnails_open</source>
+                <target>Il riquadro Miniature dei retri si trova tra le scorciatoie della dashboard, sulla macchina in cui è installato Chrome.</target>
+            </trans-unit>
+            <trans-unit id="Z0HsMRk">
+                <source>description.guided_step_card_back_thumbnails_run</source>
+                <target>Fai clic sul riquadro: ogni variante pubblicata viene fotografata dopo qualche secondo, il tempo di muoversi.</target>
+            </trans-unit>
+            <trans-unit id="U2U4GGg">
+                <source>description.guided_step_card_back_tone</source>
+                <target>La luce posata sull'immagine di ogni pacchetto, tra quelle che il sito propone. Ogni effetto vi si accorda.</target>
+            </trans-unit>
+            <trans-unit id="BFeTy4P">
+                <source>description.guided_step_card_export_follow</source>
+                <target>Ricarica la dashboard: il riquadro dice la fase in corso, l'errore e il suo messaggio, o la data dell'ultima esportazione. Per una sola serie, il comando card:export nel terminale fa lo stesso lavoro. I file arrivano nella cartella dell'impostazione «Cartella delle carte esportate», oppure nel progetto se è vuota.</target>
+            </trans-unit>
+            <trans-unit id="0C_qfFQ">
+                <source>description.guided_step_card_export_open</source>
+                <target>Il riquadro di esportazione si trova tra le scorciatoie della dashboard, sulla macchina in cui sono installati Chrome e Ghostscript.</target>
+            </trans-unit>
+            <trans-unit id="gGRXzN8">
+                <source>description.guided_step_card_export_run</source>
+                <target>Fai clic sul riquadro: l'esportazione parte nel worker Messenger e puoi subito riprendere il lavoro.</target>
+            </trans-unit>
+            <trans-unit id="yEi5qUq">
+                <source>description.guided_step_card_skin_done</source>
+                <target>La skin è pronta: una ricompensa, un acquisto o un codice la assegnano tramite il suo slug, per un pacchetto. Dalle le sue immagini carta per carta con «Illustra una skin per una carta».</target>
+            </trans-unit>
+            <trans-unit id="wHNlswK">
+                <source>description.guided_step_card_skin_name</source>
+                <target>Il suo nome, valido per tutti i pacchetti: «Toon». Lo slug ne viene ricavato.</target>
+            </trans-unit>
+            <trans-unit id="qW79bBD">
+                <source>description.guided_step_card_skin_new</source>
+                <target>Una nuova skin, che ogni pacchetto avrà a parte.</target>
+            </trans-unit>
+            <trans-unit id="PYMKPuR">
+                <source>description.guided_step_card_skin_open</source>
+                <target>L'elenco delle skin, nel loro ordine.</target>
+            </trans-unit>
+            <trans-unit id="NtJ2VUT">
+                <source>description.guided_step_card_skin_picture_done</source>
+                <target>L'immagine veste ormai questa carta con questa skin.</target>
+            </trans-unit>
+            <trans-unit id="jEZ5euv">
+                <source>description.guided_step_card_skin_picture_image</source>
+                <target>Nel formato di una carta, in verticale.</target>
+            </trans-unit>
+            <trans-unit id="EjNyvK0">
+                <source>description.guided_step_card_skin_picture_new</source>
+                <target>Un'immagine per una skin e una carta.</target>
+            </trans-unit>
+            <trans-unit id="pJRw8AR">
+                <source>description.guided_step_card_skin_picture_open</source>
+                <target>Le immagini di ogni skin, carta per carta.</target>
+            </trans-unit>
+            <trans-unit id="kfnQcWe">
+                <source>description.guided_step_card_skin_picture_pack</source>
+                <target>Il pacchetto della carta: la skin si vince e si acquista per questo pacchetto.</target>
+            </trans-unit>
+            <trans-unit id="BXkazzU">
+                <source>description.guided_step_card_skin_picture_reference</source>
+                <target>Il numero della carta così come lo chiama il sito: «GOB 01».</target>
+            </trans-unit>
+            <trans-unit id="ZM934fs">
+                <source>description.guided_step_card_skin_picture_skin</source>
+                <target>La skin illustrata dall'immagine.</target>
+            </trans-unit>
+            <trans-unit id="hVrDbvm">
+                <source>description.guided_step_card_skin_price</source>
+                <target>Il prezzo di un pacchetto, lo stesso sul sito e nell'app, per esempio 1,00 € o 2,00 €. IVA inclusa, con la sua aliquota subito sotto (0 in regime di franchigia). Lascia vuoto per una skin solo regalata, vinta in un percorso o con un codice.</target>
+            </trans-unit>
+            <trans-unit id="lJIsTkY">
+                <source>description.guided_step_card_skin_published</source>
+                <target>Solo una skin pubblicata può essere assegnata e scelta.</target>
+            </trans-unit>
+            <trans-unit id="dqH_yxk">
+                <source>description.guided_step_card_skin_thumbnail</source>
+                <target>La skin da sola, nel formato di una carta, in verticale: il carrello, le email degli ordini e la fattura la mostrano così.</target>
+            </trans-unit>
+            <trans-unit id="F_kUhYO">
+                <source>flash.back_thumbnails_made</source>
+                <target>Miniature dei retri create: %count%.</target>
+            </trans-unit>
+            <trans-unit id="3DW3sx7">
+                <source>flash.export_running</source>
+                <target>Un'esportazione è già in corso o in attesa. Non è stato avviato nulla di nuovo.</target>
+            </trans-unit>
+            <trans-unit id="qZXs66x">
+                <source>flash.export_started</source>
+                <target>Esportazione avviata: viene rifatto solo ciò che è cambiato dall'ultima. Ricarica la pagina per seguire il riquadro.</target>
+            </trans-unit>
+            <trans-unit id="ii3aJ0K">
+                <source>help.back_effect</source>
+                <target>L'animazione del retro, disegnata dal sito e dalla sua applicazione.</target>
+            </trans-unit>
+            <trans-unit id="Fsv4oD6">
+                <source>help.back_image</source>
+                <target>Nel formato di una carta, in verticale. Senza immagine per un pacchetto, il retro riprende quella del pacchetto, nella sua resa.</target>
+            </trans-unit>
+            <trans-unit id="WgS5NsT">
+                <source>help.back_name</source>
+                <target>Il nome della variante, valido per tutti i pacchetti: «All'alba», «Tramonto».</target>
+            </trans-unit>
+            <trans-unit id="3FgP2nj">
+                <source>help.back_pack</source>
+                <target>Il pacchetto le cui carte vengono vestite da questa immagine, quando il giocatore usa questo retro.</target>
+            </trans-unit>
+            <trans-unit id="CV05C_b">
+                <source>help.back_pack_typed</source>
+                <target>La chiave del pacchetto così come la chiama il sito (il prefisso di un castello, lo slug di una serie), in lettere, cifre e trattini: questa immagine veste le sue carte quando il giocatore usa questo retro.</target>
+            </trans-unit>
+            <trans-unit id="rlWZ0_L">
+                <source>help.back_picture_back</source>
+                <target>La variante che questa immagine illustra per un pacchetto.</target>
+            </trans-unit>
+            <trans-unit id="iQyCGJQ">
+                <source>help.back_position</source>
+                <target>L'ordine delle varianti.</target>
+            </trans-unit>
+            <trans-unit id="uckuSVZ">
+                <source>help.back_price</source>
+                <target>Il prezzo IVA inclusa, lo stesso sul sito e nell'app, dove stabilisce la fascia di prezzo degli store (1,00 € è una di queste). Vuoto per un retro che non è in vendita, solo regalato.</target>
+            </trans-unit>
+            <trans-unit id="NPdfLtf">
+                <source>help.back_published</source>
+                <target>Solo un retro pubblicato può essere assegnato e scelto.</target>
+            </trans-unit>
+            <trans-unit id="Tpik29q">
+                <source>help.back_slug</source>
+                <target>Ciò che indicano una ricompensa, un acquisto o un codice per assegnare questo retro.</target>
+            </trans-unit>
+            <trans-unit id="8NbWFto">
+                <source>help.back_slug_locked</source>
+                <target>Fissato alla creazione: ricompense, codici e store lo conoscono.</target>
+            </trans-unit>
+            <trans-unit id="GZ1hq.d">
+                <source>help.back_standard</source>
+                <target>Il retro che portano tutte le carte finché non ne viene scelto un altro. Uno solo per sito: selezionarlo qui lo toglie all'altro. Mai venduto né assegnato, il suo prezzo viene ignorato.</target>
+            </trans-unit>
+            <trans-unit id="T2hS5aX">
+                <source>help.back_thumbnail</source>
+                <target>Il retro da solo, nel formato di una carta, in verticale: ciò che mostrano il carrello, le email degli ordini e la fattura.</target>
+            </trans-unit>
+            <trans-unit id="JefzzOt">
+                <source>help.back_tone</source>
+                <target>La luce posata sull'immagine, tra quelle che il sito propone.</target>
+            </trans-unit>
+            <trans-unit id="E9GkcBn">
+                <source>help.back_vat</source>
+                <target>L'aliquota IVA inclusa nel prezzo, 0 per un venditore in regime di franchigia IVA.</target>
+            </trans-unit>
+            <trans-unit id="CcIIuka">
+                <source>help.skin_image</source>
+                <target>Nel formato di una carta, in verticale. Senza immagine, la carta mantiene la sua con questa skin.</target>
+            </trans-unit>
+            <trans-unit id="qW1RCV7">
+                <source>help.skin_name</source>
+                <target>Il nome della skin, valido per tutti i pacchetti: «Toon», «Schizzo».</target>
+            </trans-unit>
+            <trans-unit id="j3oINa6">
+                <source>help.skin_pack</source>
+                <target>Il pacchetto della carta: è per questo pacchetto che la skin si vince, si acquista e si sceglie.</target>
+            </trans-unit>
+            <trans-unit id="lVUCCQk">
+                <source>help.skin_pack_typed</source>
+                <target>La chiave del pacchetto della carta così come la chiama il sito (il prefisso di un castello, lo slug di una serie), in lettere, cifre e trattini: la skin si vince, si acquista e si sceglie per quel pacchetto.</target>
+            </trans-unit>
+            <trans-unit id="jeecArp">
+                <source>help.skin_picture_skin</source>
+                <target>La skin che questa immagine illustra per una carta.</target>
+            </trans-unit>
+            <trans-unit id="Q0.5aj9">
+                <source>help.skin_position</source>
+                <target>L'ordine delle skin.</target>
+            </trans-unit>
+            <trans-unit id="BV9MjiG">
+                <source>help.skin_price</source>
+                <target>Il prezzo di un pacchetto IVA inclusa, lo stesso per ogni pacchetto, sul sito e nell'app, dove stabilisce la fascia di prezzo degli store (1,00 € è una di queste). Vuoto per una skin che non è in vendita, solo regalata.</target>
+            </trans-unit>
+            <trans-unit id="2J5SeLr">
+                <source>help.skin_published</source>
+                <target>Solo una skin pubblicata può essere assegnata e scelta.</target>
+            </trans-unit>
+            <trans-unit id="fw8qD0t">
+                <source>help.skin_reference</source>
+                <target>Il numero della carta così come lo chiama il sito: «GOB 01».</target>
+            </trans-unit>
+            <trans-unit id="t9c3RBQ">
+                <source>help.skin_slug</source>
+                <target>Ciò che indicano una ricompensa, un acquisto o un codice per assegnare questa skin.</target>
+            </trans-unit>
+            <trans-unit id="IXNB0uT">
+                <source>help.skin_slug_locked</source>
+                <target>Fissato alla creazione: ricompense, codici e store lo conoscono.</target>
+            </trans-unit>
+            <trans-unit id="yForm.n">
+                <source>help.skin_thumbnail</source>
+                <target>La skin da sola, nel formato di una carta, in verticale: ciò che mostrano il carrello, le email degli ordini e la fattura.</target>
+            </trans-unit>
+            <trans-unit id="Cw5ufCW">
+                <source>label.account_not_found</source>
+                <target>L'account di questo ordine non è stato trovato.</target>
+            </trans-unit>
+            <trans-unit id="uxioU5s">
+                <source>label.back_already_held</source>
+                <target>Hai già questo retro.</target>
+            </trans-unit>
+            <trans-unit id="3Vo7ge.">
+                <source>label.back_buy</source>
+                <target>Acquista %name%, %price%</target>
+            </trans-unit>
+            <trans-unit id="9SkQ40k">
+                <source>label.back_buy_for</source>
+                <target>Acquista %price%</target>
+            </trans-unit>
+            <trans-unit id="PgbqMXg">
+                <source>label.back_choose</source>
+                <target>Scegli il retro %name%</target>
+            </trans-unit>
+            <trans-unit id="zWPkTsJ">
+                <source>label.back_chosen</source>
+                <target>Scelto</target>
+            </trans-unit>
+            <trans-unit id=".Kew4lH">
+                <source>label.back_effect</source>
+                <target>Effetto</target>
+            </trans-unit>
+            <trans-unit id="0LjkTmi">
+                <source>label.back_effect_none</source>
+                <target>Nessuno</target>
+            </trans-unit>
+            <trans-unit id="VQrYQ0y">
+                <source>label.back_held_not_deleted</source>
+                <target>Alcuni giocatori possiedono questo retro: non può essere eliminato, annullane la pubblicazione per ritirarlo dalla vendita.</target>
+            </trans-unit>
+            <trans-unit id="PUQJ_3g">
+                <source>label.back_image</source>
+                <target>Immagine</target>
+            </trans-unit>
+            <trans-unit id="EKXhi3O">
+                <source>label.back_name</source>
+                <target>Nome</target>
+            </trans-unit>
+            <trans-unit id="oNOnejJ">
+                <source>label.back_once</source>
+                <target>Un retro si acquista una volta sola.</target>
+            </trans-unit>
+            <trans-unit id="XiPi2zM">
+                <source>label.back_pack</source>
+                <target>Pacchetto</target>
+            </trans-unit>
+            <trans-unit id="NQfNncO">
+                <source>label.back_position</source>
+                <target>Ordine</target>
+            </trans-unit>
+            <trans-unit id="FsM2Tpr">
+                <source>label.back_price</source>
+                <target>Prezzo</target>
+            </trans-unit>
+            <trans-unit id="1xkZvVV">
+                <source>label.back_product_description</source>
+                <target>Un retro per tutte le tue carte</target>
+            </trans-unit>
+            <trans-unit id="GFs84ZN">
+                <source>label.back_product_name</source>
+                <target>Retro «%name%»</target>
+            </trans-unit>
+            <trans-unit id="oMHBw_6">
+                <source>label.back_published</source>
+                <target>Pubblicato</target>
+            </trans-unit>
+            <trans-unit id="v4oNzvm">
+                <source>label.back_see</source>
+                <target>Vedi</target>
+            </trans-unit>
+            <trans-unit id="iuOHX.5">
+                <source>label.back_slug</source>
+                <target>Slug</target>
+            </trans-unit>
+            <trans-unit id="Nb6GUwk">
+                <source>label.back_standard</source>
+                <target>Retro standard</target>
+            </trans-unit>
+            <trans-unit id="C8KDNul">
+                <source>label.back_thumbnail</source>
+                <target>Miniatura</target>
+            </trans-unit>
+            <trans-unit id="cl.69qD">
+                <source>label.back_thumbnails_make</source>
+                <target>Miniature dei retri</target>
+            </trans-unit>
+            <trans-unit id="sz35eBo">
+                <source>label.back_tone</source>
+                <target>Resa</target>
+            </trans-unit>
+            <trans-unit id="pUcrr9a">
+                <source>label.back_tone_none</source>
+                <target>Nessuno</target>
+            </trans-unit>
+            <trans-unit id="_0O26Hm">
+                <source>label.back_unavailable</source>
+                <target>Questo retro non è più in vendita.</target>
+            </trans-unit>
+            <trans-unit id="_yCUITt">
+                <source>label.back_vat</source>
+                <target>IVA (%)</target>
+            </trans-unit>
+            <trans-unit id="EIhguyB">
+                <source>label.card_back</source>
+                <target>Retro della carta</target>
+            </trans-unit>
+            <trans-unit id="qdA4sym">
+                <source>label.card_back_picture</source>
+                <target>Immagine del retro</target>
+            </trans-unit>
+            <trans-unit id="27lh5xp">
+                <source>label.card_back_pictures</source>
+                <target>Immagini dei retri</target>
+            </trans-unit>
+            <trans-unit id="u6Tx7Tp">
+                <source>label.card_backs</source>
+                <target>Retri delle carte</target>
+            </trans-unit>
+            <trans-unit id="NbKpIgC">
+                <source>label.card_skin</source>
+                <target>Skin della carta</target>
+            </trans-unit>
+            <trans-unit id="UlMmKXw">
+                <source>label.card_skin_picture</source>
+                <target>Immagine della skin</target>
+            </trans-unit>
+            <trans-unit id="P7QqcxD">
+                <source>label.card_skin_pictures</source>
+                <target>Immagini delle skin</target>
+            </trans-unit>
+            <trans-unit id="VkD1ra4">
+                <source>label.card_skins</source>
+                <target>Skin delle carte</target>
+            </trans-unit>
+            <trans-unit id="gTzWFQi">
+                <source>label.cards</source>
+                <target>Carte</target>
+            </trans-unit>
+            <trans-unit id="iF__m.e">
+                <source>label.demo_back_dawn</source>
+                <target>All'alba</target>
+            </trans-unit>
+            <trans-unit id="Y0U1sDV">
+                <source>label.demo_back_night</source>
+                <target>Notte stellata</target>
+            </trans-unit>
+            <trans-unit id="TUwgZJ9">
+                <source>label.demo_back_storm</source>
+                <target>Sotto il temporale</target>
+            </trans-unit>
+            <trans-unit id="qvaZjdW">
+                <source>label.export_cards</source>
+                <target>Esporta le carte</target>
+            </trans-unit>
+            <trans-unit id="fXR3caG">
+                <source>label.export_failed</source>
+                <target>errore %detail%</target>
+            </trans-unit>
+            <trans-unit id="7UgDMlN">
+                <source>label.export_last</source>
+                <target>ultima: %date%</target>
+            </trans-unit>
+            <trans-unit id="di2k6UM">
+                <source>label.export_preparing</source>
+                <target>preparazione</target>
+            </trans-unit>
+            <trans-unit id="wGev2dJ">
+                <source>label.export_requested</source>
+                <target>richiesta: %detail%, non ancora presa in carico - il worker Messenger è in funzione?</target>
+            </trans-unit>
+            <trans-unit id="662xQ7R">
+                <source>label.export_running</source>
+                <target>in corso: %detail%</target>
+            </trans-unit>
+            <trans-unit id="jCyZK2Q">
+                <source>label.export_stale</source>
+                <target>interrotta, più nulla dalle %time%</target>
+            </trans-unit>
+            <trans-unit id="cXttzl_">
+                <source>label.guided_project_card_back</source>
+                <target>Crea un retro delle carte</target>
+            </trans-unit>
+            <trans-unit id="pPtbp6r">
+                <source>label.guided_project_card_back_picture</source>
+                <target>Illustra un retro per un pacchetto</target>
+            </trans-unit>
+            <trans-unit id="R9_5P1U">
+                <source>label.guided_project_card_back_thumbnails</source>
+                <target>Crea le miniature dei retri</target>
+            </trans-unit>
+            <trans-unit id="IzejoBX">
+                <source>label.guided_project_card_export</source>
+                <target>Esporta le carte</target>
+            </trans-unit>
+            <trans-unit id="TjJFKai">
+                <source>label.guided_project_card_skin</source>
+                <target>Crea una skin delle carte</target>
+            </trans-unit>
+            <trans-unit id="FwQnKvr">
+                <source>label.guided_project_card_skin_picture</source>
+                <target>Illustra una skin per una carta</target>
+            </trans-unit>
+            <trans-unit id="MavYpWS">
+                <source>label.guided_step_card_back_done</source>
+                <target>Salva</target>
+            </trans-unit>
+            <trans-unit id="IUWI87y">
+                <source>label.guided_step_card_back_effect</source>
+                <target>Scegli l'effetto</target>
+            </trans-unit>
+            <trans-unit id="DPZSu2K">
+                <source>label.guided_step_card_back_name</source>
+                <target>Dai un nome alla variante</target>
+            </trans-unit>
+            <trans-unit id="HXzE0EF">
+                <source>label.guided_step_card_back_new</source>
+                <target>Crea un retro</target>
+            </trans-unit>
+            <trans-unit id="KmG1y8.">
+                <source>label.guided_step_card_back_open</source>
+                <target>Apri i retri delle carte</target>
+            </trans-unit>
+            <trans-unit id="9zZUD26">
+                <source>label.guided_step_card_back_picture_back</source>
+                <target>Scegli il retro</target>
+            </trans-unit>
+            <trans-unit id="mQStV63">
+                <source>label.guided_step_card_back_picture_done</source>
+                <target>Salva</target>
+            </trans-unit>
+            <trans-unit id="ru2DxNF">
+                <source>label.guided_step_card_back_picture_image</source>
+                <target>Aggiungi l'immagine</target>
+            </trans-unit>
+            <trans-unit id="C7PnUml">
+                <source>label.guided_step_card_back_picture_new</source>
+                <target>Aggiungi un'immagine</target>
+            </trans-unit>
+            <trans-unit id="97enhUD">
+                <source>label.guided_step_card_back_picture_open</source>
+                <target>Apri le immagini dei retri</target>
+            </trans-unit>
+            <trans-unit id="xv7WAoI">
+                <source>label.guided_step_card_back_picture_pack</source>
+                <target>Scegli il pacchetto</target>
+            </trans-unit>
+            <trans-unit id="1uvf.r0">
+                <source>label.guided_step_card_back_price</source>
+                <target>Fissa il suo prezzo, se è in vendita</target>
+            </trans-unit>
+            <trans-unit id="c8kDmoG">
+                <source>label.guided_step_card_back_published</source>
+                <target>Pubblicalo</target>
+            </trans-unit>
+            <trans-unit id="hQlkDDX">
+                <source>label.guided_step_card_back_standard</source>
+                <target>Contrassegnalo come standard, se è quello di base</target>
+            </trans-unit>
+            <trans-unit id="0A4FaNY">
+                <source>label.guided_step_card_back_thumbnail</source>
+                <target>Aggiungi la sua miniatura</target>
+            </trans-unit>
+            <trans-unit id="Bd7fmXL">
+                <source>label.guided_step_card_back_thumbnails_done</source>
+                <target>Verifica le miniature</target>
+            </trans-unit>
+            <trans-unit id="_qujOb2">
+                <source>label.guided_step_card_back_thumbnails_open</source>
+                <target>Apri la dashboard</target>
+            </trans-unit>
+            <trans-unit id="iHg837p">
+                <source>label.guided_step_card_back_thumbnails_run</source>
+                <target>Avvia le miniature</target>
+            </trans-unit>
+            <trans-unit id="Ou7jNu4">
+                <source>label.guided_step_card_back_tone</source>
+                <target>Scegli la resa</target>
+            </trans-unit>
+            <trans-unit id="q6Ygcsn">
+                <source>label.guided_step_card_export_follow</source>
+                <target>Segui l'esportazione</target>
+            </trans-unit>
+            <trans-unit id="WzLb9z3">
+                <source>label.guided_step_card_export_open</source>
+                <target>Apri la dashboard</target>
+            </trans-unit>
+            <trans-unit id="XTkwIIT">
+                <source>label.guided_step_card_export_run</source>
+                <target>Avvia l'esportazione</target>
+            </trans-unit>
+            <trans-unit id="v06V79L">
+                <source>label.guided_step_card_skin_done</source>
+                <target>Salva</target>
+            </trans-unit>
+            <trans-unit id="XqXK_RV">
+                <source>label.guided_step_card_skin_name</source>
+                <target>Dai un nome alla skin</target>
+            </trans-unit>
+            <trans-unit id="76LOOYx">
+                <source>label.guided_step_card_skin_new</source>
+                <target>Crea una skin</target>
+            </trans-unit>
+            <trans-unit id="NDoXBGT">
+                <source>label.guided_step_card_skin_open</source>
+                <target>Apri le skin delle carte</target>
+            </trans-unit>
+            <trans-unit id="_q2RkyW">
+                <source>label.guided_step_card_skin_picture_done</source>
+                <target>Salva</target>
+            </trans-unit>
+            <trans-unit id="otgX3Nh">
+                <source>label.guided_step_card_skin_picture_image</source>
+                <target>Aggiungi l'immagine</target>
+            </trans-unit>
+            <trans-unit id="daaPETf">
+                <source>label.guided_step_card_skin_picture_new</source>
+                <target>Aggiungi un'immagine</target>
+            </trans-unit>
+            <trans-unit id="gp1XfcD">
+                <source>label.guided_step_card_skin_picture_open</source>
+                <target>Apri le immagini delle skin</target>
+            </trans-unit>
+            <trans-unit id="pwPusgS">
+                <source>label.guided_step_card_skin_picture_pack</source>
+                <target>Scegli il pacchetto</target>
+            </trans-unit>
+            <trans-unit id="65.NJ8c">
+                <source>label.guided_step_card_skin_picture_reference</source>
+                <target>Inserisci la carta</target>
+            </trans-unit>
+            <trans-unit id="TlcWnZi">
+                <source>label.guided_step_card_skin_picture_skin</source>
+                <target>Scegli la skin</target>
+            </trans-unit>
+            <trans-unit id="jLGWIb_">
+                <source>label.guided_step_card_skin_price</source>
+                <target>Fissa il suo prezzo, se è in vendita</target>
+            </trans-unit>
+            <trans-unit id="pa0VEsJ">
+                <source>label.guided_step_card_skin_published</source>
+                <target>Pubblicala</target>
+            </trans-unit>
+            <trans-unit id="NLaXNQO">
+                <source>label.guided_step_card_skin_thumbnail</source>
+                <target>Aggiungi la sua miniatura</target>
+            </trans-unit>
+            <trans-unit id="e8W.GdF">
+                <source>label.info_card_back_pictures</source>
+                <target>L'immagine di ogni retro per ogni pacchetto: un castello all'alba è l'immagine di quel castello. Senza immagine per un pacchetto, il retro vi riprende l'immagine del pacchetto, nella sua resa.</target>
+            </trans-unit>
+            <trans-unit id="jm7lrtY">
+                <source>label.info_card_backs</source>
+                <target>Le varianti del retro delle carte: un giocatore le vince o le acquista, ciascuna per tutti i pacchetti, poi sceglie quella che portano tutte le sue carte. Senza una variante scelta, una carta mantiene il retro del suo pacchetto.</target>
+            </trans-unit>
+            <trans-unit id="jsceDPO">
+                <source>label.info_card_skin_pictures</source>
+                <target>L'immagine di ogni skin per ogni carta, ordinata sotto il pacchetto della carta: una skin veste i pacchetti delle sue immagini. Senza immagine, una carta mantiene la sua con questa skin.</target>
+            </trans-unit>
+            <trans-unit id="uU25ECk">
+                <source>label.info_card_skins</source>
+                <target>Le skin dei fronti delle carte: un giocatore le vince o le acquista pacchetto per pacchetto, poi sceglie quella che portano le carte di quel pacchetto. Senza una skin scelta, una carta mantiene la sua immagine.</target>
+            </trans-unit>
+            <trans-unit id="yGOxphS">
+                <source>label.sign_in_required</source>
+                <target>Accedi per ricevere questo retro sul tuo account.</target>
+            </trans-unit>
+            <trans-unit id="Q2yv5ga">
+                <source>label.sign_in_required_skin</source>
+                <target>Accedi per ricevere questa skin sul tuo account.</target>
+            </trans-unit>
+            <trans-unit id="nglah2z">
+                <source>label.skin_already_held</source>
+                <target>Hai già questa skin per questo pacchetto.</target>
+            </trans-unit>
+            <trans-unit id="Ly4.SRZ">
+                <source>label.skin_choose</source>
+                <target>Scegli la skin %name%</target>
+            </trans-unit>
+            <trans-unit id="c.NA60f">
+                <source>label.skin_held_not_deleted</source>
+                <target>Alcuni giocatori possiedono questa skin: non può essere eliminata, annullane la pubblicazione per ritirarla dalla vendita.</target>
+            </trans-unit>
+            <trans-unit id="GFO8g2s">
+                <source>label.skin_once</source>
+                <target>Una skin si acquista una volta sola per pacchetto.</target>
+            </trans-unit>
+            <trans-unit id="1wXsNoi">
+                <source>label.skin_product_description</source>
+                <target>Una skin per le carte di un pacchetto</target>
+            </trans-unit>
+            <trans-unit id="miShM4u">
+                <source>label.skin_product_name</source>
+                <target>Skin «%name%» %pack%</target>
+            </trans-unit>
+            <trans-unit id="NVLHiz0">
+                <source>label.skin_reference</source>
+                <target>Carta</target>
+            </trans-unit>
+            <trans-unit id="qGVSOye">
+                <source>label.skin_unavailable</source>
+                <target>Questa skin non è più in vendita per questo pacchetto.</target>
+            </trans-unit>
+        </body>
+    </file>
+</xliff>

@@ -1,0 +1,15 @@
+<?xml version="1.0"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+    <file source-language="en" target-language="nl" datatype="plaintext" original="site_config.nl.xlf">
+        <body>
+            <trans-unit id="gk4GjLH">
+                <source>description.card_export_directory</source>
+                <target>Waar de lokale computer de export van de kaarten (papier, afbeeldingen en video’s) wegschrijft, een absoluut pad of een pad dat met ~/ begint, bijv. ~/Documents/Kaarten. Leeg: het project zelf</target>
+            </trans-unit>
+            <trans-unit id="sfBpWA1">
+                <source>label.card_export_directory</source>
+                <target>Map van de geëxporteerde kaarten</target>
+            </trans-unit>
+        </body>
+    </file>
+</xliff>

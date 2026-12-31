@@ -14,13 +14,14 @@ use c975L\CardBundle\Entity\CardBack;
 use c975L\CardBundle\Payment\BackInAppProductProvider;
 use c975L\CardBundle\Repository\CardBackRepository;
 use c975L\CardBundle\Service\BackCollector;
+use c975L\ConfigBundle\Service\SiteLocales;
 use PHPUnit\Framework\TestCase;
 use Psr\Log\LoggerInterface;
 use Symfony\Contracts\Translation\TranslatorInterface;
 
 class BackInAppProductProviderTest extends TestCase
 {
-    // Each back on sale is one store product: its derived id, its price, a name and a description in each locale
+    // Each back on sale is one store product: its derived id, its price, a name and a description in each language of the site the stores know
     public function testEachBackOnSaleIsAProduct(): void
     {
         $products = iterator_to_array($this->provider([$this->back('orage', 'Orage')])->getProducts(), false);
@@ -28,9 +29,9 @@ class BackInAppProductProviderTest extends TestCase
         $this->assertCount(1, $products);
         $this->assertSame('back.orage', $products[0]->productId);
         $this->assertSame(100, $products[0]->price);
-        $this->assertSame(['fr', 'en', 'es'], array_keys($products[0]->names));
+        $this->assertSame(['fr', 'en'], array_keys($products[0]->names));
         $this->assertSame('Dos Orage', $products[0]->names['fr']);
-        $this->assertSame('label.back_product_description', $products[0]->descriptions['es']);
+        $this->assertSame('label.back_product_description', $products[0]->descriptions['en']);
     }
 
     // A name past Apple's 30 characters keeps the variant alone, cut to fit
@@ -108,7 +109,7 @@ class BackInAppProductProviderTest extends TestCase
         $translator = $this->createStub(TranslatorInterface::class);
         $translator->method('trans')->willReturnCallback(static fn (string $key, array $parameters): string => isset($parameters['%name%']) ? 'Dos ' . $parameters['%name%'] : $key);
 
-        return new BackInAppProductProvider($repository, $collector ?? $this->createStub(BackCollector::class), $translator, $logger ?? $this->createStub(LoggerInterface::class));
+        return new BackInAppProductProvider($repository, $collector ?? $this->createStub(BackCollector::class), $translator, $logger ?? $this->createStub(LoggerInterface::class), new SiteLocales(['fr', 'en', 'ja'], 'fr'));
     }
 
     private function back(string $slug, string $name): CardBack

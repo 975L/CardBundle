@@ -14,6 +14,7 @@ use c975L\CardBundle\Entity\CardBack;
 use c975L\CardBundle\Repository\CardBackRepository;
 use c975L\CardBundle\Service\BackCollector;
 use c975L\CardBundle\Service\CardHolder;
+use c975L\ConfigBundle\Service\SiteLocales;
 use c975L\PaymentBundle\Contract\InAppProduct;
 use c975L\PaymentBundle\Contract\InAppProductProviderInterface;
 use Psr\Log\LoggerInterface;
@@ -31,15 +32,16 @@ class BackInAppProductProvider implements InAppProductProviderInterface
         private readonly BackCollector $backCollector,
         private readonly TranslatorInterface $translator,
         private readonly LoggerInterface $logger,
+        private readonly SiteLocales $siteLocales,
     ) {
     }
 
-    // Every back on sale, named and described in each store locale, one product dressing all the packs
+    // Every back on sale, named and described in each language of the site the stores know, one product dressing all the packs
     public function getProducts(): iterable
     {
         foreach ($this->backRepository->findForSale() as $back) {
             $names = $descriptions = [];
-            foreach (array_keys(InAppProduct::STORE_LOCALES) as $locale) {
+            foreach (array_intersect(array_keys(InAppProduct::STORE_LOCALES), $this->siteLocales->all()) as $locale) {
                 $names[$locale] = $this->name($back, $locale);
                 $descriptions[$locale] = mb_substr($this->translator->trans('label.back_product_description', [], 'card', $locale), 0, self::DESCRIPTION_LENGTH);
             }

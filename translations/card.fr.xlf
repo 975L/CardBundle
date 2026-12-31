@@ -572,7 +572,7 @@
             </trans-unit>
             <trans-unit id="Ou7jNu4">
                 <source>label.guided_step_card_back_tone</source>
-                <target>Choisissez le ton</target>
+                <target>Choisissez le rendu</target>
             </trans-unit>
             <trans-unit id="q6Ygcsn">
                 <source>label.guided_step_card_export_follow</source>

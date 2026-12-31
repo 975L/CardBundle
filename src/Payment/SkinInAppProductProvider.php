@@ -15,6 +15,7 @@ use c975L\CardBundle\Repository\CardSkinRepository;
 use c975L\CardBundle\Service\CardCatalog;
 use c975L\CardBundle\Service\CardHolder;
 use c975L\CardBundle\Service\SkinCollector;
+use c975L\ConfigBundle\Service\SiteLocales;
 use c975L\PaymentBundle\Contract\InAppProduct;
 use c975L\PaymentBundle\Contract\InAppProductProviderInterface;
 use Psr\Log\LoggerInterface;
@@ -33,10 +34,11 @@ class SkinInAppProductProvider implements InAppProductProviderInterface
         private readonly CardCatalog $cardCatalog,
         private readonly TranslatorInterface $translator,
         private readonly LoggerInterface $logger,
+        private readonly SiteLocales $siteLocales,
     ) {
     }
 
-    // Skins on sale per pack and locale, publishing stops if two pack keys give one product id like "GOB" and "gob"
+    // Skins on sale per pack, in each language of the site the stores know; publishing stops if two pack keys give one product id like "GOB" and "gob"
     public function getProducts(): iterable
     {
         $packOf = [];
@@ -48,7 +50,7 @@ class SkinInAppProductProvider implements InAppProductProviderInterface
                 }
                 $packOf[$productId] = $pack;
                 $names = $descriptions = [];
-                foreach (array_keys(InAppProduct::STORE_LOCALES) as $locale) {
+                foreach (array_intersect(array_keys(InAppProduct::STORE_LOCALES), $this->siteLocales->all()) as $locale) {
                     $names[$locale] = $this->name($skin, $pack, $locale);
                     $descriptions[$locale] = mb_substr($this->translator->trans('label.skin_product_description', [], 'card', $locale), 0, self::DESCRIPTION_LENGTH);
                 }
