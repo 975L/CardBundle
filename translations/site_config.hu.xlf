@@ -1,0 +1,15 @@
+<?xml version="1.0"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+    <file source-language="en" target-language="hu" datatype="plaintext" original="site_config.fr.xlf">
+        <body>
+            <trans-unit id="gk4GjLH">
+                <source>description.card_export_directory</source>
+                <target>Ahová a helyi gép a kártyák exportját írja (papír, képek és videók): abszolút vagy ~/ kezdetű útvonal, pl. ~/Documents/Kartyak. Ha üres, maga a projekt</target>
+            </trans-unit>
+            <trans-unit id="sfBpWA1">
+                <source>label.card_export_directory</source>
+                <target>Az exportált kártyák mappája</target>
+            </trans-unit>
+        </body>
+    </file>
+</xliff>

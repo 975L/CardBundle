@@ -1,0 +1,15 @@
+<?xml version="1.0"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+    <file source-language="en" target-language="cs" datatype="plaintext" original="site_config.fr.xlf">
+        <body>
+            <trans-unit id="gk4GjLH">
+                <source>description.card_export_directory</source>
+                <target>Kam místní počítač zapisuje export karet (papír, obrázky a videa): absolutní cesta nebo cesta začínající na ~/, např. ~/Documents/Cartes. Prázdné: samotný projekt</target>
+            </trans-unit>
+            <trans-unit id="sfBpWA1">
+                <source>label.card_export_directory</source>
+                <target>Složka exportovaných karet</target>
+            </trans-unit>
+        </body>
+    </file>
+</xliff>

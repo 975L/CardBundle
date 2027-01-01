@@ -1,0 +1,15 @@
+<?xml version="1.0"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+    <file source-language="en" target-language="bg" datatype="plaintext" original="site_config.fr.xlf">
+        <body>
+            <trans-unit id="gk4GjLH">
+                <source>description.card_export_directory</source>
+                <target>Къде локалният компютър записва експорта на картите (хартия, изображения и видеоклипове) – абсолютен път или път, започващ с ~/, напр. ~/Documents/Cartes. Празно: самият проект</target>
+            </trans-unit>
+            <trans-unit id="sfBpWA1">
+                <source>label.card_export_directory</source>
+                <target>Папка с експортираните карти</target>
+            </trans-unit>
+        </body>
+    </file>
+</xliff>

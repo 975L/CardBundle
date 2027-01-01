@@ -1,0 +1,703 @@
+<?xml version="1.0"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+    <file source-language="en" target-language="lv" datatype="plaintext" original="card.en.xlf">
+        <body>
+            <trans-unit id="iIWC3BD">
+                <source>description.guided_project_card_back</source>
+                <target>Izveidojiet karšu aizmugures dizaina variantu, ko spēlētāji varēs laimēt vai nopirkt visiem komplektiem un pēc tam izvēlēties, un, ja vēlaties, laidiet to pārdošanā.</target>
+            </trans-unit>
+            <trans-unit id="LRGZYLV">
+                <source>description.guided_project_card_back_picture</source>
+                <target>Pievienojiet aizmugures dizainam attēlu vienam komplektam: tā pati pils rītausmā, sniegā… Bez attēla dizains izmanto komplekta attēlu.</target>
+            </trans-unit>
+            <trans-unit id="dE6ztVA">
+                <source>description.guided_project_card_back_thumbnails</source>
+                <target>Nofotografējiet katru aizmugures dizainu vietnes lapā, kurā tas redzams atsevišķi, nevis pievienojiet sīktēlus pa vienam.</target>
+            </trans-unit>
+            <trans-unit id="uTfo64l">
+                <source>description.guided_project_card_export</source>
+                <target>Izveidot karšu PDF, attēlus un video no infopaneļa flīzes: no jauna tiek veidots tikai tas, kas mainījies kopš pēdējā eksporta.</target>
+            </trans-unit>
+            <trans-unit id="25Xzf8D">
+                <source>description.guided_project_card_skin</source>
+                <target>Izveidojiet karšu priekšpuses noformējumu, ko spēlētāji varēs laimēt vai nopirkt katram komplektam atsevišķi un pēc tam izvēlēties šī komplekta kartēm, un, ja vēlaties, laidiet to pārdošanā.</target>
+            </trans-unit>
+            <trans-unit id="nq5C7Kx">
+                <source>description.guided_project_card_skin_picture</source>
+                <target>Pievienojiet noformējumam attēlu vienai kartei: tas pats varonis multfilmas stilā… Noformējums pieejams tiem komplektiem, kuriem tam ir attēli.</target>
+            </trans-unit>
+            <trans-unit id="1lnvqC.">
+                <source>description.guided_step_card_back_done</source>
+                <target>Aizmugures dizains ir gatavs: balva, pirkums vai kods to piešķir pēc slug. Pievienojiet attēlus katram komplektam ar “Ilustrēt aizmugures dizainu komplektam”.</target>
+            </trans-unit>
+            <trans-unit id="zWKy_oI">
+                <source>description.guided_step_card_back_effect</source>
+                <target>Aizmugures dizaina kustība, viena no vietnes piedāvātajām.</target>
+            </trans-unit>
+            <trans-unit id="oUvgEpU">
+                <source>description.guided_step_card_back_name</source>
+                <target>Paša varianta nosaukums, kas der visiem komplektiem: “Rītausmā”. No tā tiek izveidots slug.</target>
+            </trans-unit>
+            <trans-unit id="ZMGIO0U">
+                <source>description.guided_step_card_back_new</source>
+                <target>Jauns variants visu komplektu kartēm.</target>
+            </trans-unit>
+            <trans-unit id="HJJbJh0">
+                <source>description.guided_step_card_back_open</source>
+                <target>Variantu saraksts to secībā.</target>
+            </trans-unit>
+            <trans-unit id="1kGBRYG">
+                <source>description.guided_step_card_back_picture_back</source>
+                <target>Variants, kuru attēls ilustrē.</target>
+            </trans-unit>
+            <trans-unit id="jseD9hj">
+                <source>description.guided_step_card_back_picture_done</source>
+                <target>Ar šo aizmugures dizainu komplekta kartēm tagad ir šis attēls.</target>
+            </trans-unit>
+            <trans-unit id="yDrF2ST">
+                <source>description.guided_step_card_back_picture_image</source>
+                <target>Kartes formātā, portreta orientācijā.</target>
+            </trans-unit>
+            <trans-unit id="SoXEWWr">
+                <source>description.guided_step_card_back_picture_new</source>
+                <target>Attēls vienam aizmugures dizainam un vienam komplektam.</target>
+            </trans-unit>
+            <trans-unit id="GtDITQn">
+                <source>description.guided_step_card_back_picture_open</source>
+                <target>Katra aizmugures dizaina attēli pa komplektiem.</target>
+            </trans-unit>
+            <trans-unit id="hzwCHh_">
+                <source>description.guided_step_card_back_picture_pack</source>
+                <target>Šī komplekta kartēm būs šis attēls, kad spēlētājs izvēlēsies šo aizmugures dizainu.</target>
+            </trans-unit>
+            <trans-unit id="42Qz7Vk">
+                <source>description.guided_step_card_back_price</source>
+                <target>Tā pati cena vietnē un lietotnē, piemēram, 1,00 € vai 2,00 €. Ar PVN, kura likme ir uzreiz zemāk (0, ja PVN nepiemēro). Atstājiet tukšu dizainam, ko tikai dāvina, laimē izaicinājumā vai saņem ar kodu.</target>
+            </trans-unit>
+            <trans-unit id="fKPkQe5">
+                <source>description.guided_step_card_back_published</source>
+                <target>Piešķirt un izvēlēties var tikai publicētu aizmugures dizainu.</target>
+            </trans-unit>
+            <trans-unit id="4LJDoId">
+                <source>description.guided_step_card_back_standard</source>
+                <target>Pamata aizmugures dizains, kas ir visām kartēm, kamēr nav izvēlēts cits. Vietnei tikai viens.</target>
+            </trans-unit>
+            <trans-unit id="HSMDdco">
+                <source>description.guided_step_card_back_thumbnail</source>
+                <target>Aizmugures dizains atsevišķi, kartes formātā, portreta orientācijā: tā to rāda grozs, pasūtījuma e-pasta ziņas un rēķins, bez pils.</target>
+            </trans-unit>
+            <trans-unit id="hIpJ.kR">
+                <source>description.guided_step_card_back_thumbnails_done</source>
+                <target>Paziņojums norāda, cik sīktēlu izveidots, un sarakstā katram aizmugures dizainam redzams savējais. Ja vajag tikai dažus, to pašu terminālī izdara komanda card:back-thumbnails.</target>
+            </trans-unit>
+            <trans-unit id="jfaV6mr">
+                <source>description.guided_step_card_back_thumbnails_open</source>
+                <target>Flīze “Aizmugures dizainu sīktēli” ir starp infopaneļa saīsnēm datorā, kurā instalēts Chrome.</target>
+            </trans-unit>
+            <trans-unit id="Z0HsMRk">
+                <source>description.guided_step_card_back_thumbnails_run</source>
+                <target>Noklikšķiniet uz flīzes: katrs publicētais variants tiek nofotografēts pēc dažām sekundēm, lai tas paspētu izkustēties.</target>
+            </trans-unit>
+            <trans-unit id="U2U4GGg">
+                <source>description.guided_step_card_back_tone</source>
+                <target>Gaisma, kas uzlikta katra komplekta attēlam, viena no vietnes piedāvātajām. Tā saskan ar jebkuru efektu.</target>
+            </trans-unit>
+            <trans-unit id="BFeTy4P">
+                <source>description.guided_step_card_export_follow</source>
+                <target>Atsvaidziniet infopaneli: flīze rāda pašreizējo soli, kļūmi un tās ziņojumu vai pēdējā eksporta datumu. Ja vajag tikai vienu sēriju, to pašu terminālī izdara komanda card:export. Faili nonāk mapē, kas norādīta iestatījumā “Eksportēto karšu mape”, vai projektā, ja tas ir tukšs.</target>
+            </trans-unit>
+            <trans-unit id="0C_qfFQ">
+                <source>description.guided_step_card_export_open</source>
+                <target>Eksporta flīze ir starp infopaneļa saīsnēm datorā, kurā instalēts Chrome un Ghostscript.</target>
+            </trans-unit>
+            <trans-unit id="gGRXzN8">
+                <source>description.guided_step_card_export_run</source>
+                <target>Noklikšķiniet uz flīzes: eksportu pārņem Messenger worker process, un jūs uzreiz varat turpināt darbu.</target>
+            </trans-unit>
+            <trans-unit id="yEi5qUq">
+                <source>description.guided_step_card_skin_done</source>
+                <target>Noformējums ir gatavs: balva, pirkums vai kods to piešķir pēc slug vienam komplektam. Pievienojiet attēlus katrai kartei ar “Ilustrēt noformējumu kartei”.</target>
+            </trans-unit>
+            <trans-unit id="wHNlswK">
+                <source>description.guided_step_card_skin_name</source>
+                <target>Paša noformējuma nosaukums, kas der visiem komplektiem: “Toon”. No tā tiek izveidots slug.</target>
+            </trans-unit>
+            <trans-unit id="qW79bBD">
+                <source>description.guided_step_card_skin_new</source>
+                <target>Jauns noformējums, ko katram komplektam iegūst atsevišķi.</target>
+            </trans-unit>
+            <trans-unit id="PYMKPuR">
+                <source>description.guided_step_card_skin_open</source>
+                <target>Noformējumu saraksts to secībā.</target>
+            </trans-unit>
+            <trans-unit id="NtJ2VUT">
+                <source>description.guided_step_card_skin_picture_done</source>
+                <target>Ar šo noformējumu kartei tagad ir šis attēls.</target>
+            </trans-unit>
+            <trans-unit id="jEZ5euv">
+                <source>description.guided_step_card_skin_picture_image</source>
+                <target>Kartes formātā, portreta orientācijā.</target>
+            </trans-unit>
+            <trans-unit id="EjNyvK0">
+                <source>description.guided_step_card_skin_picture_new</source>
+                <target>Attēls vienam noformējumam un vienai kartei.</target>
+            </trans-unit>
+            <trans-unit id="pJRw8AR">
+                <source>description.guided_step_card_skin_picture_open</source>
+                <target>Katra noformējuma attēli pa kartēm.</target>
+            </trans-unit>
+            <trans-unit id="kfnQcWe">
+                <source>description.guided_step_card_skin_picture_pack</source>
+                <target>Kartes komplekts: noformējumu laimē un pērk šim komplektam.</target>
+            </trans-unit>
+            <trans-unit id="BXkazzU">
+                <source>description.guided_step_card_skin_picture_reference</source>
+                <target>Kartes numurs, kādu to lieto vietne: “GOB 01”.</target>
+            </trans-unit>
+            <trans-unit id="ZM934fs">
+                <source>description.guided_step_card_skin_picture_skin</source>
+                <target>Noformējums, kuru attēls ilustrē.</target>
+            </trans-unit>
+            <trans-unit id="hVrDbvm">
+                <source>description.guided_step_card_skin_price</source>
+                <target>Viena komplekta cena, tā pati vietnē un lietotnē, piemēram, 1,00 € vai 2,00 €. Ar PVN, kura likme ir uzreiz zemāk (0, ja PVN nepiemēro). Atstājiet tukšu noformējumam, ko tikai dāvina, laimē izaicinājumā vai saņem ar kodu.</target>
+            </trans-unit>
+            <trans-unit id="lJIsTkY">
+                <source>description.guided_step_card_skin_published</source>
+                <target>Piešķirt un izvēlēties var tikai publicētu noformējumu.</target>
+            </trans-unit>
+            <trans-unit id="dqH_yxk">
+                <source>description.guided_step_card_skin_thumbnail</source>
+                <target>Noformējums atsevišķi, kartes formātā, portreta orientācijā: tā to rāda grozs, pasūtījuma e-pasta ziņas un rēķins.</target>
+            </trans-unit>
+            <trans-unit id="F_kUhYO">
+                <source>flash.back_thumbnails_made</source>
+                <target>Izveidoto aizmugures dizainu sīktēlu skaits: %count%.</target>
+            </trans-unit>
+            <trans-unit id="3DW3sx7">
+                <source>flash.export_running</source>
+                <target>Eksports jau notiek vai gaida rindā. Nekas jauns nav palaists.</target>
+            </trans-unit>
+            <trans-unit id="qZXs66x">
+                <source>flash.export_started</source>
+                <target>Eksports palaists: no jauna tiek veidots tikai tas, kas mainījies kopš pēdējā. Atsvaidziniet lapu, lai sekotu flīzei.</target>
+            </trans-unit>
+            <trans-unit id="ii3aJ0K">
+                <source>help.back_effect</source>
+                <target>Aizmugures dizaina animācija, ko zīmē vietne un tās lietotne.</target>
+            </trans-unit>
+            <trans-unit id="Fsv4oD6">
+                <source>help.back_image</source>
+                <target>Kartes formātā, portreta orientācijā. Ja komplektam attēla nav, dizains izmanto komplekta attēlu savā noskaņā.</target>
+            </trans-unit>
+            <trans-unit id="WgS5NsT">
+                <source>help.back_name</source>
+                <target>Varianta nosaukums, kas der visiem komplektiem: “Rītausmā”, “Saulriets”.</target>
+            </trans-unit>
+            <trans-unit id="3FgP2nj">
+                <source>help.back_pack</source>
+                <target>Komplekts, kura kartēm ir šis attēls, kad spēlētājs lieto šo aizmugures dizainu.</target>
+            </trans-unit>
+            <trans-unit id="CV05C_b">
+                <source>help.back_pack_typed</source>
+                <target>Komplekta atslēga, kādu to lieto vietne (pils prefikss, sērijas slug): burti, cipari un defises. Šis attēls ir komplekta kartēm, kad spēlētājs lieto šo aizmugures dizainu.</target>
+            </trans-unit>
+            <trans-unit id="rlWZ0_L">
+                <source>help.back_picture_back</source>
+                <target>Variants, kuru šis attēls ilustrē vienam komplektam.</target>
+            </trans-unit>
+            <trans-unit id="iQyCGJQ">
+                <source>help.back_position</source>
+                <target>Variantu secība.</target>
+            </trans-unit>
+            <trans-unit id="uckuSVZ">
+                <source>help.back_price</source>
+                <target>Cena ar PVN, tā pati vietnē un lietotnē, kur tā nosaka lietotņu veikalu cenu līmeni (1,00 € ir viens no tiem). Tukšs dizainam, ko nepārdod, tikai dāvina.</target>
+            </trans-unit>
+            <trans-unit id="NPdfLtf">
+                <source>help.back_published</source>
+                <target>Piešķirt un izvēlēties var tikai publicētu aizmugures dizainu.</target>
+            </trans-unit>
+            <trans-unit id="Tpik29q">
+                <source>help.back_slug</source>
+                <target>Tas, ko norāda balva, pirkums vai kods, lai piešķirtu šo aizmugures dizainu.</target>
+            </trans-unit>
+            <trans-unit id="8NbWFto">
+                <source>help.back_slug_locked</source>
+                <target>Noteikts izveides brīdī: to zina balvas, kodi un lietotņu veikali.</target>
+            </trans-unit>
+            <trans-unit id="GZ1hq.d">
+                <source>help.back_standard</source>
+                <target>Aizmugures dizains, kas ir visām kartēm, kamēr nav izvēlēts cits. Vietnei tikai viens: atzīmējot šo, otram atzīme tiek noņemta. Nekad netiek pārdots vai dāvināts, tā cena netiek ņemta vērā.</target>
+            </trans-unit>
+            <trans-unit id="T2hS5aX">
+                <source>help.back_thumbnail</source>
+                <target>Aizmugures dizains atsevišķi, kartes formātā, portreta orientācijā: to rāda grozs, pasūtījuma e-pasta ziņas un rēķins.</target>
+            </trans-unit>
+            <trans-unit id="JefzzOt">
+                <source>help.back_tone</source>
+                <target>Gaisma, kas uzlikta attēlam, viena no vietnes piedāvātajām.</target>
+            </trans-unit>
+            <trans-unit id="E9GkcBn">
+                <source>help.back_vat</source>
+                <target>Cenā iekļautā PVN likme; 0 pārdevējam, kurš PVN nepiemēro.</target>
+            </trans-unit>
+            <trans-unit id="CcIIuka">
+                <source>help.skin_image</source>
+                <target>Kartes formātā, portreta orientācijā. Bez attēla karte ar šo noformējumu saglabā savējo.</target>
+            </trans-unit>
+            <trans-unit id="qW1RCV7">
+                <source>help.skin_name</source>
+                <target>Noformējuma nosaukums, kas der visiem komplektiem: “Toon”, “Skice”.</target>
+            </trans-unit>
+            <trans-unit id="j3oINa6">
+                <source>help.skin_pack</source>
+                <target>Kartes komplekts: tieši tam noformējumu laimē, pērk un izvēlas.</target>
+            </trans-unit>
+            <trans-unit id="lVUCCQk">
+                <source>help.skin_pack_typed</source>
+                <target>Kartes komplekta atslēga, kādu to lieto vietne (pils prefikss, sērijas slug): burti, cipari un defises. Tieši šim komplektam noformējumu laimē, pērk un izvēlas.</target>
+            </trans-unit>
+            <trans-unit id="jeecArp">
+                <source>help.skin_picture_skin</source>
+                <target>Noformējums, kuru šis attēls ilustrē vienai kartei.</target>
+            </trans-unit>
+            <trans-unit id="Q0.5aj9">
+                <source>help.skin_position</source>
+                <target>Noformējumu secība.</target>
+            </trans-unit>
+            <trans-unit id="BV9MjiG">
+                <source>help.skin_price</source>
+                <target>Viena komplekta cena ar PVN, vienāda katram komplektam, vietnē un lietotnē, kur tā nosaka lietotņu veikalu cenu līmeni (1,00 € ir viens no tiem). Tukšs noformējumam, ko nepārdod, tikai dāvina.</target>
+            </trans-unit>
+            <trans-unit id="2J5SeLr">
+                <source>help.skin_published</source>
+                <target>Piešķirt un izvēlēties var tikai publicētu noformējumu.</target>
+            </trans-unit>
+            <trans-unit id="fw8qD0t">
+                <source>help.skin_reference</source>
+                <target>Kartes numurs, kādu to lieto vietne: “GOB 01”.</target>
+            </trans-unit>
+            <trans-unit id="t9c3RBQ">
+                <source>help.skin_slug</source>
+                <target>Tas, ko norāda balva, pirkums vai kods, lai piešķirtu šo noformējumu.</target>
+            </trans-unit>
+            <trans-unit id="IXNB0uT">
+                <source>help.skin_slug_locked</source>
+                <target>Noteikts izveides brīdī: to zina balvas, kodi un lietotņu veikali.</target>
+            </trans-unit>
+            <trans-unit id="yForm.n">
+                <source>help.skin_thumbnail</source>
+                <target>Noformējums atsevišķi, kartes formātā, portreta orientācijā: to rāda grozs, pasūtījuma e-pasta ziņas un rēķins.</target>
+            </trans-unit>
+            <trans-unit id="Cw5ufCW">
+                <source>label.account_not_found</source>
+                <target>Šī pasūtījuma konts nav atrasts.</target>
+            </trans-unit>
+            <trans-unit id="uxioU5s">
+                <source>label.back_already_held</source>
+                <target>Jums jau ir šis aizmugures dizains.</target>
+            </trans-unit>
+            <trans-unit id="3Vo7ge.">
+                <source>label.back_buy</source>
+                <target>Pirkt: %name%, %price%</target>
+            </trans-unit>
+            <trans-unit id="9SkQ40k">
+                <source>label.back_buy_for</source>
+                <target>Pirkt: %price%</target>
+            </trans-unit>
+            <trans-unit id="PgbqMXg">
+                <source>label.back_choose</source>
+                <target>Izvēlēties aizmugures dizainu %name%</target>
+            </trans-unit>
+            <trans-unit id="zWPkTsJ">
+                <source>label.back_chosen</source>
+                <target>Izvēlēts</target>
+            </trans-unit>
+            <trans-unit id=".Kew4lH">
+                <source>label.back_effect</source>
+                <target>Efekts</target>
+            </trans-unit>
+            <trans-unit id="0LjkTmi">
+                <source>label.back_effect_none</source>
+                <target>Nav</target>
+            </trans-unit>
+            <trans-unit id="VQrYQ0y">
+                <source>label.back_held_not_deleted</source>
+                <target>Šis aizmugures dizains pieder spēlētājiem: to nevar dzēst; atceliet tā publicēšanu, lai to vairs nepārdotu.</target>
+            </trans-unit>
+            <trans-unit id="PUQJ_3g">
+                <source>label.back_image</source>
+                <target>Attēls</target>
+            </trans-unit>
+            <trans-unit id="EKXhi3O">
+                <source>label.back_name</source>
+                <target>Nosaukums</target>
+            </trans-unit>
+            <trans-unit id="oNOnejJ">
+                <source>label.back_once</source>
+                <target>Aizmugures dizainu var nopirkt tikai vienreiz.</target>
+            </trans-unit>
+            <trans-unit id="XiPi2zM">
+                <source>label.back_pack</source>
+                <target>Komplekts</target>
+            </trans-unit>
+            <trans-unit id="NQfNncO">
+                <source>label.back_position</source>
+                <target>Secība</target>
+            </trans-unit>
+            <trans-unit id="FsM2Tpr">
+                <source>label.back_price</source>
+                <target>Cena</target>
+            </trans-unit>
+            <trans-unit id="1xkZvVV">
+                <source>label.back_product_description</source>
+                <target>Aizmugures dizains visām jūsu kartēm</target>
+            </trans-unit>
+            <trans-unit id="GFs84ZN">
+                <source>label.back_product_name</source>
+                <target>Aizmugures dizains “%name%”</target>
+            </trans-unit>
+            <trans-unit id="oMHBw_6">
+                <source>label.back_published</source>
+                <target>Publicēts</target>
+            </trans-unit>
+            <trans-unit id="v4oNzvm">
+                <source>label.back_see</source>
+                <target>Skatīt</target>
+            </trans-unit>
+            <trans-unit id="iuOHX.5">
+                <source>label.back_slug</source>
+                <target>Slug</target>
+            </trans-unit>
+            <trans-unit id="Nb6GUwk">
+                <source>label.back_standard</source>
+                <target>Standarta aizmugures dizains</target>
+            </trans-unit>
+            <trans-unit id="C8KDNul">
+                <source>label.back_thumbnail</source>
+                <target>Sīktēls</target>
+            </trans-unit>
+            <trans-unit id="cl.69qD">
+                <source>label.back_thumbnails_make</source>
+                <target>Aizmugures dizainu sīktēli</target>
+            </trans-unit>
+            <trans-unit id="sz35eBo">
+                <source>label.back_tone</source>
+                <target>Noskaņa</target>
+            </trans-unit>
+            <trans-unit id="pUcrr9a">
+                <source>label.back_tone_none</source>
+                <target>Nav</target>
+            </trans-unit>
+            <trans-unit id="_0O26Hm">
+                <source>label.back_unavailable</source>
+                <target>Šis aizmugures dizains vairs netiek pārdots.</target>
+            </trans-unit>
+            <trans-unit id="_yCUITt">
+                <source>label.back_vat</source>
+                <target>PVN (%)</target>
+            </trans-unit>
+            <trans-unit id="EIhguyB">
+                <source>label.card_back</source>
+                <target>Kartes aizmugures dizains</target>
+            </trans-unit>
+            <trans-unit id="qdA4sym">
+                <source>label.card_back_picture</source>
+                <target>Aizmugures dizaina attēls</target>
+            </trans-unit>
+            <trans-unit id="27lh5xp">
+                <source>label.card_back_pictures</source>
+                <target>Aizmugures dizainu attēli</target>
+            </trans-unit>
+            <trans-unit id="u6Tx7Tp">
+                <source>label.card_backs</source>
+                <target>Karšu aizmugures dizaini</target>
+            </trans-unit>
+            <trans-unit id="NbKpIgC">
+                <source>label.card_skin</source>
+                <target>Kartes noformējums</target>
+            </trans-unit>
+            <trans-unit id="UlMmKXw">
+                <source>label.card_skin_picture</source>
+                <target>Noformējuma attēls</target>
+            </trans-unit>
+            <trans-unit id="P7QqcxD">
+                <source>label.card_skin_pictures</source>
+                <target>Noformējumu attēli</target>
+            </trans-unit>
+            <trans-unit id="VkD1ra4">
+                <source>label.card_skins</source>
+                <target>Karšu noformējumi</target>
+            </trans-unit>
+            <trans-unit id="gTzWFQi">
+                <source>label.cards</source>
+                <target>Kartes</target>
+            </trans-unit>
+            <trans-unit id="iF__m.e">
+                <source>label.demo_back_dawn</source>
+                <target>Rītausmā</target>
+            </trans-unit>
+            <trans-unit id="Y0U1sDV">
+                <source>label.demo_back_night</source>
+                <target>Zvaigžņota nakts</target>
+            </trans-unit>
+            <trans-unit id="TUwgZJ9">
+                <source>label.demo_back_storm</source>
+                <target>Negaisā</target>
+            </trans-unit>
+            <trans-unit id="qvaZjdW">
+                <source>label.export_cards</source>
+                <target>Eksportēt kartes</target>
+            </trans-unit>
+            <trans-unit id="fXR3caG">
+                <source>label.export_failed</source>
+                <target>kļūme: %detail%</target>
+            </trans-unit>
+            <trans-unit id="7UgDMlN">
+                <source>label.export_last</source>
+                <target>pēdējais: %date%</target>
+            </trans-unit>
+            <trans-unit id="di2k6UM">
+                <source>label.export_preparing</source>
+                <target>sagatavošana</target>
+            </trans-unit>
+            <trans-unit id="wGev2dJ">
+                <source>label.export_requested</source>
+                <target>pieprasīts plkst. %detail%, vēl nav pārņemts – vai Messenger worker process darbojas?</target>
+            </trans-unit>
+            <trans-unit id="662xQ7R">
+                <source>label.export_running</source>
+                <target>notiek: %detail%</target>
+            </trans-unit>
+            <trans-unit id="jCyZK2Q">
+                <source>label.export_stale</source>
+                <target>pārtraukts, kopš %time% nekas nav noticis</target>
+            </trans-unit>
+            <trans-unit id="cXttzl_">
+                <source>label.guided_project_card_back</source>
+                <target>Izveidot kartes aizmugures dizainu</target>
+            </trans-unit>
+            <trans-unit id="pPtbp6r">
+                <source>label.guided_project_card_back_picture</source>
+                <target>Ilustrēt aizmugures dizainu komplektam</target>
+            </trans-unit>
+            <trans-unit id="R9_5P1U">
+                <source>label.guided_project_card_back_thumbnails</source>
+                <target>Izveidot aizmugures dizainu sīktēlus</target>
+            </trans-unit>
+            <trans-unit id="IzejoBX">
+                <source>label.guided_project_card_export</source>
+                <target>Eksportēt kartes</target>
+            </trans-unit>
+            <trans-unit id="TjJFKai">
+                <source>label.guided_project_card_skin</source>
+                <target>Izveidot kartes noformējumu</target>
+            </trans-unit>
+            <trans-unit id="FwQnKvr">
+                <source>label.guided_project_card_skin_picture</source>
+                <target>Ilustrēt noformējumu kartei</target>
+            </trans-unit>
+            <trans-unit id="MavYpWS">
+                <source>label.guided_step_card_back_done</source>
+                <target>Saglabāt</target>
+            </trans-unit>
+            <trans-unit id="IUWI87y">
+                <source>label.guided_step_card_back_effect</source>
+                <target>Izvēlēties efektu</target>
+            </trans-unit>
+            <trans-unit id="DPZSu2K">
+                <source>label.guided_step_card_back_name</source>
+                <target>Nosaukt variantu</target>
+            </trans-unit>
+            <trans-unit id="HXzE0EF">
+                <source>label.guided_step_card_back_new</source>
+                <target>Izveidot aizmugures dizainu</target>
+            </trans-unit>
+            <trans-unit id="KmG1y8.">
+                <source>label.guided_step_card_back_open</source>
+                <target>Atvērt karšu aizmugures dizainus</target>
+            </trans-unit>
+            <trans-unit id="9zZUD26">
+                <source>label.guided_step_card_back_picture_back</source>
+                <target>Izvēlēties aizmugures dizainu</target>
+            </trans-unit>
+            <trans-unit id="mQStV63">
+                <source>label.guided_step_card_back_picture_done</source>
+                <target>Saglabāt</target>
+            </trans-unit>
+            <trans-unit id="ru2DxNF">
+                <source>label.guided_step_card_back_picture_image</source>
+                <target>Pievienot attēlu</target>
+            </trans-unit>
+            <trans-unit id="C7PnUml">
+                <source>label.guided_step_card_back_picture_new</source>
+                <target>Pievienot jaunu attēlu</target>
+            </trans-unit>
+            <trans-unit id="97enhUD">
+                <source>label.guided_step_card_back_picture_open</source>
+                <target>Atvērt aizmugures dizainu attēlus</target>
+            </trans-unit>
+            <trans-unit id="xv7WAoI">
+                <source>label.guided_step_card_back_picture_pack</source>
+                <target>Izvēlēties komplektu</target>
+            </trans-unit>
+            <trans-unit id="1uvf.r0">
+                <source>label.guided_step_card_back_price</source>
+                <target>Noteikt cenu, ja tas tiek pārdots</target>
+            </trans-unit>
+            <trans-unit id="c8kDmoG">
+                <source>label.guided_step_card_back_published</source>
+                <target>Publicēt to</target>
+            </trans-unit>
+            <trans-unit id="hQlkDDX">
+                <source>label.guided_step_card_back_standard</source>
+                <target>Atzīmēt kā standarta, ja tas ir pamata dizains</target>
+            </trans-unit>
+            <trans-unit id="0A4FaNY">
+                <source>label.guided_step_card_back_thumbnail</source>
+                <target>Pievienot tā sīktēlu</target>
+            </trans-unit>
+            <trans-unit id="Bd7fmXL">
+                <source>label.guided_step_card_back_thumbnails_done</source>
+                <target>Pārbaudīt sīktēlus</target>
+            </trans-unit>
+            <trans-unit id="_qujOb2">
+                <source>label.guided_step_card_back_thumbnails_open</source>
+                <target>Atvērt infopaneli</target>
+            </trans-unit>
+            <trans-unit id="iHg837p">
+                <source>label.guided_step_card_back_thumbnails_run</source>
+                <target>Palaist sīktēlu izveidi</target>
+            </trans-unit>
+            <trans-unit id="Ou7jNu4">
+                <source>label.guided_step_card_back_tone</source>
+                <target>Izvēlēties noskaņu</target>
+            </trans-unit>
+            <trans-unit id="q6Ygcsn">
+                <source>label.guided_step_card_export_follow</source>
+                <target>Sekot eksportam</target>
+            </trans-unit>
+            <trans-unit id="WzLb9z3">
+                <source>label.guided_step_card_export_open</source>
+                <target>Atvērt infopaneli</target>
+            </trans-unit>
+            <trans-unit id="XTkwIIT">
+                <source>label.guided_step_card_export_run</source>
+                <target>Palaist eksportu</target>
+            </trans-unit>
+            <trans-unit id="v06V79L">
+                <source>label.guided_step_card_skin_done</source>
+                <target>Saglabāt</target>
+            </trans-unit>
+            <trans-unit id="XqXK_RV">
+                <source>label.guided_step_card_skin_name</source>
+                <target>Nosaukt noformējumu</target>
+            </trans-unit>
+            <trans-unit id="76LOOYx">
+                <source>label.guided_step_card_skin_new</source>
+                <target>Izveidot noformējumu</target>
+            </trans-unit>
+            <trans-unit id="NDoXBGT">
+                <source>label.guided_step_card_skin_open</source>
+                <target>Atvērt karšu noformējumus</target>
+            </trans-unit>
+            <trans-unit id="_q2RkyW">
+                <source>label.guided_step_card_skin_picture_done</source>
+                <target>Saglabāt</target>
+            </trans-unit>
+            <trans-unit id="otgX3Nh">
+                <source>label.guided_step_card_skin_picture_image</source>
+                <target>Pievienot attēlu</target>
+            </trans-unit>
+            <trans-unit id="daaPETf">
+                <source>label.guided_step_card_skin_picture_new</source>
+                <target>Pievienot jaunu attēlu</target>
+            </trans-unit>
+            <trans-unit id="gp1XfcD">
+                <source>label.guided_step_card_skin_picture_open</source>
+                <target>Atvērt noformējumu attēlus</target>
+            </trans-unit>
+            <trans-unit id="pwPusgS">
+                <source>label.guided_step_card_skin_picture_pack</source>
+                <target>Izvēlēties komplektu</target>
+            </trans-unit>
+            <trans-unit id="65.NJ8c">
+                <source>label.guided_step_card_skin_picture_reference</source>
+                <target>Ievadīt karti</target>
+            </trans-unit>
+            <trans-unit id="TlcWnZi">
+                <source>label.guided_step_card_skin_picture_skin</source>
+                <target>Izvēlēties noformējumu</target>
+            </trans-unit>
+            <trans-unit id="jLGWIb_">
+                <source>label.guided_step_card_skin_price</source>
+                <target>Noteikt cenu, ja tas tiek pārdots</target>
+            </trans-unit>
+            <trans-unit id="pa0VEsJ">
+                <source>label.guided_step_card_skin_published</source>
+                <target>Publicēt to</target>
+            </trans-unit>
+            <trans-unit id="NLaXNQO">
+                <source>label.guided_step_card_skin_thumbnail</source>
+                <target>Pievienot tā sīktēlu</target>
+            </trans-unit>
+            <trans-unit id="e8W.GdF">
+                <source>label.info_card_back_pictures</source>
+                <target>Katra aizmugures dizaina attēls katram komplektam: pils rītausmā ir tieši šīs pils attēls. Ja komplektam attēla nav, dizains izmanto komplekta attēlu savā noskaņā.</target>
+            </trans-unit>
+            <trans-unit id="jm7lrtY">
+                <source>label.info_card_backs</source>
+                <target>Karšu aizmugures dizaina varianti: spēlētājs tos laimē vai pērk, katru uzreiz visiem komplektiem, un pēc tam izvēlas to, kas būs visām viņa kartēm. Kamēr variants nav izvēlēts, kartei paliek tās komplekta aizmugure.</target>
+            </trans-unit>
+            <trans-unit id="jsceDPO">
+                <source>label.info_card_skin_pictures</source>
+                <target>Katra noformējuma attēls katrai kartei, sakārtots pēc kartes komplekta: noformējums pieejams komplektiem, kuriem tam ir attēli. Bez attēla karte ar šo noformējumu saglabā savējo.</target>
+            </trans-unit>
+            <trans-unit id="uU25ECk">
+                <source>label.info_card_skins</source>
+                <target>Karšu priekšpuses noformējumi: spēlētājs tos laimē vai pērk katram komplektam atsevišķi un pēc tam izvēlas to, kas būs šī komplekta kartēm. Kamēr noformējums nav izvēlēts, karte saglabā savu attēlu.</target>
+            </trans-unit>
+            <trans-unit id="yGOxphS">
+                <source>label.sign_in_required</source>
+                <target>Pierakstieties, lai saņemtu šo aizmugures dizainu savā kontā.</target>
+            </trans-unit>
+            <trans-unit id="Q2yv5ga">
+                <source>label.sign_in_required_skin</source>
+                <target>Pierakstieties, lai saņemtu šo noformējumu savā kontā.</target>
+            </trans-unit>
+            <trans-unit id="nglah2z">
+                <source>label.skin_already_held</source>
+                <target>Jums jau ir šis noformējums šim komplektam.</target>
+            </trans-unit>
+            <trans-unit id="Ly4.SRZ">
+                <source>label.skin_choose</source>
+                <target>Izvēlēties noformējumu %name%</target>
+            </trans-unit>
+            <trans-unit id="c.NA60f">
+                <source>label.skin_held_not_deleted</source>
+                <target>Šis noformējums pieder spēlētājiem: to nevar dzēst; atceliet tā publicēšanu, lai to vairs nepārdotu.</target>
+            </trans-unit>
+            <trans-unit id="GFO8g2s">
+                <source>label.skin_once</source>
+                <target>Noformējumu katram komplektam var nopirkt tikai vienreiz.</target>
+            </trans-unit>
+            <trans-unit id="1wXsNoi">
+                <source>label.skin_product_description</source>
+                <target>Noformējums viena komplekta kartēm</target>
+            </trans-unit>
+            <trans-unit id="miShM4u">
+                <source>label.skin_product_name</source>
+                <target>Noformējums “%name%” %pack%</target>
+            </trans-unit>
+            <trans-unit id="NVLHiz0">
+                <source>label.skin_reference</source>
+                <target>Karte</target>
+            </trans-unit>
+            <trans-unit id="qGVSOye">
+                <source>label.skin_unavailable</source>
+                <target>Šis noformējums šim komplektam vairs netiek pārdots.</target>
+            </trans-unit>
+        </body>
+    </file>
+</xliff>

@@ -1,0 +1,703 @@
+<?xml version="1.0"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+    <file source-language="en" target-language="et" datatype="plaintext" original="card.en.xlf">
+        <body>
+            <trans-unit id="iIWC3BD">
+                <source>description.guided_project_card_back</source>
+                <target>Looge kaartide tagakülje kujunduse variant, mille mängijad saavad kõigi pakkide jaoks võita või osta ja seejärel valida, ning pange see soovi korral müüki.</target>
+            </trans-unit>
+            <trans-unit id="LRGZYLV">
+                <source>description.guided_project_card_back_picture</source>
+                <target>Andke tagakülje kujundusele pilt ühe paki jaoks: see loss koidikul, lume all… Ilma pildita kasutab kujundus paki oma.</target>
+            </trans-unit>
+            <trans-unit id="dE6ztVA">
+                <source>description.guided_project_card_back_thumbnails</source>
+                <target>Pildistage iga tagakülje kujundus saidi lehel, mis näitab seda eraldi, selle asemel et pisipilte ükshaaval üles laadida.</target>
+            </trans-unit>
+            <trans-unit id="uTfo64l">
+                <source>description.guided_project_card_export</source>
+                <target>Looge kaartide PDF-id, pildid ja videod töölaua paanilt: uuesti tehakse ainult see, mis on pärast viimast eksporti muutunud.</target>
+            </trans-unit>
+            <trans-unit id="25Xzf8D">
+                <source>description.guided_project_card_skin</source>
+                <target>Looge kaartide esikülgede välimus, mille mängijad saavad pakkhaaval võita või osta ja seejärel selle paki kaartidele valida, ning pange see soovi korral müüki.</target>
+            </trans-unit>
+            <trans-unit id="nq5C7Kx">
+                <source>description.guided_project_card_skin_picture</source>
+                <target>Andke välimusele pilt ühe kaardi jaoks: see kangelane multika stiilis… Välimus kehtib nende pakkide kohta, mille jaoks sellel on pilte.</target>
+            </trans-unit>
+            <trans-unit id="1lnvqC.">
+                <source>description.guided_step_card_back_done</source>
+                <target>Kujundus on valmis: preemia, ost või kood annab selle slug’i järgi. Lisage sellele pildid pakkhaaval projektis „Lisa tagakülje kujundusele paki pilt“.</target>
+            </trans-unit>
+            <trans-unit id="zWKy_oI">
+                <source>description.guided_step_card_back_effect</source>
+                <target>Kuidas kujundus liigub – valik saidi pakutavatest.</target>
+            </trans-unit>
+            <trans-unit id="oUvgEpU">
+                <source>description.guided_step_card_back_name</source>
+                <target>Variandi enda nimi, sama kõigi pakkide jaoks: „Koidikul“. Sellest tuletatakse slug.</target>
+            </trans-unit>
+            <trans-unit id="ZMGIO0U">
+                <source>description.guided_step_card_back_new</source>
+                <target>Uus variant kõigi pakkide kaartidele.</target>
+            </trans-unit>
+            <trans-unit id="HJJbJh0">
+                <source>description.guided_step_card_back_open</source>
+                <target>Variantide loend nende järjekorras.</target>
+            </trans-unit>
+            <trans-unit id="1kGBRYG">
+                <source>description.guided_step_card_back_picture_back</source>
+                <target>Variant, mida pilt kujutab.</target>
+            </trans-unit>
+            <trans-unit id="jseD9hj">
+                <source>description.guided_step_card_back_picture_done</source>
+                <target>Nüüd on see pilt selle paki kaartidel, kui valitud on see tagakülje kujundus.</target>
+            </trans-unit>
+            <trans-unit id="yDrF2ST">
+                <source>description.guided_step_card_back_picture_image</source>
+                <target>Kaardi mõõtudes, püstpaigutuses.</target>
+            </trans-unit>
+            <trans-unit id="SoXEWWr">
+                <source>description.guided_step_card_back_picture_new</source>
+                <target>Pilt ühe kujunduse ja ühe paki jaoks.</target>
+            </trans-unit>
+            <trans-unit id="GtDITQn">
+                <source>description.guided_step_card_back_picture_open</source>
+                <target>Iga kujunduse pildid pakkhaaval.</target>
+            </trans-unit>
+            <trans-unit id="hzwCHh_">
+                <source>description.guided_step_card_back_picture_pack</source>
+                <target>Selle paki kaardid kannavad seda pilti, kui mängija valib selle kujunduse.</target>
+            </trans-unit>
+            <trans-unit id="42Qz7Vk">
+                <source>description.guided_step_card_back_price</source>
+                <target>Sama hind saidil ja rakenduses, näiteks 1,00 € või 2,00 €. Koos käibemaksuga, mille määr on kohe all (0, kui müüja ei ole käibemaksukohustuslane). Jätke tühjaks, kui kujundust ei müüda, vaid kingitakse, võidetakse teekonnal või saadakse koodiga.</target>
+            </trans-unit>
+            <trans-unit id="fKPkQe5">
+                <source>description.guided_step_card_back_published</source>
+                <target>Anda ja valida saab ainult avaldatud kujundust.</target>
+            </trans-unit>
+            <trans-unit id="4LJDoId">
+                <source>description.guided_step_card_back_standard</source>
+                <target>Põhikujundus, mida kannavad kõik kaardid, kuni valitakse teine. Üks saidi kohta.</target>
+            </trans-unit>
+            <trans-unit id="HSMDdco">
+                <source>description.guided_step_card_back_thumbnail</source>
+                <target>Ainult tagakülje kujundus, kaardi mõõtudes, püstpaigutuses: nii näitavad seda ostukorv, tellimuse e-kirjad ja arve, ilma lossita.</target>
+            </trans-unit>
+            <trans-unit id="hIpJ.kR">
+                <source>description.guided_step_card_back_thumbnails_done</source>
+                <target>Teade ütleb, mitu pisipilti tehti; iga kujundus näitab oma pisipilti loendis. Ainult mõne kujunduse puhul teeb sama töö ära terminali käsk card:back-thumbnails.</target>
+            </trans-unit>
+            <trans-unit id="jfaV6mr">
+                <source>description.guided_step_card_back_thumbnails_open</source>
+                <target>Paan „Tagakülgede pisipildid“ on töölaua otseteede hulgas arvutis, kuhu on paigaldatud Chrome.</target>
+            </trans-unit>
+            <trans-unit id="Z0HsMRk">
+                <source>description.guided_step_card_back_thumbnails_run</source>
+                <target>Klõpsake paani: iga avaldatud variant pildistatakse mõne sekundi pärast, et see jõuaks liikuma hakata.</target>
+            </trans-unit>
+            <trans-unit id="U2U4GGg">
+                <source>description.guided_step_card_back_tone</source>
+                <target>Valgus, mis langeb iga paki pildile – valik saidi pakutavatest. Sobib iga efektiga.</target>
+            </trans-unit>
+            <trans-unit id="BFeTy4P">
+                <source>description.guided_step_card_export_follow</source>
+                <target>Laadige töölaud uuesti: paan näitab käimasolevat sammu, ebaõnnestumist koos teatega või viimase ekspordi kuupäeva. Ainult ühe sarja puhul teeb sama töö ära terminali käsk card:export. Failid jõuavad seadistuses „Eksporditud kaartide kaust“ määratud kausta või projekti, kui see on tühi.</target>
+            </trans-unit>
+            <trans-unit id="0C_qfFQ">
+                <source>description.guided_step_card_export_open</source>
+                <target>Ekspordi paan on töölaua otseteede hulgas arvutis, kuhu on paigaldatud Chrome ja Ghostscript.</target>
+            </trans-unit>
+            <trans-unit id="gGRXzN8">
+                <source>description.guided_step_card_export_run</source>
+                <target>Klõpsake paani: eksport läheb Messengeri töötlejale ja saate kohe edasi töötada.</target>
+            </trans-unit>
+            <trans-unit id="yEi5qUq">
+                <source>description.guided_step_card_skin_done</source>
+                <target>Välimus on valmis: preemia, ost või kood annab selle slug’i järgi ühe paki jaoks. Lisage sellele pildid kaarthaaval projektis „Lisa välimusele kaardi pilt“.</target>
+            </trans-unit>
+            <trans-unit id="wHNlswK">
+                <source>description.guided_step_card_skin_name</source>
+                <target>Välimuse enda nimi, sama kõigi pakkide jaoks: „Multikas“. Sellest tuletatakse slug.</target>
+            </trans-unit>
+            <trans-unit id="qW79bBD">
+                <source>description.guided_step_card_skin_new</source>
+                <target>Uus välimus, mis on igal pakil eraldi.</target>
+            </trans-unit>
+            <trans-unit id="PYMKPuR">
+                <source>description.guided_step_card_skin_open</source>
+                <target>Välimuste loend nende järjekorras.</target>
+            </trans-unit>
+            <trans-unit id="NtJ2VUT">
+                <source>description.guided_step_card_skin_picture_done</source>
+                <target>Nüüd on see pilt sellel kaardil, kui valitud on see välimus.</target>
+            </trans-unit>
+            <trans-unit id="jEZ5euv">
+                <source>description.guided_step_card_skin_picture_image</source>
+                <target>Kaardi mõõtudes, püstpaigutuses.</target>
+            </trans-unit>
+            <trans-unit id="EjNyvK0">
+                <source>description.guided_step_card_skin_picture_new</source>
+                <target>Pilt ühe välimuse ja ühe kaardi jaoks.</target>
+            </trans-unit>
+            <trans-unit id="pJRw8AR">
+                <source>description.guided_step_card_skin_picture_open</source>
+                <target>Iga välimuse pildid kaarthaaval.</target>
+            </trans-unit>
+            <trans-unit id="kfnQcWe">
+                <source>description.guided_step_card_skin_picture_pack</source>
+                <target>Kaardi pakk: välimus võidetakse ja ostetakse selle paki jaoks.</target>
+            </trans-unit>
+            <trans-unit id="BXkazzU">
+                <source>description.guided_step_card_skin_picture_reference</source>
+                <target>Kaardi number nii, nagu sait seda nimetab: „GOB 01“.</target>
+            </trans-unit>
+            <trans-unit id="ZM934fs">
+                <source>description.guided_step_card_skin_picture_skin</source>
+                <target>Välimus, mida pilt kujutab.</target>
+            </trans-unit>
+            <trans-unit id="hVrDbvm">
+                <source>description.guided_step_card_skin_price</source>
+                <target>Ühe paki hind, sama saidil ja rakenduses, näiteks 1,00 € või 2,00 €. Koos käibemaksuga, mille määr on kohe all (0, kui müüja ei ole käibemaksukohustuslane). Jätke tühjaks, kui välimust ei müüda, vaid kingitakse, võidetakse teekonnal või saadakse koodiga.</target>
+            </trans-unit>
+            <trans-unit id="lJIsTkY">
+                <source>description.guided_step_card_skin_published</source>
+                <target>Anda ja valida saab ainult avaldatud välimust.</target>
+            </trans-unit>
+            <trans-unit id="dqH_yxk">
+                <source>description.guided_step_card_skin_thumbnail</source>
+                <target>Ainult välimus, kaardi mõõtudes, püstpaigutuses: nii näitavad seda ostukorv, tellimuse e-kirjad ja arve.</target>
+            </trans-unit>
+            <trans-unit id="F_kUhYO">
+                <source>flash.back_thumbnails_made</source>
+                <target>Tehtud tagakülgede pisipilte: %count%.</target>
+            </trans-unit>
+            <trans-unit id="3DW3sx7">
+                <source>flash.export_running</source>
+                <target>Eksport juba käib või ootab. Midagi uut ei käivitatud.</target>
+            </trans-unit>
+            <trans-unit id="qZXs66x">
+                <source>flash.export_started</source>
+                <target>Eksport on käivitatud: uuesti tehakse ainult see, mis on pärast viimast korda muutunud. Paani jälgimiseks laadige leht uuesti.</target>
+            </trans-unit>
+            <trans-unit id="ii3aJ0K">
+                <source>help.back_effect</source>
+                <target>Tagakülje kujunduse animatsioon, mille joonistavad sait ja selle rakendus.</target>
+            </trans-unit>
+            <trans-unit id="Fsv4oD6">
+                <source>help.back_image</source>
+                <target>Kaardi mõõtudes, püstpaigutuses. Kui paki jaoks pilti ei ole, kasutab kujundus paki oma pilti oma meeleolus.</target>
+            </trans-unit>
+            <trans-unit id="WgS5NsT">
+                <source>help.back_name</source>
+                <target>Variandi nimi, sama kõigi pakkide jaoks: „Koidikul“, „Päikeseloojang“.</target>
+            </trans-unit>
+            <trans-unit id="3FgP2nj">
+                <source>help.back_pack</source>
+                <target>Pakk, mille kaartidel see pilt on, kui mängija kasutab seda kujundust.</target>
+            </trans-unit>
+            <trans-unit id="CV05C_b">
+                <source>help.back_pack_typed</source>
+                <target>Paki võti nii, nagu sait seda nimetab (lossi eesliide, sarja slug), tähtede, numbrite ja sidekriipsudega: see pilt on paki kaartidel, kui mängija kasutab seda kujundust.</target>
+            </trans-unit>
+            <trans-unit id="rlWZ0_L">
+                <source>help.back_picture_back</source>
+                <target>Variant, mida see pilt ühe paki jaoks kujutab.</target>
+            </trans-unit>
+            <trans-unit id="iQyCGJQ">
+                <source>help.back_position</source>
+                <target>Variantide järjekord.</target>
+            </trans-unit>
+            <trans-unit id="uckuSVZ">
+                <source>help.back_price</source>
+                <target>Hind koos käibemaksuga, sama saidil ja rakenduses, kus see määrab rakenduste poodide hinnaastme (1,00 € on üks neist). Tühi, kui kujundust ei müüda, vaid ainult kingitakse.</target>
+            </trans-unit>
+            <trans-unit id="NPdfLtf">
+                <source>help.back_published</source>
+                <target>Anda ja valida saab ainult avaldatud kujundust.</target>
+            </trans-unit>
+            <trans-unit id="Tpik29q">
+                <source>help.back_slug</source>
+                <target>Selle järgi annab preemia, ost või kood selle kujunduse.</target>
+            </trans-unit>
+            <trans-unit id="8NbWFto">
+                <source>help.back_slug_locked</source>
+                <target>Määratakse loomisel: preemiad, koodid ja rakenduste poed teavad seda.</target>
+            </trans-unit>
+            <trans-unit id="GZ1hq.d">
+                <source>help.back_standard</source>
+                <target>Tagakülje kujundus, mida kannavad kõik kaardid, kuni valitakse teine. Üks saidi kohta: siin märkimine eemaldab märke teiselt. Seda ei müüda ega kingita, selle hinda ei arvestata.</target>
+            </trans-unit>
+            <trans-unit id="T2hS5aX">
+                <source>help.back_thumbnail</source>
+                <target>Ainult tagakülje kujundus, kaardi mõõtudes, püstpaigutuses: seda näitavad ostukorv, tellimuse e-kirjad ja arve.</target>
+            </trans-unit>
+            <trans-unit id="JefzzOt">
+                <source>help.back_tone</source>
+                <target>Pildile langev valgus – valik saidi pakutavatest.</target>
+            </trans-unit>
+            <trans-unit id="E9GkcBn">
+                <source>help.back_vat</source>
+                <target>Hinnas sisalduv käibemaksumäär, 0, kui müüja ei ole käibemaksukohustuslane.</target>
+            </trans-unit>
+            <trans-unit id="CcIIuka">
+                <source>help.skin_image</source>
+                <target>Kaardi mõõtudes, püstpaigutuses. Kui pilti ei ole, jääb kaardile selle välimuse all tema enda pilt.</target>
+            </trans-unit>
+            <trans-unit id="qW1RCV7">
+                <source>help.skin_name</source>
+                <target>Välimuse nimi, sama kõigi pakkide jaoks: „Multikas“, „Visand“.</target>
+            </trans-unit>
+            <trans-unit id="j3oINa6">
+                <source>help.skin_pack</source>
+                <target>Kaardi pakk: just selle jaoks välimus võidetakse, ostetakse ja valitakse.</target>
+            </trans-unit>
+            <trans-unit id="lVUCCQk">
+                <source>help.skin_pack_typed</source>
+                <target>Kaardi paki võti nii, nagu sait seda nimetab (lossi eesliide, sarja slug), tähtede, numbrite ja sidekriipsudega: välimus võidetakse, ostetakse ja valitakse selle jaoks.</target>
+            </trans-unit>
+            <trans-unit id="jeecArp">
+                <source>help.skin_picture_skin</source>
+                <target>Välimus, mida see pilt ühe kaardi jaoks kujutab.</target>
+            </trans-unit>
+            <trans-unit id="Q0.5aj9">
+                <source>help.skin_position</source>
+                <target>Välimuste järjekord.</target>
+            </trans-unit>
+            <trans-unit id="BV9MjiG">
+                <source>help.skin_price</source>
+                <target>Ühe paki hind koos käibemaksuga, igal pakil sama, saidil ja rakenduses, kus see määrab rakenduste poodide hinnaastme (1,00 € on üks neist). Tühi, kui välimust ei müüda, vaid ainult kingitakse.</target>
+            </trans-unit>
+            <trans-unit id="2J5SeLr">
+                <source>help.skin_published</source>
+                <target>Anda ja valida saab ainult avaldatud välimust.</target>
+            </trans-unit>
+            <trans-unit id="fw8qD0t">
+                <source>help.skin_reference</source>
+                <target>Kaardi number nii, nagu sait seda nimetab: „GOB 01“.</target>
+            </trans-unit>
+            <trans-unit id="t9c3RBQ">
+                <source>help.skin_slug</source>
+                <target>Selle järgi annab preemia, ost või kood selle välimuse.</target>
+            </trans-unit>
+            <trans-unit id="IXNB0uT">
+                <source>help.skin_slug_locked</source>
+                <target>Määratakse loomisel: preemiad, koodid ja rakenduste poed teavad seda.</target>
+            </trans-unit>
+            <trans-unit id="yForm.n">
+                <source>help.skin_thumbnail</source>
+                <target>Ainult välimus, kaardi mõõtudes, püstpaigutuses: seda näitavad ostukorv, tellimuse e-kirjad ja arve.</target>
+            </trans-unit>
+            <trans-unit id="Cw5ufCW">
+                <source>label.account_not_found</source>
+                <target>Selle tellimuse kontot ei leitud.</target>
+            </trans-unit>
+            <trans-unit id="uxioU5s">
+                <source>label.back_already_held</source>
+                <target>Teil on see tagakülje kujundus juba olemas.</target>
+            </trans-unit>
+            <trans-unit id="3Vo7ge.">
+                <source>label.back_buy</source>
+                <target>Osta %name%, %price%</target>
+            </trans-unit>
+            <trans-unit id="9SkQ40k">
+                <source>label.back_buy_for</source>
+                <target>Osta, %price%</target>
+            </trans-unit>
+            <trans-unit id="PgbqMXg">
+                <source>label.back_choose</source>
+                <target>Vali tagakülje kujundus %name%</target>
+            </trans-unit>
+            <trans-unit id="zWPkTsJ">
+                <source>label.back_chosen</source>
+                <target>Valitud</target>
+            </trans-unit>
+            <trans-unit id=".Kew4lH">
+                <source>label.back_effect</source>
+                <target>Efekt</target>
+            </trans-unit>
+            <trans-unit id="0LjkTmi">
+                <source>label.back_effect_none</source>
+                <target>Puudub</target>
+            </trans-unit>
+            <trans-unit id="VQrYQ0y">
+                <source>label.back_held_not_deleted</source>
+                <target>See tagakülje kujundus on mängijatel olemas: seda ei saa kustutada, müügilt võtmiseks tühistage avaldamine.</target>
+            </trans-unit>
+            <trans-unit id="PUQJ_3g">
+                <source>label.back_image</source>
+                <target>Pilt</target>
+            </trans-unit>
+            <trans-unit id="EKXhi3O">
+                <source>label.back_name</source>
+                <target>Nimi</target>
+            </trans-unit>
+            <trans-unit id="oNOnejJ">
+                <source>label.back_once</source>
+                <target>Tagakülje kujundust saab osta ainult ühe korra.</target>
+            </trans-unit>
+            <trans-unit id="XiPi2zM">
+                <source>label.back_pack</source>
+                <target>Pakk</target>
+            </trans-unit>
+            <trans-unit id="NQfNncO">
+                <source>label.back_position</source>
+                <target>Järjekord</target>
+            </trans-unit>
+            <trans-unit id="FsM2Tpr">
+                <source>label.back_price</source>
+                <target>Hind</target>
+            </trans-unit>
+            <trans-unit id="1xkZvVV">
+                <source>label.back_product_description</source>
+                <target>Tagakülje kujundus kõigile teie kaartidele</target>
+            </trans-unit>
+            <trans-unit id="GFs84ZN">
+                <source>label.back_product_name</source>
+                <target>Tagakülje kujundus „%name%“</target>
+            </trans-unit>
+            <trans-unit id="oMHBw_6">
+                <source>label.back_published</source>
+                <target>Avaldatud</target>
+            </trans-unit>
+            <trans-unit id="v4oNzvm">
+                <source>label.back_see</source>
+                <target>Vaata</target>
+            </trans-unit>
+            <trans-unit id="iuOHX.5">
+                <source>label.back_slug</source>
+                <target>Slug</target>
+            </trans-unit>
+            <trans-unit id="Nb6GUwk">
+                <source>label.back_standard</source>
+                <target>Tavaline tagakülje kujundus</target>
+            </trans-unit>
+            <trans-unit id="C8KDNul">
+                <source>label.back_thumbnail</source>
+                <target>Pisipilt</target>
+            </trans-unit>
+            <trans-unit id="cl.69qD">
+                <source>label.back_thumbnails_make</source>
+                <target>Tagakülgede pisipildid</target>
+            </trans-unit>
+            <trans-unit id="sz35eBo">
+                <source>label.back_tone</source>
+                <target>Meeleolu</target>
+            </trans-unit>
+            <trans-unit id="pUcrr9a">
+                <source>label.back_tone_none</source>
+                <target>Puudub</target>
+            </trans-unit>
+            <trans-unit id="_0O26Hm">
+                <source>label.back_unavailable</source>
+                <target>See tagakülje kujundus ei ole enam müügil.</target>
+            </trans-unit>
+            <trans-unit id="_yCUITt">
+                <source>label.back_vat</source>
+                <target>Käibemaks (%)</target>
+            </trans-unit>
+            <trans-unit id="EIhguyB">
+                <source>label.card_back</source>
+                <target>Kaardi tagakülje kujundus</target>
+            </trans-unit>
+            <trans-unit id="qdA4sym">
+                <source>label.card_back_picture</source>
+                <target>Tagakülje pilt</target>
+            </trans-unit>
+            <trans-unit id="27lh5xp">
+                <source>label.card_back_pictures</source>
+                <target>Tagakülgede pildid</target>
+            </trans-unit>
+            <trans-unit id="u6Tx7Tp">
+                <source>label.card_backs</source>
+                <target>Kaartide tagakülgede kujundused</target>
+            </trans-unit>
+            <trans-unit id="NbKpIgC">
+                <source>label.card_skin</source>
+                <target>Kaardi välimus</target>
+            </trans-unit>
+            <trans-unit id="UlMmKXw">
+                <source>label.card_skin_picture</source>
+                <target>Välimuse pilt</target>
+            </trans-unit>
+            <trans-unit id="P7QqcxD">
+                <source>label.card_skin_pictures</source>
+                <target>Välimuste pildid</target>
+            </trans-unit>
+            <trans-unit id="VkD1ra4">
+                <source>label.card_skins</source>
+                <target>Kaartide välimused</target>
+            </trans-unit>
+            <trans-unit id="gTzWFQi">
+                <source>label.cards</source>
+                <target>Kaardid</target>
+            </trans-unit>
+            <trans-unit id="iF__m.e">
+                <source>label.demo_back_dawn</source>
+                <target>Koidikul</target>
+            </trans-unit>
+            <trans-unit id="Y0U1sDV">
+                <source>label.demo_back_night</source>
+                <target>Tähistaevas</target>
+            </trans-unit>
+            <trans-unit id="TUwgZJ9">
+                <source>label.demo_back_storm</source>
+                <target>Äikese all</target>
+            </trans-unit>
+            <trans-unit id="qvaZjdW">
+                <source>label.export_cards</source>
+                <target>Ekspordi kaardid</target>
+            </trans-unit>
+            <trans-unit id="fXR3caG">
+                <source>label.export_failed</source>
+                <target>ebaõnnestus: %detail%</target>
+            </trans-unit>
+            <trans-unit id="7UgDMlN">
+                <source>label.export_last</source>
+                <target>viimane: %date%</target>
+            </trans-unit>
+            <trans-unit id="di2k6UM">
+                <source>label.export_preparing</source>
+                <target>ettevalmistamine</target>
+            </trans-unit>
+            <trans-unit id="wGev2dJ">
+                <source>label.export_requested</source>
+                <target>taotletud: %detail%, veel vastu võtmata – kas Messengeri töötleja töötab?</target>
+            </trans-unit>
+            <trans-unit id="662xQ7R">
+                <source>label.export_running</source>
+                <target>käib: %detail%</target>
+            </trans-unit>
+            <trans-unit id="jCyZK2Q">
+                <source>label.export_stale</source>
+                <target>katkenud, viimane tegevus: %time%</target>
+            </trans-unit>
+            <trans-unit id="cXttzl_">
+                <source>label.guided_project_card_back</source>
+                <target>Loo kaardi tagakülje kujundus</target>
+            </trans-unit>
+            <trans-unit id="pPtbp6r">
+                <source>label.guided_project_card_back_picture</source>
+                <target>Lisa tagakülje kujundusele paki pilt</target>
+            </trans-unit>
+            <trans-unit id="R9_5P1U">
+                <source>label.guided_project_card_back_thumbnails</source>
+                <target>Tee tagakülgede pisipildid</target>
+            </trans-unit>
+            <trans-unit id="IzejoBX">
+                <source>label.guided_project_card_export</source>
+                <target>Ekspordi kaardid</target>
+            </trans-unit>
+            <trans-unit id="TjJFKai">
+                <source>label.guided_project_card_skin</source>
+                <target>Loo kaardi välimus</target>
+            </trans-unit>
+            <trans-unit id="FwQnKvr">
+                <source>label.guided_project_card_skin_picture</source>
+                <target>Lisa välimusele kaardi pilt</target>
+            </trans-unit>
+            <trans-unit id="MavYpWS">
+                <source>label.guided_step_card_back_done</source>
+                <target>Salvesta</target>
+            </trans-unit>
+            <trans-unit id="IUWI87y">
+                <source>label.guided_step_card_back_effect</source>
+                <target>Vali efekt</target>
+            </trans-unit>
+            <trans-unit id="DPZSu2K">
+                <source>label.guided_step_card_back_name</source>
+                <target>Anna variandile nimi</target>
+            </trans-unit>
+            <trans-unit id="HXzE0EF">
+                <source>label.guided_step_card_back_new</source>
+                <target>Loo tagakülje kujundus</target>
+            </trans-unit>
+            <trans-unit id="KmG1y8.">
+                <source>label.guided_step_card_back_open</source>
+                <target>Ava kaartide tagakülgede kujundused</target>
+            </trans-unit>
+            <trans-unit id="9zZUD26">
+                <source>label.guided_step_card_back_picture_back</source>
+                <target>Vali tagakülje kujundus</target>
+            </trans-unit>
+            <trans-unit id="mQStV63">
+                <source>label.guided_step_card_back_picture_done</source>
+                <target>Salvesta</target>
+            </trans-unit>
+            <trans-unit id="ru2DxNF">
+                <source>label.guided_step_card_back_picture_image</source>
+                <target>Lisa pilt</target>
+            </trans-unit>
+            <trans-unit id="C7PnUml">
+                <source>label.guided_step_card_back_picture_new</source>
+                <target>Lisa uus pilt</target>
+            </trans-unit>
+            <trans-unit id="97enhUD">
+                <source>label.guided_step_card_back_picture_open</source>
+                <target>Ava tagakülgede pildid</target>
+            </trans-unit>
+            <trans-unit id="xv7WAoI">
+                <source>label.guided_step_card_back_picture_pack</source>
+                <target>Vali pakk</target>
+            </trans-unit>
+            <trans-unit id="1uvf.r0">
+                <source>label.guided_step_card_back_price</source>
+                <target>Määra hind, kui see on müügil</target>
+            </trans-unit>
+            <trans-unit id="c8kDmoG">
+                <source>label.guided_step_card_back_published</source>
+                <target>Avalda</target>
+            </trans-unit>
+            <trans-unit id="hQlkDDX">
+                <source>label.guided_step_card_back_standard</source>
+                <target>Märgi tavaliseks, kui see on põhikujundus</target>
+            </trans-unit>
+            <trans-unit id="0A4FaNY">
+                <source>label.guided_step_card_back_thumbnail</source>
+                <target>Lisa pisipilt</target>
+            </trans-unit>
+            <trans-unit id="Bd7fmXL">
+                <source>label.guided_step_card_back_thumbnails_done</source>
+                <target>Kontrolli pisipilte</target>
+            </trans-unit>
+            <trans-unit id="_qujOb2">
+                <source>label.guided_step_card_back_thumbnails_open</source>
+                <target>Ava töölaud</target>
+            </trans-unit>
+            <trans-unit id="iHg837p">
+                <source>label.guided_step_card_back_thumbnails_run</source>
+                <target>Käivita pisipiltide tegemine</target>
+            </trans-unit>
+            <trans-unit id="Ou7jNu4">
+                <source>label.guided_step_card_back_tone</source>
+                <target>Vali meeleolu</target>
+            </trans-unit>
+            <trans-unit id="q6Ygcsn">
+                <source>label.guided_step_card_export_follow</source>
+                <target>Jälgi eksporti</target>
+            </trans-unit>
+            <trans-unit id="WzLb9z3">
+                <source>label.guided_step_card_export_open</source>
+                <target>Ava töölaud</target>
+            </trans-unit>
+            <trans-unit id="XTkwIIT">
+                <source>label.guided_step_card_export_run</source>
+                <target>Käivita eksport</target>
+            </trans-unit>
+            <trans-unit id="v06V79L">
+                <source>label.guided_step_card_skin_done</source>
+                <target>Salvesta</target>
+            </trans-unit>
+            <trans-unit id="XqXK_RV">
+                <source>label.guided_step_card_skin_name</source>
+                <target>Anna välimusele nimi</target>
+            </trans-unit>
+            <trans-unit id="76LOOYx">
+                <source>label.guided_step_card_skin_new</source>
+                <target>Loo välimus</target>
+            </trans-unit>
+            <trans-unit id="NDoXBGT">
+                <source>label.guided_step_card_skin_open</source>
+                <target>Ava kaartide välimused</target>
+            </trans-unit>
+            <trans-unit id="_q2RkyW">
+                <source>label.guided_step_card_skin_picture_done</source>
+                <target>Salvesta</target>
+            </trans-unit>
+            <trans-unit id="otgX3Nh">
+                <source>label.guided_step_card_skin_picture_image</source>
+                <target>Lisa pilt</target>
+            </trans-unit>
+            <trans-unit id="daaPETf">
+                <source>label.guided_step_card_skin_picture_new</source>
+                <target>Lisa uus pilt</target>
+            </trans-unit>
+            <trans-unit id="gp1XfcD">
+                <source>label.guided_step_card_skin_picture_open</source>
+                <target>Ava välimuste pildid</target>
+            </trans-unit>
+            <trans-unit id="pwPusgS">
+                <source>label.guided_step_card_skin_picture_pack</source>
+                <target>Vali pakk</target>
+            </trans-unit>
+            <trans-unit id="65.NJ8c">
+                <source>label.guided_step_card_skin_picture_reference</source>
+                <target>Sisesta kaart</target>
+            </trans-unit>
+            <trans-unit id="TlcWnZi">
+                <source>label.guided_step_card_skin_picture_skin</source>
+                <target>Vali välimus</target>
+            </trans-unit>
+            <trans-unit id="jLGWIb_">
+                <source>label.guided_step_card_skin_price</source>
+                <target>Määra hind, kui see on müügil</target>
+            </trans-unit>
+            <trans-unit id="pa0VEsJ">
+                <source>label.guided_step_card_skin_published</source>
+                <target>Avalda</target>
+            </trans-unit>
+            <trans-unit id="NLaXNQO">
+                <source>label.guided_step_card_skin_thumbnail</source>
+                <target>Lisa pisipilt</target>
+            </trans-unit>
+            <trans-unit id="e8W.GdF">
+                <source>label.info_card_back_pictures</source>
+                <target>Iga tagakülje kujunduse pilt iga paki jaoks: loss koidikul on selle lossi pilt. Kui paki jaoks pilti ei ole, kasutab kujundus seal paki oma pilti oma meeleolus.</target>
+            </trans-unit>
+            <trans-unit id="jm7lrtY">
+                <source>label.info_card_backs</source>
+                <target>Kaartide tagakülje kujunduse variandid: mängija võidab või ostab neid, igaüht kõigi pakkide jaoks, ja valib siis selle, mida kannavad kõik tema kaardid. Kui varianti ei ole valitud, jääb kaardile selle paki tagakülg.</target>
+            </trans-unit>
+            <trans-unit id="jsceDPO">
+                <source>label.info_card_skin_pictures</source>
+                <target>Iga välimuse pilt iga kaardi jaoks, rühmitatud kaardi paki alla: välimus kehtib nende pakkide kohta, mille jaoks sellel on pilte. Kui pilti ei ole, jääb kaardile selle välimuse all tema enda pilt.</target>
+            </trans-unit>
+            <trans-unit id="uU25ECk">
+                <source>label.info_card_skins</source>
+                <target>Kaartide esikülgede välimused: mängija võidab või ostab neid pakkhaaval ja valib siis selle, mida kannavad selle paki kaardid. Kui välimust ei ole valitud, jääb kaardile tema enda pilt.</target>
+            </trans-unit>
+            <trans-unit id="yGOxphS">
+                <source>label.sign_in_required</source>
+                <target>Logige sisse, et saada see tagakülje kujundus oma kontole.</target>
+            </trans-unit>
+            <trans-unit id="Q2yv5ga">
+                <source>label.sign_in_required_skin</source>
+                <target>Logige sisse, et saada see välimus oma kontole.</target>
+            </trans-unit>
+            <trans-unit id="nglah2z">
+                <source>label.skin_already_held</source>
+                <target>Teil on see välimus selle paki jaoks juba olemas.</target>
+            </trans-unit>
+            <trans-unit id="Ly4.SRZ">
+                <source>label.skin_choose</source>
+                <target>Vali välimus %name%</target>
+            </trans-unit>
+            <trans-unit id="c.NA60f">
+                <source>label.skin_held_not_deleted</source>
+                <target>See välimus on mängijatel olemas: seda ei saa kustutada, müügilt võtmiseks tühistage avaldamine.</target>
+            </trans-unit>
+            <trans-unit id="GFO8g2s">
+                <source>label.skin_once</source>
+                <target>Välimust saab ühe paki jaoks osta ainult ühe korra.</target>
+            </trans-unit>
+            <trans-unit id="1wXsNoi">
+                <source>label.skin_product_description</source>
+                <target>Välimus ühe paki kaartidele</target>
+            </trans-unit>
+            <trans-unit id="miShM4u">
+                <source>label.skin_product_name</source>
+                <target>Välimus „%name%“ %pack%</target>
+            </trans-unit>
+            <trans-unit id="NVLHiz0">
+                <source>label.skin_reference</source>
+                <target>Kaart</target>
+            </trans-unit>
+            <trans-unit id="qGVSOye">
+                <source>label.skin_unavailable</source>
+                <target>See välimus ei ole selle paki jaoks enam müügil.</target>
+            </trans-unit>
+        </body>
+    </file>
+</xliff>

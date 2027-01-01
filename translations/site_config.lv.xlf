@@ -1,0 +1,15 @@
+<?xml version="1.0"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+    <file source-language="en" target-language="lv" datatype="plaintext" original="site_config.fr.xlf">
+        <body>
+            <trans-unit id="gk4GjLH">
+                <source>description.card_export_directory</source>
+                <target>Kur vietējais dators ieraksta karšu eksportu (papīram, attēlus un video): absolūts ceļš vai ceļš, kas sākas ar ~/, piem., ~/Documents/Kartes. Tukšs: pats projekts</target>
+            </trans-unit>
+            <trans-unit id="sfBpWA1">
+                <source>label.card_export_directory</source>
+                <target>Eksportēto karšu mape</target>
+            </trans-unit>
+        </body>
+    </file>
+</xliff>

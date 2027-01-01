@@ -1,0 +1,15 @@
+<?xml version="1.0"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+    <file source-language="en" target-language="ro" datatype="plaintext" original="site_config.fr.xlf">
+        <body>
+            <trans-unit id="gk4GjLH">
+                <source>description.card_export_directory</source>
+                <target>Unde scrie computerul local exportul cărților de joc (hârtie, imagini și videoclipuri), o cale absolută sau care începe cu ~/, de ex. ~/Documents/Cartes. Gol: chiar proiectul</target>
+            </trans-unit>
+            <trans-unit id="sfBpWA1">
+                <source>label.card_export_directory</source>
+                <target>Dosarul cărților de joc exportate</target>
+            </trans-unit>
+        </body>
+    </file>
+</xliff>

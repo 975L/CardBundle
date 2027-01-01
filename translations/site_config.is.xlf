@@ -1,0 +1,15 @@
+<?xml version="1.0"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+    <file source-language="en" target-language="is" datatype="plaintext" original="site_config.fr.xlf">
+        <body>
+            <trans-unit id="gk4GjLH">
+                <source>description.card_export_directory</source>
+                <target>Staðurinn þar sem tölvan á staðnum vistar útflutning kortanna (pappír, myndir og myndbönd), full slóð eða slóð sem byrjar á ~/, t.d. ~/Documents/Cartes. Tómt: verkefnið sjálft</target>
+            </trans-unit>
+            <trans-unit id="sfBpWA1">
+                <source>label.card_export_directory</source>
+                <target>Mappa útfluttra korta</target>
+            </trans-unit>
+        </body>
+    </file>
+</xliff>

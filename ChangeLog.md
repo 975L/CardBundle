@@ -1,5 +1,13 @@
 # Changelog
 
+## v1.13.0
+
+Interface in twelve more languages
+
+- Interface in Greek, Romanian, Czech, Slovak, Hungarian, Bulgarian, Croatian, Slovenian, Estonian, Latvian, Lithuanian and Icelandic, the spoken narrations staying in English, French and Spanish (01/01/2027)
+- Requires `c975l/payment-bundle` ^6.47.0, the stores then given the same languages (01/01/2027)
+- English guided projects and field helps: quotation marks as English writes them (01/01/2027)
+
 ## v1.12.1
 
 CI actions up to date

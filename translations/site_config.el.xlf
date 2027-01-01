@@ -1,0 +1,15 @@
+<?xml version="1.0"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+    <file source-language="en" target-language="el" datatype="plaintext" original="site_config.fr.xlf">
+        <body>
+            <trans-unit id="gk4GjLH">
+                <source>description.card_export_directory</source>
+                <target>Πού γράφει ο τοπικός υπολογιστής την εξαγωγή των καρτών (χαρτί, εικόνες και βίντεο), μια απόλυτη διαδρομή ή μια διαδρομή που αρχίζει με ~/, π.χ. ~/Documents/Cartes. Κενό: το ίδιο το έργο</target>
+            </trans-unit>
+            <trans-unit id="sfBpWA1">
+                <source>label.card_export_directory</source>
+                <target>Φάκελος των καρτών που εξάγονται</target>
+            </trans-unit>
+        </body>
+    </file>
+</xliff>

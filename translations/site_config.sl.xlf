@@ -1,0 +1,15 @@
+<?xml version="1.0"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+    <file source-language="en" target-language="sl" datatype="plaintext" original="site_config.fr.xlf">
+        <body>
+            <trans-unit id="gk4GjLH">
+                <source>description.card_export_directory</source>
+                <target>Kam lokalni računalnik zapiše izvoz kart (papir, slike in videoposnetki): absolutna pot ali pot, ki se začne z ~/, npr. ~/Documents/Cartes. Prazno: kar v projekt</target>
+            </trans-unit>
+            <trans-unit id="sfBpWA1">
+                <source>label.card_export_directory</source>
+                <target>Mapa izvoženih kart</target>
+            </trans-unit>
+        </body>
+    </file>
+</xliff>

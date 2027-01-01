@@ -104,7 +104,7 @@
             </trans-unit>
             <trans-unit id="BFeTy4P">
                 <source>description.guided_step_card_export_follow</source>
-                <target>Reload the dashboard: the tile shows the current step, the failure and its message, or the date of the last export. For a single series, the card:export command in a terminal does the same job. The files land in the folder of the "Folder of the exported cards" setting, or in the project when it is empty.</target>
+                <target>Reload the dashboard: the tile shows the current step, the failure and its message, or the date of the last export. For a single series, the card:export command in a terminal does the same job. The files land in the folder of the “Folder of the exported cards” setting, or in the project when it is empty.</target>
             </trans-unit>
             <trans-unit id="0C_qfFQ">
                 <source>description.guided_step_card_export_open</source>
@@ -116,11 +116,11 @@
             </trans-unit>
             <trans-unit id="yEi5qUq">
                 <source>description.guided_step_card_skin_done</source>
-                <target>The skin is ready: a reward, a purchase or a code gives it by its slug, for one pack. Give it its pictures card by card with « Illustrate a skin for a card ».</target>
+                <target>The skin is ready: a reward, a purchase or a code gives it by its slug, for one pack. Give it its pictures card by card with “Illustrate a skin for a card”.</target>
             </trans-unit>
             <trans-unit id="wHNlswK">
                 <source>description.guided_step_card_skin_name</source>
-                <target>Its own name, the same for every pack: « Toon ». The slug is drawn from it.</target>
+                <target>Its own name, the same for every pack: “Toon”. The slug is drawn from it.</target>
             </trans-unit>
             <trans-unit id="qW79bBD">
                 <source>description.guided_step_card_skin_new</source>
@@ -152,7 +152,7 @@
             </trans-unit>
             <trans-unit id="BXkazzU">
                 <source>description.guided_step_card_skin_picture_reference</source>
-                <target>The card's number as the site names it: « GOB 01 ».</target>
+                <target>The card's number as the site names it: “GOB 01”.</target>
             </trans-unit>
             <trans-unit id="ZM934fs">
                 <source>description.guided_step_card_skin_picture_skin</source>
@@ -248,7 +248,7 @@
             </trans-unit>
             <trans-unit id="qW1RCV7">
                 <source>help.skin_name</source>
-                <target>The skin's name, the same for every pack: « Toon », « Sketch ».</target>
+                <target>The skin's name, the same for every pack: “Toon”, “Sketch”.</target>
             </trans-unit>
             <trans-unit id="j3oINa6">
                 <source>help.skin_pack</source>
@@ -276,7 +276,7 @@
             </trans-unit>
             <trans-unit id="fw8qD0t">
                 <source>help.skin_reference</source>
-                <target>The card's number as the site names it: « GOB 01 ».</target>
+                <target>The card's number as the site names it: “GOB 01”.</target>
             </trans-unit>
             <trans-unit id="t9c3RBQ">
                 <source>help.skin_slug</source>

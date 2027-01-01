@@ -1,0 +1,15 @@
+<?xml version="1.0"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+    <file source-language="en" target-language="lt" datatype="plaintext" original="site_config.fr.xlf">
+        <body>
+            <trans-unit id="gk4GjLH">
+                <source>description.card_export_directory</source>
+                <target>Kur vietinis kompiuteris įrašo kortelių eksportą (popierinį variantą, paveikslėlius ir vaizdo įrašus): absoliutus kelias arba kelias, prasidedantis ~/, pvz., ~/Documents/Cartes. Tuščia: pats projektas</target>
+            </trans-unit>
+            <trans-unit id="sfBpWA1">
+                <source>label.card_export_directory</source>
+                <target>Eksportuotų kortelių aplankas</target>
+            </trans-unit>
+        </body>
+    </file>
+</xliff>
